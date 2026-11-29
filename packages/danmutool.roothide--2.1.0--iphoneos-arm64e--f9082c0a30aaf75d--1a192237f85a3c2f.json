@@ -1,0 +1,18 @@
+{
+  "id": "danmutool.roothide--2.1.0--iphoneos-arm64e--f9082c0a30aaf75d--1a192237f85a3c2f",
+  "identity": {
+    "architecture": "iphoneos-arm64e",
+    "package": "danmutool.roothide",
+    "version": "2.1.0"
+  },
+  "metadata_b64": "UGFja2FnZTogZGFubXV0b29sLnJvb3RoaWRlClZlcnNpb246IDIuMS4wCkFyY2hpdGVjdHVyZTogaXBob25lb3MtYXJtNjRlCk1haW50YWluZXI6IGp1bmhvbmcKSW5zdGFsbGVkLVNpemU6IDE1MzYKRGVwZW5kczogbW9iaWxlc3Vic3RyYXRlICg+PSAwLjkuNTAwMCkKQ29uZmxpY3RzOiBpbS5tamguZGFubXV0b29sLnJvb3RoaWRlClJlcGxhY2VzOiBpbS5tamguZGFubXV0b29sLnJvb3RoaWRlClByb3ZpZGVzOiBpbS5tamguZGFubXV0b29sLnJvb3RoaWRlCkZpbGVuYW1lOiBkZWJzL+W8ueW5leWKqeaJiyAoUm9vdGhpZGUpXzIuMS4wX2lwaG9uZW9zLWFybTY0ZS5kZWIKU2l6ZTogMzkxMzY4Ck1ENXN1bTogMWJjYTczMDFmYTNmMjVlY2IzYzMzMzcwNmE2MjA5YWQKU0hBMTogNTUxOWYxOTIxZTk1ZTUzYjI4ZGM1ZjczYzljMGNkY2I0NzY5ZWZkNApTSEEyNTY6IGY5MDgyYzBhMzBhYWY3NWQ1YWJhYzI0NDZiZjQ3YzA2MDFiNWU0YzdhMjE3N2Y2MTUwOGQxYjlhYjBhZjJhZGYKU2VjdGlvbjogVHdlYWtzCkRlc2NyaXB0aW9uOiDlvLnluZXliqnmiYvvvJrmlK/mjIHmipbpn7Mv5bCP57qi5LmmL+W/q+aJiy/op4bpopHlj7fnm7Tmkq3lvLnluZXlv6vmjbflj5HpgIEKQXV0aG9yOiBqdW5ob25nCk5hbWU6IOW8ueW5leWKqeaJiyAoUm9vdGhpZGUp",
+  "metadata_sha256": "525cf9c92274820b6dba3a27e9b22b3c22a5ed1dfc34a50b17929cc5cfab3748",
+  "object_key": "debs/f9082c0a30aaf75d5abac2446bf47c0601b5e4c7a2177f61508d1b9ab0af2adf.deb",
+  "schema": 1,
+  "sha256": "f9082c0a30aaf75d5abac2446bf47c0601b5e4c7a2177f61508d1b9ab0af2adf",
+  "size": 391368,
+  "source": {
+    "filename_b64": "ZGVicy/lvLnluZXliqnmiYsgKFJvb3RoaWRlKV8yLjEuMF9pcGhvbmVvcy1hcm02NGUuZGVi",
+    "git_blob": "e57e924bf16358f967a892fabf6d362d73dd5dfe"
+  }
+}
