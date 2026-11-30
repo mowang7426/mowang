@@ -50,8 +50,16 @@ class Production(unittest.TestCase):
    try:
     d=Path('debs');d.mkdir();(d/'p.deb').write_bytes(b'new');h=hashlib.sha256(b'new').hexdigest();site=Path('_site');site.mkdir()
     (site/'Packages').write_text(f'Package: test\nVersion: 1\nArchitecture: iphoneos-arm64e\nSize: 3\nSHA256: {h}\nFilename: debs/{h}.deb\n\n');(site/'Release').write_text('fixture Release')
+    import gzip,bz2,lzma
+    for ext,compress in [('gz',gzip.compress),('bz2',bz2.compress),('xz',lzma.compress)]:
+     (site/('Packages.'+ext)).write_bytes(compress((site/'Packages').read_bytes()))
+    for name in ['assets/icon.png','depictions/z/Release','depictions/z/Packages','z-last.html']:
+     asset=site/name;asset.parent.mkdir(parents=True,exist_ok=True);asset.write_bytes(b'asset')
     def public(base,key):
+     if failure=='asset' and key=='depictions/z/Release':return b'wrong'
      if failure=='public' and key=='Packages':return b'wrong'
+     if failure=='compressed' and key=='Packages.xz':return b'wrong'
+     if failure=='release' and key=='Release':return b'wrong'
      return s.data[key]
     def sync(*args,**kw):
      if failure=='sync':raise RuntimeError('sync failure')
@@ -70,6 +78,28 @@ class Production(unittest.TestCase):
  def test_full_production_delayed_plan_no_delete_after_release(self):
   s=self.run_pipeline();self.assertEqual(s.deleted,[p.LOCK]);self.assertLess(s.puts.index('Release'),s.puts.index(p.MANIFEST));self.assertNotIn(p.LOCK,s.data)
   self.assertFalse(json.loads(s.data[p.MANIFEST])['physical_gc_enabled'])
+ def test_assets_finish_before_contiguous_live_index_segment(self):
+  s=self.run_pipeline()
+  indexes=['Packages','Packages.bz2','Packages.gz','Packages.xz','Release']
+  start=s.puts.index('Packages')
+  self.assertEqual(s.puts[start:start+len(indexes)],indexes)
+  for asset in ['assets/icon.png','depictions/z/Release','depictions/z/Packages','z-last.html']:
+   self.assertLess(s.puts.index(asset),start)
+ def test_asset_failure_leaves_live_indexes_and_metadata_untouched(self):
+  s=self.run_pipeline('asset')
+  for name in ['Packages','Packages.gz','Packages.bz2','Packages.xz','Release',p.MANIFEST]:
+   self.assertNotIn(name,s.puts)
+  self.assertEqual(s.deleted,[p.LOCK])
+ def test_compressed_index_failure_blocks_release_and_manifest(self):
+  s=self.run_pipeline('compressed')
+  self.assertIn('Packages.xz',s.puts)
+  self.assertNotIn('Release',s.puts);self.assertNotIn(p.MANIFEST,s.puts)
+  self.assertEqual(s.deleted,[p.LOCK])
+ def test_release_failure_blocks_manifest_and_success_receipt(self):
+  s=self.run_pipeline('release')
+  self.assertIn('Release',s.puts);self.assertNotIn(p.MANIFEST,s.puts)
+  self.assertFalse(any(k.startswith('receipts/') for k in s.puts))
+  self.assertEqual(s.deleted,[p.LOCK])
  def test_sync_failure_never_publishes_or_deletes(self):
   s=self.run_pipeline('sync');self.assertNotIn('Release',s.puts);self.assertEqual(s.deleted,[p.LOCK])
  def test_public_failure_never_deletes(self):
