@@ -26,9 +26,10 @@ on:
 permissions:
   contents: read
 
-# Same group for all production publishers; no cancellation in the critical section.
+# Production publishers retain their shared mutex; read-only PRs have a
+# distinct queue and cannot hold up or be held up by a production schedule.
 concurrency:
-  group: ${{ startsWith(github.ref, 'refs/heads/catalog-e2e/') && github.ref || 'r2-production-publication' }}
+  group: ${{ github.event_name == 'pull_request' && format('r2-pr-readonly-{0}', github.event.pull_request.number) || (startsWith(github.ref, 'refs/heads/catalog-e2e/') && github.ref || 'r2-production-publication') }}
   cancel-in-progress: false
 
 jobs:
