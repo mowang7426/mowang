@@ -1,0 +1,24 @@
+# REVIEW TEMPLATE ONLY. Not a verified dump of current production bindings.
+# Deliberately unusable placeholders: no command should deploy this unchanged.
+name = "mowang-details-stats-isolated-review"
+main = "worker.mjs"
+compatibility_date = "2026-11-01"
+workers_dev = false
+preview_urls = false
+
+[vars]
+STATS_ENABLED = "false"
+
+[[r2_buckets]]
+binding = "REPO"
+bucket_name = "REPLACE_WITH_APPROVED_ISOLATED_TEST_BUCKET"
+
+[[d1_databases]]
+binding = "STATS_DB"
+database_name = "REPLACE_WITH_APPROVED_ISOLATED_TEST_DATABASE"
+database_id = "REPLACE_AFTER_USER_APPROVES_DATABASE_CREATION"
+migrations_dir = "migrations"
+
+# No production routes, account_id, credentials, or Pages binding changes here.
+# Pages needs a bundled _worker.js and separately reviewed deployment config;
+# this Workers review template is NOT a drop-in production Pages deploy file.

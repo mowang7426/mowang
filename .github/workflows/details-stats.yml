@@ -1,0 +1,65 @@
+name: Details and statistics offline safety
+
+on:
+  pull_request:
+    paths:
+      - 'detail-assets/**'
+      - 'cloudflare/**'
+      - 'scripts/build-details.py'
+      - 'scripts/test-details.py'
+      - 'scripts/test-detail-ui.mjs'
+      - 'packages/**'
+      - 'catalog-state/**'
+      - '.github/workflows/details-stats.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: details-stats-readonly-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  offline:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/debs/
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Real metadata and immutable source tests
+        env:
+          PYTHONDONTWRITEBYTECODE: '1'
+        run: python3 scripts/test-details.py
+      - name: Real SQLite migration and Worker HTTP semantics (no Cloudflare credentials)
+        run: node --test cloudflare/test-stats.mjs scripts/test-detail-ui.mjs
+      - name: Export full catalog, review candidate only, verify no tracked changes
+        env:
+          PYTHONDONTWRITEBYTECODE: '1'
+        run: |
+          python3 scripts/catalog.py validate
+          python3 scripts/build-details.py --output "$RUNNER_TEMP/mowang-details" --candidate-index "$RUNNER_TEMP/Packages.candidate"
+          git diff --exit-code -- packages/ catalog-state/ scripts/ .github/ build.sh
+      - name: Syntax and default-disabled configuration
+        run: |
+          node --check cloudflare/worker.mjs
+          node --check cloudflare/stats.mjs
+          node --check detail-assets/detail.js
+          python3 -c 'import tomllib; c=tomllib.load(open("cloudflare/wrangler.review.toml","rb")); assert c["vars"]["STATS_ENABLED"]=="false"; assert "routes" not in c'
+      - uses: actions/upload-artifact@v4
+        with:
+          name: details-review-only-no-deployment
+          path: |
+            ${{ runner.temp }}/mowang-details
+            ${{ runner.temp }}/Packages.candidate
+          retention-days: 14
