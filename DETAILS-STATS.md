@@ -1,6 +1,16 @@
-# 自动详情与下载请求统计（隔离审阅，不是已部署功能）
+# 自动详情与下载请求统计
 
-## 交付边界
+## 2026-11-30 正式激活批准（取代下方历史审批状态）
+
+用户已明确批准评审并合并 PR17、启用自动详情，并通过既有严格 publisher 将详情、包级 mapping 与统计展示发布正式源。`details-publication.json` 已设为 `enabled:true`；合并后须等待完整发布、公共验证与 receipt 成功，不能把 Build 成功当作上线完成。本文后续“未批准/默认关闭/未接线”描述是阶段性历史，不是当前状态。
+
+正式统计已于 11:11 UTC 启用：Pages deployment `49ba6980-2a1a-4603-a23c-638ccbc5e67f`、STATS_ENABLED=true、STATS_DB=`320162a8-de9b-4fb1-a4b7-f4896e2ba0dc`、REPO=mowang-debs。本轮不重新部署 Worker、不重置计数、不修改 preview。Sileo 原生 JSON 仅显示静态真实元数据；动态统计在 HTML 页面，由两个只读 API 加载，不能宣称 Sileo 原生页具有动态统计。
+
+已评审的严格投影为所有生成、校验、publisher、receipt、cleanup 提供同一预期字节；没有关闭等值/哈希校验。配置或 detail-assets 变更也必须触发原完整发布流程。作者任一原入口存在则两者保留；只有两者皆无才补自动入口。激活会新增 R2 资产存储与请求成本，不改变 Deb/catalog/processed、上传清理、48小时 GC、CAS 或共享锁政策。
+
+安全停用：在**最新 main** 上另建分支+PR，仅设 `details-publication.json.enabled=false`，通过原全量严格流程从最新 catalog 重建发布。保留统计 true、D1 数据与用户之后上传，不恢复旧备份、不强删锁、不手写 R2 上传或立即删除旧对象。仅配置停用不等于已发布停用，须再次验证正式 Release 与 receipt。
+
+## 历史交付边界（保留审阅记录）
 本 PR 新增离线自动详情导出、候选 Depiction 关联、候选 R2 只读 Worker、独立 D1 日聚合统计与测试。**没有修改生产发布门禁/导入/CAS/清理/GC/共享锁，没有生产部署、绑定或D1创建。** Cloudflare登录有效；已批准的review Worker/D1/R2完成34次小流量隔离云测，收尾关闭统计。候选可追溯到与当前部署相同回执的原上传产物，但尚未独立导出在线模块，不宣称源码一致。最新证据见 `cloudflare/SOURCE-PROVENANCE-20261130.md`。合并本 PR 也不会自动开启功能，激活仍需后述单独批准。
 
 ## 真实数据详情

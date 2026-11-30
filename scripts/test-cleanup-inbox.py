@@ -15,7 +15,7 @@ class Cleanup(unittest.TestCase):
  package=fixture.ImportTests.package
  def proof(self):
   rs=sorted(self.records,key=lambda r:r['id']);owner='test-owner'
-  return {'schema':1,'success':True,'physical_gc_enabled':False,'catalog_sha256':c.sha(c.encoded(rs)),'index_sha256':c.sha(c.render(rs)),'records':len(rs),'_owner':owner,'verified_objects':{r['object_key']:{'sha256':r['sha256'],'size':r['size'],'head_metadata_verified':True,'full_get_hash_verified':True} for r in rs},'object_attestations':{r['object_key']:{'owner':owner,'owner_version':'1','git_blob':r['source']['git_blob'],'s3_full_get_verified':True,'public_full_get_verified':True} for r in rs}}
+  return {'schema':1,'success':True,'physical_gc_enabled':False,'catalog_sha256':c.sha(c.encoded(rs)),'index_sha256':c.sha(c.publication_render(rs)),'records':len(rs),'_owner':owner,'verified_objects':{r['object_key']:{'sha256':r['sha256'],'size':r['size'],'head_metadata_verified':True,'full_get_hash_verified':True} for r in rs},'object_attestations':{r['object_key']:{'owner':owner,'owner_version':'1','git_blob':r['source']['git_blob'],'s3_full_get_verified':True,'public_full_get_verified':True} for r in rs}}
  def choose(self,proof=None,excluded=None,records=None,inbox=None):
   return m.candidates(self.records if records is None else records,self.ledger,c.tree_snapshot(self.root) if inbox is None else inbox,self.proof() if proof is None else proof,set() if excluded is None else excluded)
  def test_all_historical_excluded(self):
