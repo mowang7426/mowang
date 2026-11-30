@@ -34,7 +34,7 @@ def candidates(records, ledger, inbox, proof, excluded):
     if (proof.get('schema')!=1 or proof.get('success') is not True or
         proof.get('physical_gc_enabled') is not False or
         proof.get('catalog_sha256')!=c.sha(c.encoded(ordered)) or
-        proof.get('index_sha256')!=c.sha(c.render(ordered)) or
+        proof.get('index_sha256')!=c.sha(c.publication_render(ordered)) or
         proof.get('records')!=len(records)):
         raise ValueError('receipt/catalog/index mismatch or unsuccessful publication')
     rows=[];historical=0

@@ -265,6 +265,20 @@ def command(args):
         print(json.dumps({k: v for k, v in plan.items() if k != 'files'}, sort_keys=True))
 
 
+def projection():
+    import importlib.util
+    spec = importlib.util.spec_from_file_location('catalog_projection', Path(__file__).with_name('catalog-projection.py'))
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    return module
+
+
+def publication_render(records, root='.'):
+    if not (Path(root) / 'details-publication.json').exists():
+        return render(records)
+    return projection().render(records, root)
+
+
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('action', choices=['validate', 'render', 'plan'])

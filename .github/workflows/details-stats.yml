@@ -5,6 +5,8 @@ on:
     paths:
       - 'detail-assets/**'
       - 'cloudflare/**'
+      - 'scripts/**'
+      - 'details-publication.json'
       - 'scripts/build-details.py'
       - 'scripts/test-details.py'
       - 'scripts/test-detail-ui.mjs'
@@ -37,6 +39,12 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
+      - name: Install offline APT index tooling
+        run: sudo apt-get update && sudo apt-get install -y apt-utils
+      - name: Enabled projection and real site build safety
+        env:
+          PYTHONDONTWRITEBYTECODE: '1'
+        run: python3 scripts/test-catalog-projection.py
       - name: Real metadata and immutable source tests
         env:
           PYTHONDONTWRITEBYTECODE: '1'

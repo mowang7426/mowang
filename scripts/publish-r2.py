@@ -184,8 +184,11 @@ def main():
             records,ledger=catalog_publication.snapshot('.',commit)
             if not re.fullmatch(r'[0-9]+',os.environ.get('GITHUB_RUN_ID','')) or not re.fullmatch(r'[0-9]+',os.environ.get('GITHUB_RUN_ATTEMPT','1')):
                 raise ValueError('catalog production receipt requires trusted numeric GitHub run/attempt')
-            if (site/'Packages').read_bytes()!=catalog_publication.c.render(records):
+            if (site/'Packages').read_bytes()!=catalog_publication.c.publication_render(records, '.'):
                 raise ValueError('site index is not the exact committed catalog rendering')
+            detail_assets = {}
+            if Path('details-publication.json').exists():
+                detail_assets = catalog_publication.c.projection().verify(records, '.', site)
             objects,files,verified,attestations=catalog_publication.verify_objects(
                 s3,bucket,base,records,OWNER,previous=previous,gate=gate)
         else:
@@ -218,6 +221,8 @@ def main():
             current['source_of_truth']='packages/*.json'
             current['catalog_sha256']=catalog_publication.c.sha(catalog_publication.c.encoded(sorted(records,key=lambda r:r['id'])))
             current['index_sha256']=sha((site/'Packages').read_bytes())
+            if detail_assets:
+                current['details']={'schema':1,'assets':detail_assets,'projection_sha256':sha(payload(detail_assets))}
         garbage,candidates=plan(previous,current,current['published_at']);current['garbage']=garbage
         gate()
         # Keep immutable per-version index snapshots. Root multi-object PUT is not atomic.

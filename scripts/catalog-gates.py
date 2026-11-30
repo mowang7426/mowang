@@ -41,7 +41,7 @@ def cleanup_candidates(plan, records, ledger, receipt, current_commit, snapshot,
         raise ValueError('publication did not succeed at current commit')
     if receipt.get('catalog_sha256') != c.sha(c.encoded(sorted(records, key=lambda r: r['id']))):
         raise ValueError('published catalog changed')
-    if receipt.get('index_sha256') != c.sha(c.render(sorted(records, key=lambda r: r['id']))):
+    if receipt.get('index_sha256') != c.sha(c.publication_render(sorted(records, key=lambda r: r['id']))):
         raise ValueError('published index changed')
     expected = c.cleanup_plan(records, ledger, snapshot, current_commit, plan['debs_tree'])
     if expected != plan:

@@ -49,3 +49,9 @@ python3 scripts/test-details.py
 不能承诺无限免费。上线前按成功请求峰值×Range/重试系数估算 D1 每日写额度，并核实帐户免费/付费计划、告警、R2 操作费与 D1 限额。超额降级为统计不可用/漏计，下载继续。若量级大可另审队列批量合并/采样方案：会引入延迟、丢失或非精确计数，需要重新标注口径，不能悄悄改成安装人数。
 
 详见 `DETAILS-STATS-ROLLOUT.md`，所有创建/绑定/部署/合并动作均未执行。
+
+## 2026-11-30 后续修订（取代前文“尚未接入”的状态）
+
+发布侧已接入统一严格确定性投影：`scripts/catalog-projection.py`。`details-publication.json` 默认 `enabled:false`，所以本PR不会因合并自动启用新关联；仍需明确批准激活。开启态 render/validate/prospective/publisher/receipt/cleanup gate 一致，原 `catalog.render` 未改。站点组装生成并验证完整资产集合，原publisher逐资源S3/public完整验证保留，manifest带全资产证据；提交绑定覆盖配置/模板/生成实现。新增12项开启态回归含真实APT站点构建。生产锁、CAS reload、Deb全量验证、账本、48小时GC政策均保留。
+
+用户豁免Worker备份，不再要求重复备份。实际部署ID/版本/bindings/套餐已只读取得；在线bundle源码尚未取出，候选Worker仍不能宣称已移植真实在线实现。详见 `cloudflare/READONLY-REVIEW-20261130.md` 的精确事实和最小审批集合。没有创建资源或部署。
