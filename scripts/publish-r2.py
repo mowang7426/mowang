@@ -235,7 +235,7 @@ def main():
         # Finish slow depiction/assets publication before replacing live indexes.
         # Fixed paths still have a cross-object window (and client/CDN caching);
         # this is deliberately not an atomic snapshot or by-hash implementation.
-        index_names={'Packages','Packages.gz','Packages.bz2','Packages.xz'}
+        index_names={p.name for p in site.glob('Packages*') if p.is_file()}
         for p in sorted(site.rglob('*')):
             if p.is_file() and p.relative_to(site).as_posix() not in index_names|{'Release'}:
                 gate();put_verify(s3,bucket,base,p.relative_to(site).as_posix(),p.read_bytes())
