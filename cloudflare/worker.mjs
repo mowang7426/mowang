@@ -1,5 +1,5 @@
-// CANDIDATE ONLY: port of a historical local Worker, NOT verified online source.
-// Never replace production before backing up and diffing its actual bundle/config.
+// CANDIDATE ONLY: saved uploader artifact with a matching deployment receipt, NOT verified online source.
+// No new Worker backup is required; production still needs source verification and explicit approval.
 import {statsAPI, countResponse} from "./stats.mjs";
 export default {
  async fetch(request, env, ctx) {

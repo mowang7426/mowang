@@ -1,7 +1,7 @@
 # 自动详情与下载请求统计（隔离审阅，不是已部署功能）
 
 ## 交付边界
-本 PR 新增离线自动详情导出、候选 Depiction 关联、候选 R2 只读 Worker、独立 D1 日聚合统计与测试。**没有修改生产发布/导入/CAS/清理/GC/共享锁代码；没有创建 D1、改生产绑定或部署。** 当前线上 Worker 无可用登录会话，因此候选 Worker 明确来自旧本地参考，不宣称与在线版本一致。合并本 PR 也不会自动开启功能；激活需要后述单独批准与上线接线审阅。
+本 PR 新增离线自动详情导出、候选 Depiction 关联、候选 R2 只读 Worker、独立 D1 日聚合统计与测试。**没有修改生产发布门禁/导入/CAS/清理/GC/共享锁，没有生产部署、绑定或D1创建。** Cloudflare登录有效；已批准的review Worker/D1/R2完成34次小流量隔离云测，收尾关闭统计。候选可追溯到与当前部署相同回执的原上传产物，但尚未独立导出在线模块，不宣称源码一致。最新证据见 `cloudflare/SOURCE-PROVENANCE-20261130.md`。合并本 PR 也不会自动开启功能，激活仍需后述单独批准。
 
 ## 真实数据详情
 ```sh
@@ -54,4 +54,4 @@ python3 scripts/test-details.py
 
 发布侧已接入统一严格确定性投影：`scripts/catalog-projection.py`。`details-publication.json` 默认 `enabled:false`，所以本PR不会因合并自动启用新关联；仍需明确批准激活。开启态 render/validate/prospective/publisher/receipt/cleanup gate 一致，原 `catalog.render` 未改。站点组装生成并验证完整资产集合，原publisher逐资源S3/public完整验证保留，manifest带全资产证据；提交绑定覆盖配置/模板/生成实现。新增12项开启态回归含真实APT站点构建。生产锁、CAS reload、Deb全量验证、账本、48小时GC政策均保留。
 
-用户豁免Worker备份，不再要求重复备份。实际部署ID/版本/bindings/套餐已只读取得；在线bundle源码尚未取出，候选Worker仍不能宣称已移植真实在线实现。详见 `cloudflare/READONLY-REVIEW-20261130.md` 的精确事实和最小审批集合。没有创建资源或部署。
+用户豁免Worker备份，不再要求重复备份。实际部署ID/版本/bindings/套餐已只读取得；在线bundle源码尚未取出，候选Worker不能宣称已核实在线同源码。隔离资源创建、部署及测试已在独立review授权内完成，不是生产部署。补充溯源及最小差异回归见 `cloudflare/SOURCE-PROVENANCE-20261130.md`；该文档也提供只读官方支持导出请求及精确生产审批文本。

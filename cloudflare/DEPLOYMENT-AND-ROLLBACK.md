@@ -1,16 +1,16 @@
 # 分阶段上线与非破坏回退（未执行）
 
-当前所有代码仅为隔离候选。不得把本文件视为部署授权。没有执行任何 `wrangler deploy`、D1 创建/迁移或 Cloudflare 生产写操作。
+当前运行时代码仍为隔离候选，不得把本文件视为生产部署授权。已在明确批准的同名review Worker/D1/R2完成隔离云测试，累计34/100次功能HTTP请求，收尾关闭review统计；没有生产Cloudflare写操作。最新源码证据及批准边界见 `SOURCE-PROVENANCE-20261130.md`。
 
 ## 0. 上线前硬门
 
-1. 补齐 Cloudflare 当前生产 Pages 部署 ID、在线 Worker bundle 原码/模块、REPO binding、路由、环境变量名称及配置快照。校验备份 archive 可读和 SHA256。旧本地 `_worker.js` 不能代替在线源码。
-2. 本次 Dashboard 已跳转登录，没有 CF 环境变量，故这部分尚未取得。不得声称具备完整 Worker 回退能力。
+1. 已只读核实正式Pages部署、Worker版本、REPO绑定和配置。用户已豁免再次备份Worker；不再以创建或验证新Worker备份为前提。实际在线bundle模块尚未取得，已找到与当前部署ID相同回执的原上传产物，但不能据此宣称在线字节一致。
+2. Cloudflare登录有效；普通Worker导出接口对该Pages内部脚本返回404，Functions页/部署元数据不提供本轮可读源码。下一步是官方支持只读导出精确部署模块，或用户另行接受有回执关联的原上传产物基线及其残余风险。版本JSON不是源码。
 3. 核对最新 main 与本 PR 基线的差异；保留之后新增的全部 catalog 和 processed。发现新包时重新生成，绝不 reset 到旧 tag。
 4. 明确 R2 全部对象尚未备份；本备份仅保证代码/索引/配置资料范围，不能恢复丢失的全部 Deb。
 5. 用户批准测试环境、D1 创建、迁移、生产绑定/Worker 发布、PR 合并须分别确认。任何生产改动都不得由本 PR 的只读 CI 自动执行。
 
-## 1. 隔离验证（仍需批准创建云资源）
+## 1. 隔离验证（已批准并完成一轮；不代表生产授权）
 
 - 在专用测试 R2 与测试 D1，审阅后替换 `wrangler.review.toml` 占位符；默认 `STATS_ENABLED=false`。
 - 只向隔离数据库应用 `migrations/0001_download_daily.sql`。SQL 没有示例数字、事件资料或删除数据操作。

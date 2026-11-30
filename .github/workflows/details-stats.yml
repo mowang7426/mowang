@@ -50,7 +50,7 @@ jobs:
           PYTHONDONTWRITEBYTECODE: '1'
         run: python3 scripts/test-details.py
       - name: Real SQLite migration and Worker HTTP semantics (no Cloudflare credentials)
-        run: node --test cloudflare/test-stats.mjs scripts/test-detail-ui.mjs
+        run: node --test cloudflare/test-stats.mjs cloudflare/test-provenance.mjs scripts/test-detail-ui.mjs
       - name: Export full catalog, review candidate only, verify no tracked changes
         env:
           PYTHONDONTWRITEBYTECODE: '1'
