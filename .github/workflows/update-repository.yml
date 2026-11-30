@@ -26,9 +26,10 @@ on:
 permissions:
   contents: read
 
-# Same group for all production publishers; no cancellation in the critical section.
+# Production publishers retain their shared mutex; read-only PRs have a
+# distinct queue and cannot hold up or be held up by a production schedule.
 concurrency:
-  group: ${{ startsWith(github.ref, 'refs/heads/catalog-e2e/') && github.ref || 'r2-production-publication' }}
+  group: ${{ github.event_name == 'pull_request' && format('r2-pr-readonly-{0}', github.event.pull_request.number) || (startsWith(github.ref, 'refs/heads/catalog-e2e/') && github.ref || 'r2-production-publication') }}
   cancel-in-progress: false
 
 jobs:
@@ -39,8 +40,44 @@ jobs:
     uses: ./.github/workflows/catalog-foundation.yml
     permissions:
       contents: read
+  # A depiction-template-only PR must not run the legacy regression job: its
+  # full archive/remote APT check downloads ~4GB of 1599 DEBs. This gate has
+  # no credentials and fails open to the full job for all other changed paths.
+  scope:
+    runs-on: ubuntu-latest
+    outputs:
+      full: ${{ steps.paths.outputs.full }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/debs/
+      - id: paths
+        env:
+          EVENT: ${{ github.event_name }}
+        run: |
+          if [ "$EVENT" != pull_request ]; then
+            echo 'full=true' >> "$GITHUB_OUTPUT"
+          else
+            git diff --name-only HEAD^1 HEAD^2 > "$RUNNER_TEMP/changed-paths"
+            python3 - <<'PY'
+          import os
+          from pathlib import Path
+          changed = set(Path(os.environ['RUNNER_TEMP'], 'changed-paths').read_text().splitlines())
+          detail_only = {'scripts/build-details.py', 'scripts/test-details.py',
+                         '.github/workflows/details-stats.yml',
+                         '.github/workflows/update-repository.yml'}
+          with open(os.environ['GITHUB_OUTPUT'], 'a') as out:
+              print('full=' + str(not changed or not changed <= detail_only).lower(), file=out)
+          PY
+          fi
   regression:
-    if: "!startsWith(github.ref, 'refs/heads/catalog-e2e/')"
+    needs: scope
+    if: needs.scope.outputs.full == 'true' && !startsWith(github.ref, 'refs/heads/catalog-e2e/')
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4

@@ -100,12 +100,38 @@ def render_html(record, base):
     return re.sub(r'\{\{([A-Z_]+)\}\}',lambda m:substitutions[m[1]],template)
 
 
-def sileo(record):
-    f=metadata(record)
-    views=[{'class':'DepictionSubheaderView','title':f.get('name') or f['package']}, {'class':'DepictionLabelView','text':f.get('description') or '未提供描述','numberOfLines':0}, {'class':'DepictionLabelView','text':'版本 '+f['version']+' · 架构 '+f['architecture'],'numberOfLines':0}, {'class':'DepictionLabelView','text':f.get('changelog') or f.get('changes') or '未提供更新日志','numberOfLines':0}]
-    for field in ['depiction','sileodepiction','homepage']:
-        link=safe_link(f.get(field,''))
-        if link: views.append({'class':'DepictionButtonView','title':'作者原始入口：'+field,'action':link})
+def markdown_plain(value):
+    """Escape catalog text as Markdown *text*, never markup or active links."""
+    value = str(value).replace('&', '&amp;').replace('<', '&lt;').replace('>', '&gt;')
+    return re.sub(r'([\\`*_{}\[\]()#+.!|~-])', r'\\\1', value)
+
+
+def sileo(record, base=DEFAULT_BASE):
+    f = metadata(record)
+    # Original author entry takes precedence. Keep even its generated (unused)
+    # JSON byte-for-byte stable; only automatic depictions get the new layout.
+    if f.get('depiction') or f.get('sileodepiction'):
+        views=[{'class':'DepictionSubheaderView','title':f.get('name') or f['package']}, {'class':'DepictionLabelView','text':f.get('description') or '未提供描述','numberOfLines':0}, {'class':'DepictionLabelView','text':'版本 '+f['version']+' · 架构 '+f['architecture'],'numberOfLines':0}, {'class':'DepictionLabelView','text':f.get('changelog') or f.get('changes') or '未提供更新日志','numberOfLines':0}]
+        for field in ['depiction','sileodepiction','homepage']:
+            link=safe_link(f.get(field,''))
+            if link: views.append({'class':'DepictionButtonView','title':'作者原始入口：'+field,'action':link})
+        return {'class':'DepictionTabView','tintColor':'#7060E8','tabs':[{'class':'DepictionStackView','tabname':'详情','views':views}]}
+
+    base = base_url(base)
+    title = f.get('name') or f['package']
+    description = f.get('description') or 'Catalog 未提供描述。'
+    log = f.get('changelog') or f.get('changes') or 'Catalog 未提供更新日志；不根据版本号推断变更。'
+    views = [
+        {'class':'DepictionHeaderView','title':'关于此插件'},
+        {'class':'DepictionMarkdownView','markdown':'### '+markdown_plain(title)+'\n\n'+markdown_plain(description),'useSpacing':True},
+        {'class':'DepictionTableTextView','title':'版本 / 架构','text':f['version']+' / '+f['architecture']},
+        {'class':'DepictionTableTextView','title':'包标识','text':f['package']},
+        {'class':'DepictionHeaderView','title':'更新日志'},
+        {'class':'DepictionLabelView','text':log,'numberOfLines':0},
+        {'class':'DepictionHeaderView','title':'下载请求统计'},
+        {'class':'DepictionLabelView','text':'原生 JSON 不显示实时数字。点击下方按钮访问现有 HTML 统计页；下载请求计数不等于安装数，且可能缓存。','numberOfLines':0},
+        {'class':'DepictionButtonView','text':'查看网页与实时统计 ↗','action':base+detail_path(record),'openExternal':True},
+    ]
     return {'class':'DepictionTabView','tintColor':'#7060E8','tabs':[{'class':'DepictionStackView','tabname':'详情','views':views}]}
 
 
@@ -126,7 +152,7 @@ def generate(root, output, base=DEFAULT_BASE, candidate=None):
     for r in records:
         f=metadata(r); dest=output/detail_path(r); dest.parent.mkdir(parents=True)
         dest.write_text(render_html(r,base),encoding='utf-8')
-        (dest.parent/'sileo.json').write_bytes(c.encoded(sileo(r)))
+        (dest.parent/'sileo.json').write_bytes(c.encoded(sileo(r,base)))
         key=package_key(r['identity']['package'])
         entry={'record':r['id'],'package':f['package'],'version':f['version'],'architecture':f['architecture'],'sha256':r['sha256'],'detail':detail_path(r)}
         packages.setdefault(key,{'schema':1,'package':f['package'],'objects':[],'records':[]})

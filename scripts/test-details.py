@@ -106,10 +106,43 @@ class Details(unittest.TestCase):
         self.assertIn('fixed issue 7\nmore from author',d.render_html(r,d.DEFAULT_BASE))
 
     def test_sileo_schema_has_real_fields_and_no_fake_counts(self):
-        value=d.sileo(record(b'Description: Real description\n'))
+        r=record(b'Description: Real description\n')
+        value=d.sileo(r)
         self.assertEqual(value['class'],'DepictionTabView')
-        self.assertIn('Real description',json.dumps(value))
+        views=value['tabs'][0]['views']
+        self.assertEqual([v['class'] for v in views],['DepictionHeaderView','DepictionMarkdownView','DepictionTableTextView','DepictionTableTextView','DepictionHeaderView','DepictionLabelView','DepictionHeaderView','DepictionLabelView','DepictionButtonView'])
+        self.assertIn('Real description',views[1]['markdown'])
+        self.assertIn('未提供更新日志',views[5]['text'])
         self.assertNotIn('stats',json.dumps(value))
+        self.assertEqual(views[-1],{'class':'DepictionButtonView','text':'查看网页与实时统计 ↗','action':d.DEFAULT_BASE+d.detail_path(r),'openExternal':True})
+
+    def test_author_entry_generated_json_remains_legacy_bytes(self):
+        r=record(b'Description: old\nDepiction: https://author.invalid/page\nHomepage: javascript:alert(1)\n')
+        views=d.sileo(r)['tabs'][0]['views']
+        self.assertEqual(views[0],{'class':'DepictionSubheaderView','title':'org.test.real'})
+        self.assertEqual(views[-1],{'class':'DepictionButtonView','title':'作者原始入口：depiction','action':'https://author.invalid/page'})
+        self.assertFalse(any(v.get('action','').startswith('javascript:') for v in views))
+
+    def test_special_long_markdown_is_plain_not_links_or_html(self):
+        injection=b'Name: [open](javascript:alert(1)) <img src=x onerror=alert(2)>\nDescription: https://evil.invalid/ ![x](https://evil.invalid/p.png) <script>alert(3)</script>\n '+b'*'*12000+b'\n'
+        r=record(injection)
+        views=d.sileo(r)['tabs'][0]['views']
+        md=views[1]['markdown']
+        self.assertIn('\\[open\\]\\(javascript:',md)
+        self.assertIn('&lt;img',md)
+        self.assertNotIn('<script>',md)
+        self.assertNotIn('![x](',md)
+        self.assertGreater(len(md),12000)
+        self.assertEqual([v['action'] for v in views if 'action' in v],[d.DEFAULT_BASE+d.detail_path(r)])
+
+    def test_repeated_package_version_architecture_still_distinct_actions(self):
+        a=record(blob='b'*40);b=record(blob='c'*40)
+        self.assertNotEqual(a['id'],b['id'])
+        for r in [a,b]:
+            views=d.sileo(r,'https://review.invalid/path/')['tabs'][0]['views']
+            self.assertEqual(views[-1]['action'],'https://review.invalid/path/'+d.detail_path(r))
+            self.assertEqual(views[2]['text'],'1.0 / iphoneos-arm64')
+        self.assertNotEqual(d.sileo(a)['tabs'][0]['views'][-1]['action'],d.sileo(b)['tabs'][0]['views'][-1]['action'])
 
     def test_generation_immutable_deterministic_and_shared_mapping(self):
         with tempfile.TemporaryDirectory() as tmp:
