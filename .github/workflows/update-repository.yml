@@ -3,9 +3,9 @@ name: Publish complete R2 APT repository
 on:
   push:
     branches: [main]
-    paths: ['debs/**', 'packages/**', 'catalog-state/**', 'build.sh', 'check-debs.sh', 'validate-repo.sh', 'depictions/**', 'assets/**', 'scripts/**', '.github/workflows/update-repository.yml', 'CydiaIcon.png', 'index.html', 'sileo-featured.json']
+    paths: ['debs/**', 'packages/**', 'catalog-state/**', 'details-publication.json', 'detail-assets/**', 'build.sh', 'check-debs.sh', 'validate-repo.sh', 'depictions/**', 'assets/**', 'scripts/**', '.github/workflows/update-repository.yml', 'CydiaIcon.png', 'index.html', 'sileo-featured.json']
   pull_request:
-    paths: ['debs/**', 'packages/**', 'catalog-state/**', 'build.sh', 'check-debs.sh', 'validate-repo.sh', 'scripts/**', '.github/workflows/**']
+    paths: ['debs/**', 'packages/**', 'catalog-state/**', 'details-publication.json', 'detail-assets/**', 'build.sh', 'check-debs.sh', 'validate-repo.sh', 'scripts/**', '.github/workflows/**']
   workflow_dispatch:
     inputs:
       approved_plan_sha:

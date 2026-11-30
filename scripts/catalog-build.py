@@ -72,7 +72,7 @@ def prospective(root):
         with tempfile.TemporaryDirectory(prefix='catalog-prospective-') as directory:
             record,_=importer.archived_record(root,path,blob,Path(directory))
             records.append(record)
-    rendered=c.render(records)
+    rendered=c.publication_render(records,root)
     print('Read-only prospective catalog: %d records; no upload/CAS/secrets'%len(records))
     return rendered
 
@@ -92,7 +92,7 @@ def main():
         Path(args.output).write_bytes(prospective(root))
         return
     records, ledger = check(root)
-    rendered = c.render(records)
+    rendered = c.publication_render(records, root)
     if args.action == 'render':
         Path(args.output).write_bytes(rendered)
     elif args.action == 'validate' and Path(args.output).read_bytes() != rendered:

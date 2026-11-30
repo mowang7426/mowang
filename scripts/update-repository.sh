@@ -100,6 +100,17 @@ if p.exists():
         if 'source-banner.jpg' in b.get('url',''):b['url']=sys.argv[2].rstrip('/')+'/assets/source-banner.jpg'
     p.write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n')
 PY
+# Generate and verify reserved details from the same authoritative catalog.
+if [[ -f details-publication.json ]]; then
+  python3 - "$site_dir" <<'PY'
+import sys
+sys.path.insert(0, 'scripts')
+import catalog as c
+records, _ = c.load_catalog('.')
+c.projection().stage(records, '.', sys.argv[1])
+c.projection().verify(records, '.', sys.argv[1])
+PY
+fi
 # Pages runs no Jekyll over the site.
 touch "$site_dir/.nojekyll"
 # Never publish a DEB or an oversized Pages artifact.

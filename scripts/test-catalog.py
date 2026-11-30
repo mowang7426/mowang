@@ -214,7 +214,7 @@ class CleanupGates(unittest.TestCase):
         self.plan = c.cleanup_plan(self.records, self.ledger, self.snapshot, COMMIT, TREE)
         self.receipt = {'commit': COMMIT, 'success': True,
                         'catalog_sha256': c.sha(c.encoded(sorted(self.records, key=lambda r: r['id']))),
-                        'index_sha256': c.sha(c.render(sorted(self.records, key=lambda r: r['id']))),
+                        'index_sha256': c.sha(c.publication_render(sorted(self.records, key=lambda r: r['id']))),
                         'verified_objects': {r['object_key']: {'sha256': r['sha256'], 'size': r['size'],
                             'head_metadata_verified': True, 'full_get_hash_verified': True} for r in self.records}}
 

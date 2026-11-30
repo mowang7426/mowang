@@ -55,6 +55,19 @@ def snapshot(root, commit):
         raise ValueError('untracked or missing catalog records')
     if c.pending(c.tree_snapshot(root, commit), ledger):
         raise ValueError('pending inbox uploads must be imported and CAS-committed before publication')
+    config_path = 'details-publication.json'
+    committed_config = subprocess.run(['git','-C',str(root),'cat-file','-e',commit+':'+config_path], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL).returncode == 0
+    if committed_config or (root/config_path).exists():
+        names = [config_path]
+        if c.projection().config(root):
+            names += ['scripts/catalog.py','scripts/catalog-projection.py','scripts/build-details.py','detail-assets/template.html','detail-assets/detail.css','detail-assets/detail.js']
+        for name in names:
+            path = root/name
+            if path.is_symlink() or not path.is_file():
+                raise ValueError('missing committed detail projection input')
+            committed = subprocess.check_output(['git','-C',str(root),'show',commit+':'+name])
+            if committed != path.read_bytes():
+                raise ValueError('uncommitted detail projection input: '+name)
     return records, ledger
 
 
@@ -154,8 +167,13 @@ def verify_objects(s3, bucket, base, records, owner, previous=None, gate=lambda:
 
 def receipt(records, commit, site, objects, verified, attestations, base, run_id, manifest_bytes):
     ordered = sorted(records, key=lambda r: r['id'])
-    if (Path(site) / 'Packages').read_bytes() != c.render(ordered):
+    if (Path(site) / 'Packages').read_bytes() != c.publication_render(ordered):
         raise ValueError('published index is not the exact committed catalog rendering')
+    details = c.projection().verify(ordered, '.', site) if Path('details-publication.json').exists() else {}
+    if details:
+        manifest = c.loads(manifest_bytes)
+        if manifest.get('details', {}).get('assets') != details:
+            raise ValueError('manifest detail coverage differs from committed projection')
     expected, _, _ = catalog_objects(records)
     if set(objects) != set(expected) or set(verified) != set(expected) or set(attestations) != set(expected):
         raise ValueError('incomplete receipt coverage')
@@ -165,7 +183,7 @@ def receipt(records, commit, site, objects, verified, attestations, base, run_id
             raise ValueError('invalid object evidence')
     return {'schema': 1, 'success': True, 'commit': commit, 'run_id': run_id,
             'base': base, 'catalog_sha256': c.sha(c.encoded(ordered)),
-            'index_sha256': c.sha(c.render(ordered)),
+            'index_sha256': c.sha(c.publication_render(ordered)),
             'release_sha256': c.sha((Path(site) / 'Release').read_bytes()),
             'manifest_sha256': c.sha(manifest_bytes), 'records': len(records),
             'verified_objects': verified, 'object_attestations': attestations,
