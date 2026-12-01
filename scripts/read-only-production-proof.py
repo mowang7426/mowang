@@ -28,7 +28,7 @@ for label,base in [('formal','https://mowang-repo.pages.dev/'),('canonical','htt
   elif line.startswith(' ') and section in {'MD5Sum','SHA1','SHA256','SHA512'}:
    digest,size,name=line.split();algo={'MD5Sum':'md5','SHA1':'sha1','SHA256':'sha256','SHA512':'sha512'}[section];data=files[name];rows.append({'algorithm':algo,'file':name,'valid':len(data)==int(size) and hashlib.new(algo,data).hexdigest()==digest})
  arches=[]
- for stanza in files['Packages'].decode().split('\n\n'):
+ for stanza in files['Packages'].decode('utf-8','surrogateescape').split('\n\n'):
   fields=dict(line.split(': ',1) for line in stanza.splitlines() if ': ' in line and not line.startswith(' '))
   if fields.get('Package')=='com.mowang.airpodspopup' and fields.get('Version')=='0.0.34':arches.append({k:fields.get(k) for k in ['Package','Version','Architecture','SHA256','Size','Filename']})
  out['endpoints'][label]={'hash_checks':rows,'hash_checks_valid':len(rows)==16 and all(x['valid'] for x in rows),'decompression_valid':all(fn(files['Packages.'+ext])==files['Packages'] for ext,fn in [('gz',gzip.decompress),('bz2',bz2.decompress),('xz',lzma.decompress)]),'airpods_0034':arches,'files':{k:{'size':len(v),'sha256':hashlib.sha256(v).hexdigest()} for k,v in files.items()}}
