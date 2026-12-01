@@ -168,6 +168,31 @@ def publish_detail_asset(s3,bucket,base,key,data,expected,gate):
     print('Reused and S3/public verified '+key+' '+sha(data),flush=True)
 
 
+def publish_assets(s3,bucket,base,site,index_names,detail_assets,gate):
+    """Bounded parallelism only for disjoint, strictly projected detail keys.
+
+    Every helper retains both full freshness/lock gates and all reads/fences.
+    Batches never exceed four: on an error only the current batch can finish;
+    no next batch or live index/Release/manifest/receipt is started.
+    """
+    from concurrent.futures import ThreadPoolExecutor
+    details=[]
+    for path in sorted(site.rglob('*')):
+        if not path.is_file():continue
+        key=path.relative_to(site).as_posix()
+        if key in index_names|{'Release'}:continue
+        if key in detail_assets:
+            details.append((key,path))
+        else:
+            gate();put_verify(s3,bucket,base,key,path.read_bytes())
+    def detail(item):
+        key,path=item
+        publish_detail_asset(s3,bucket,base,key,path.read_bytes(),detail_assets[key],gate)
+    with ThreadPoolExecutor(max_workers=4) as workers:
+        for start in range(0,len(details),4):
+            list(workers.map(detail,details[start:start+4]))
+
+
 def verify_indexes(site):
     import gzip,bz2,lzma
     raw=(site/'Packages').read_bytes()
@@ -284,13 +309,7 @@ def main():
         # Fixed paths still have a cross-object window (and client/CDN caching);
         # this is deliberately not an atomic snapshot or by-hash implementation.
         index_names={p.name for p in site.glob('Packages*') if p.is_file()}
-        for p in sorted(site.rglob('*')):
-            if p.is_file() and p.relative_to(site).as_posix() not in index_names|{'Release'}:
-                key=p.relative_to(site).as_posix();data=p.read_bytes()
-                if key in detail_assets:
-                    publish_detail_asset(s3,bucket,base,key,data,detail_assets[key],gate)
-                else:
-                    gate();put_verify(s3,bucket,base,key,data)
+        publish_assets(s3,bucket,base,site,index_names,detail_assets,gate)
         # Short final commit segment: retain every per-object freshness, lock,
         # ownership, CAS and authenticated/public verification gate, then Release.
         for name in sorted(index_names):
