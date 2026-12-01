@@ -167,6 +167,51 @@ class Reuse(unittest.TestCase):
 
 catalog_fixture=load('catalog_fixture','test-catalog-publication.py')
 
+class BoundedAssets(unittest.TestCase):
+    def setUp(self):
+        import tempfile
+        self.tmp=tempfile.TemporaryDirectory();self.site=Path(self.tmp.name)
+        self.keys=['depictions/auto/%02d.json'%i for i in range(12)]
+        self.expected={k:{'sha256':p.sha(DATA),'size':len(DATA)} for k in self.keys}
+        for key in self.keys:
+            path=self.site/key;path.parent.mkdir(parents=True,exist_ok=True);path.write_bytes(DATA)
+        for key in ['Packages','Release','assets/author.png']:
+            path=self.site/key;path.parent.mkdir(parents=True,exist_ok=True);path.write_bytes(b'original')
+    def tearDown(self):self.tmp.cleanup()
+    def test_four_disjoint_candidates_run_together_with_no_duplicates(self):
+        import threading
+        barrier=threading.Barrier(4,timeout=5);lock=threading.Lock();seen=[];active=0;peak=0
+        def worker(s,b,base,key,data,expected,gate):
+            nonlocal active,peak
+            with lock:active+=1;peak=max(peak,active);seen.append(key)
+            barrier.wait()
+            with lock:active-=1
+        with patch.object(p,'publish_detail_asset',side_effect=worker),patch.object(p,'put_verify') as writer:
+            gate=Mock();p.publish_assets(None,'bucket',BASE,self.site,{'Packages'},self.expected,gate)
+        self.assertEqual(sorted(seen),self.keys);self.assertEqual(peak,4)
+        self.assertEqual([call.args[3] for call in writer.call_args_list],['assets/author.png'])
+        gate.assert_called_once()
+    def test_failed_batch_never_submits_later_batches_or_live_indexes(self):
+        import threading
+        seen=[];barrier=threading.Barrier(4,timeout=5)
+        def worker(s,b,base,key,*rest):
+            seen.append(key);barrier.wait()
+            if key==self.keys[0]:raise RuntimeError('lost lock')
+        with patch.object(p,'publish_detail_asset',side_effect=worker),patch.object(p,'put_verify') as writer:
+            with self.assertRaises(RuntimeError):p.publish_assets(None,'bucket',BASE,self.site,{'Packages'},self.expected,Mock())
+        self.assertEqual(sorted(seen),self.keys[:4])
+        self.assertEqual([call.args[3] for call in writer.call_args_list],['assets/author.png'])
+    def test_actual_helpers_keep_all_per_asset_gates_and_full_reads(self):
+        s=S3()
+        for key in self.keys:s.data[key]=DATA;s.meta[key]=stamp()
+        gate=Mock()
+        with patch.object(p,'public',side_effect=lambda base,key:DATA if key in self.expected else b'original'):
+            p.publish_assets(s,'bucket',BASE,self.site,{'Packages'},self.expected,gate)
+        self.assertEqual(gate.call_count,2*len(self.keys)+1)
+        self.assertTrue(all(key not in s.puts for key in self.keys))
+        self.assertEqual(s.puts,['assets/author.png'])
+
+
 class Pipeline(unittest.TestCase):
     def setUp(self):
         self.fixture=catalog_fixture.Pipeline('test_empty_inbox_publishes_complete_catalog_and_receipt')
