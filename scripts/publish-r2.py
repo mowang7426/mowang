@@ -121,6 +121,78 @@ def put_verify(s3,bucket,base,key,data,immutable=False):
         raise ValueError('published object verification failed: '+key)
     print('Published and S3/public verified '+key+' '+sha(data),flush=True)
 
+def publish_detail_asset(s3,bucket,base,key,data,expected,gate):
+    """Reuse only a byte-verified committed projection; paths are NOT immutable.
+
+    A single GET binds body, metadata and ETag to one observation. A final
+    conditional HEAD fences replacement during the public read. Neither an
+    ETag nor metadata is a substitute for reading and hashing the whole body.
+    On a missing/changed owned object use the original CAS writer (including
+    its independent observation); access failures and races never mean reuse.
+    """
+    if (not key.startswith('depictions/auto/') or
+        expected != {'sha256':sha(data),'size':len(data)}):
+        raise ValueError('unverified detail reuse candidate: '+key)
+    gate()
+    try:
+        observed=s3.get_object(Bucket=bucket,Key=key)
+    except ClientError as e:
+        if e.response['ResponseMetadata']['HTTPStatusCode']!=404:raise
+        gate();put_verify(s3,bucket,base,key,data)
+        return
+    try:
+        existing=observed['Body'].read()
+    finally:
+        observed['Body'].close()
+    meta=observed.get('Metadata',{})
+    if meta.get('owner')!=OWNER or meta.get('owner-version')!='1':
+        raise ValueError('refuse reuse of external object: '+key)
+    valid_meta={'sha256':sha(data),'size':str(len(data)),
+                'owner':OWNER,'owner-version':'1'}
+    if (existing!=data or len(existing)!=len(data) or sha(existing)!=sha(data) or
+        observed.get('ContentLength')!=len(data) or
+        any(meta.get(k)!=v for k,v in valid_meta.items())):
+        gate();put_verify(s3,bucket,base,key,data)
+        return
+    etag=observed.get('ETag')
+    if not isinstance(etag,str) or not etag:
+        raise ValueError('missing detail observation ETag: '+key)
+    visible=public(base,key)
+    if visible!=data or len(visible)!=len(data) or sha(visible)!=sha(data):
+        raise ValueError('reused detail public verification failed: '+key)
+    head=s3.head_object(Bucket=bucket,Key=key,IfMatch=etag)
+    if (head.get('ETag')!=etag or head.get('ContentLength')!=len(data) or
+        any(head.get('Metadata',{}).get(k)!=v for k,v in valid_meta.items())):
+        raise ValueError('detail changed during reuse verification: '+key)
+    gate()
+    print('Reused and S3/public verified '+key+' '+sha(data),flush=True)
+
+
+def publish_assets(s3,bucket,base,site,index_names,detail_assets,gate):
+    """Bounded parallelism only for disjoint, strictly projected detail keys.
+
+    Every helper retains both full freshness/lock gates and all reads/fences.
+    Batches never exceed four: on an error only the current batch can finish;
+    no next batch or live index/Release/manifest/receipt is started.
+    """
+    from concurrent.futures import ThreadPoolExecutor
+    details=[]
+    for path in sorted(site.rglob('*')):
+        if not path.is_file():continue
+        key=path.relative_to(site).as_posix()
+        if key in index_names|{'Release'}:continue
+        if key in detail_assets:
+            details.append((key,path))
+        else:
+            gate();put_verify(s3,bucket,base,key,path.read_bytes())
+    def detail(item):
+        key,path=item
+        publish_detail_asset(s3,bucket,base,key,path.read_bytes(),detail_assets[key],gate)
+    with ThreadPoolExecutor(max_workers=4) as workers:
+        for start in range(0,len(details),4):
+            list(workers.map(detail,details[start:start+4]))
+
+
 def verify_indexes(site):
     import gzip,bz2,lzma
     raw=(site/'Packages').read_bytes()
@@ -177,6 +249,7 @@ def main():
             subprocess.run(['git','cat-file','-e',commit+':catalog-state/processed.json'],
                 stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL).returncode==0)
         records=verified=attestations=None
+        detail_assets={}
         if catalog_mode:
             # Never fall back to stale inbox blobs when permanent records exist.
             # Pending uploads must already have passed archive validation, R2
@@ -236,9 +309,7 @@ def main():
         # Fixed paths still have a cross-object window (and client/CDN caching);
         # this is deliberately not an atomic snapshot or by-hash implementation.
         index_names={p.name for p in site.glob('Packages*') if p.is_file()}
-        for p in sorted(site.rglob('*')):
-            if p.is_file() and p.relative_to(site).as_posix() not in index_names|{'Release'}:
-                gate();put_verify(s3,bucket,base,p.relative_to(site).as_posix(),p.read_bytes())
+        publish_assets(s3,bucket,base,site,index_names,detail_assets,gate)
         # Short final commit segment: retain every per-object freshness, lock,
         # ownership, CAS and authenticated/public verification gate, then Release.
         for name in sorted(index_names):
