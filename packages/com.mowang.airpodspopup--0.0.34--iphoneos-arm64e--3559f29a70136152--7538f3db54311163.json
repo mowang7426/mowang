@@ -1,0 +1,18 @@
+{
+  "id": "com.mowang.airpodspopup--0.0.34--iphoneos-arm64e--3559f29a70136152--7538f3db54311163",
+  "identity": {
+    "architecture": "iphoneos-arm64e",
+    "package": "com.mowang.airpodspopup",
+    "version": "0.0.34"
+  },
+  "metadata_b64": "UGFja2FnZTogY29tLm1vd2FuZy5haXJwb2RzcG9wdXAKVmVyc2lvbjogMC4wLjM0CkFyY2hpdGVjdHVyZTogaXBob25lb3MtYXJtNjRlCk1haW50YWluZXI6IG1vd2FuZwpJbnN0YWxsZWQtU2l6ZTogNzAKRGVwZW5kczogZmlybXdhcmUgKD49IDE2LjApLCBtb2JpbGVzdWJzdHJhdGUKRmlsZW5hbWU6IGRlYnMvY29tLm1vd2FuZy5haXJwb2RzcG9wdXBfMC4wLjM0X2lwaG9uZW9zLWFybTY0ZS5kZWIKU2l6ZTogMjg5NgpNRDVzdW06IDNkNDQ1ZWJlMWY3NzI0ODRhMjgwODZjNmY0NDY5Yjc3ClNIQTE6IGEyOWFkOTgwOThiZDVlODMxMjI2ZGNmODM4NDE3NTNmZjAzNGNjNDcKU0hBMjU2OiAzNTU5ZjI5YTcwMTM2MTUyZmZhN2FkYjQ0NmMxNGQ0YmZlZDliNjE2MzBmMjFlOWY3ZjEyYzllN2ExNDI4OGRmClNlY3Rpb246IFR3ZWFrcwpEZXNjcmlwdGlvbjog5L+d55WZIEFpclBvZHMg57O757uf5Y6f55Sf55S16YeP5Y2h54mH5LiO5Yqo55S744CCCkF1dGhvcjogbW93YW5nCkljb246IGh0dHBzOi8vb3duZ29hbC1kZXYuZ2l0aHViLmlvL0FwZWxpbi9pY29ucy93aWtpLnFhcS5hcGVsaW4uZGV2LnR3ZWFrLnBuZwpOYW1lOiBBaXJQb2RzIOWOn+eUn+W8ueeqlw==",
+  "metadata_sha256": "e0526ff07147e9d9b1d19041ce9d467bc23bde186219a6fc06247b75746d6805",
+  "object_key": "debs/3559f29a70136152ffa7adb446c14d4bfed9b61630f21e9f7f12c9e7a14288df.deb",
+  "schema": 1,
+  "sha256": "3559f29a70136152ffa7adb446c14d4bfed9b61630f21e9f7f12c9e7a14288df",
+  "size": 2896,
+  "source": {
+    "filename_b64": "ZGVicy9jb20ubW93YW5nLmFpcnBvZHNwb3B1cF8wLjAuMzRfaXBob25lb3MtYXJtNjRlLmRlYg==",
+    "git_blob": "6d50f91e222b7b800082849b091dc8a5a18fa9bd"
+  }
+}

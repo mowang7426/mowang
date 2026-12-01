@@ -1,0 +1,18 @@
+{
+  "id": "com.netskao.batterycycletime--0.2.2-6--iphoneos-arm64--1b45e8f8b7a3c3e5--fd499b9120affe6d",
+  "identity": {
+    "architecture": "iphoneos-arm64",
+    "package": "com.netskao.batterycycletime",
+    "version": "0.2.2-6"
+  },
+  "metadata_b64": "UGFja2FnZTogY29tLm5ldHNrYW8uYmF0dGVyeWN5Y2xldGltZQpWZXJzaW9uOiAwLjIuMi02CkFyY2hpdGVjdHVyZTogaXBob25lb3MtYXJtNjQKTWFpbnRhaW5lcjogSHVheXVhcmMKSW5zdGFsbGVkLVNpemU6IDQwNApEZXBlbmRzOiBtb2JpbGVzdWJzdHJhdGUsIHByZWZlcmVuY2Vsb2FkZXIsIGZpcm13YXJlICg+PSAxNS4wKQpGaWxlbmFtZTogZGVicy/nlLXmsaDlkajmnJ8t5bGP5bmV5L2/55So5oOF5Ya157uf6K6hXzAuMi4yLTZfaXBob25lb3MtYXJtNjQuZGViClNpemU6IDM4NTIwCk1ENXN1bTogMGVlY2Y5MWNkNjJlMjJmZGRlOGY0NmUxNmE0ZDdmYmQKU0hBMTogZTdlZjQ4YjlhMDNlODcxMGI4ODY1ZjE5OWYyMzQxNjY1ODkxMjkzMgpTSEEyNTY6IDFiNDVlOGY4YjdhM2MzZTVmODJjZmY1OTU2ZmZjMWEyYjI1MDcyMGZiMzFiMDdjM2QyNDA3OTE0ZWZmMzlkMWMKU2VjdGlvbjogVHdlYWtzCkRlc2NyaXB0aW9uOiDorrDlvZXkuIrmrKHmi5TmjonlhYXnlLXlmajkuYvlkI7nmoTkuq7lsY/ml7bplb/kuI7nhoTlsY/ml7bplb/vvIznp5Lnuqflrp7ml7bliLfmlrDjgIIKIOWxj+W5leS6ri/nga3nirbmgIHkuI3lho3kvp3otZbns7vnu5/pgJrnn6XvvIzogIzmmK/mr48gNSDnp5Llrp7mtYvkuIDmrKHvvIjog4zlhYnmjqfliLblmagg4oaSIGRpc3BsYXlTdGF0dXMg4oaSIOmUgeWxj+eKtuaAge+8ie+8jAog6K6+572u6aG15oyJIDEg56eS5Yi35paw5bm25oyJ5pyA6L+R6YeH5qC35aSW5o6o77yM5Zug5q2k5pWw5a2X5Lya5YOP56eS6KGo5LiA5qC36L+e57ut6Lez5Yqo44CCCiDmj5LnlLXljbPlhrvnu5PmnKzova7mlbDlgLzvvIzmi5Tnur/lkI7ph43mlrDlvIDlp4vnu5/orqHjgIIKQXV0aG9yOiBOdG9uaWEKSWNvbjogaHR0cHM6Ly9yYXcuZ2l0aHVidXNlcmNvbnRlbnQuY29tL3l0ajI5MTE0ODIwNy1kZXNpZ24vTnRvbmlhLVByZWZlcmVuY2VMb2FkZXIvYmF0dGVyeS1jeWNsZS10aW1lL0JhdHRlcnlDeWNsZVRpbWUvaWNvbi9pY29uLXNpbGVvLnBuZwpOYW1lOiDnlLXmsaDlkajmnJ8t5bGP5bmV5L2/55So5oOF5Ya157uf6K6h",
+  "metadata_sha256": "840e0f29b061cba73bdcf42107d9999c2f800e5304032e468bac20923ef81826",
+  "object_key": "debs/1b45e8f8b7a3c3e5f82cff5956ffc1a2b250720fb31b07c3d2407914eff39d1c.deb",
+  "schema": 1,
+  "sha256": "1b45e8f8b7a3c3e5f82cff5956ffc1a2b250720fb31b07c3d2407914eff39d1c",
+  "size": 38520,
+  "source": {
+    "filename_b64": "ZGVicy/nlLXmsaDlkajmnJ8t5bGP5bmV5L2/55So5oOF5Ya157uf6K6hXzAuMi4yLTZfaXBob25lb3MtYXJtNjQuZGVi",
+    "git_blob": "7f949b6cf8040e09832bf5f5e6bde28301201b3a"
+  }
+}
