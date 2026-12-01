@@ -97,6 +97,7 @@ jobs:
           python3 scripts/test-publish-indexes.py
           python3 scripts/test-r2-migration.py
           python3 scripts/test-r2-production.py
+          python3 scripts/test-detail-reuse.py
           python3 scripts/test-catalog.py
           python3 scripts/test-catalog-bootstrap.py
           python3 scripts/test-catalog-publication.py
