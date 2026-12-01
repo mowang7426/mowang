@@ -232,9 +232,18 @@ def main():
                 existing=read(s3,bucket,snap)
                 if existing is None:put_verify(s3,bucket,base,snap,p.read_bytes())
                 elif existing!=p.read_bytes():print('Snapshot already retained from earlier run: '+snap,flush=True)
+        # Finish slow depiction/assets publication before replacing live indexes.
+        # Fixed paths still have a cross-object window (and client/CDN caching);
+        # this is deliberately not an atomic snapshot or by-hash implementation.
+        index_names={p.name for p in site.glob('Packages*') if p.is_file()}
         for p in sorted(site.rglob('*')):
-            if p.is_file() and p.name!='Release':
+            if p.is_file() and p.relative_to(site).as_posix() not in index_names|{'Release'}:
                 gate();put_verify(s3,bucket,base,p.relative_to(site).as_posix(),p.read_bytes())
+        # Short final commit segment: retain every per-object freshness, lock,
+        # ownership, CAS and authenticated/public verification gate, then Release.
+        for name in sorted(index_names):
+            p=site/name
+            gate();put_verify(s3,bucket,base,name,p.read_bytes())
         gate();put_verify(s3,bucket,base,'Release',(site/'Release').read_bytes())
         # Read all public indexes back after Release, not just PUT responses.
         for p in site.glob('Packages*'):
