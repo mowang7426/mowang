@@ -1,0 +1,18 @@
+{
+  "id": "com.doimty.vedette--1.1.15-1--iphoneos-arm64--cb99bdc07ee6fef7--60422bd601b7aad4",
+  "identity": {
+    "architecture": "iphoneos-arm64",
+    "package": "com.doimty.vedette",
+    "version": "1.1.15-1"
+  },
+  "metadata_b64": "UGFja2FnZTogY29tLmRvaW10eS52ZWRldHRlClZlcnNpb246IDEuMS4xNS0xCkFyY2hpdGVjdHVyZTogaXBob25lb3MtYXJtNjQKTWFpbnRhaW5lcjogZG9pbXR5Ckluc3RhbGxlZC1TaXplOiAxNjg4CkRlcGVuZHM6IGZpcm13YXJlICg+PSAxNS4wKSwgcHJlZmVyZW5jZWxvYWRlciwgbW9iaWxlc3Vic3RyYXRlICg+PSAwLjkuNTAwMCksIGNvbS5vcGEzMzQuYWx0bGlzdApDb25mbGljdHM6IGNvbS51ZGV2cy52ZWRldHRlClJlcGxhY2VzOiBjb20udWRldnMudmVkZXR0ZQpGaWxlbmFtZTogZGVicy9WZWRldHRlXzEuMS4xNS0xX2lwaG9uZW9zLWFybTY0LmRlYgpTaXplOiAzMjUwNjgKTUQ1c3VtOiA0YzRmZDZkN2Y2YmE4MzZjMjgzNWU0NDgwNGY0ZDBmNgpTSEExOiAxNjNiN2EzOWE3NGUxZjg4MDZhNDhlYjg0ZmU4NmQ0ZDMwY2QxNjNlClNIQTI1NjogY2I5OWJkYzA3ZWU2ZmVmN2VlZWVkZGViZDkzYmQ3YTc4NGMwNWE4NDM2Mjc4NGNlMDZkMDBiOTZhOGVmMzJlYgpTZWN0aW9uOiBUd2Vha3MKRGVzY3JpcHRpb246IOaMieW6lOeUqOS4juWuiOaKpOi/m+eoi+eLrOeri+euoeeQhiBDUFUg6ZmQ5Yi25ZKMIG5pY2Ug6LCD5bqm5LyY5YWI57qn77yM5pSv5oyB5YaF5a2Y5LiK6ZmQ5Y+K5Zue5pS25LyY5YWI57qn6KeE5YiZCkF1dGhvcjogdWRldnMKRGVwaWN0aW9uOiBodHRwczovL2RvaW10eS5naXRodWIuaW8vZGVwaWN0aW9ucy9jb20uZG9pbXR5LnZlZGV0dGUvCkljb246IGh0dHBzOi8vZG9pbXR5LmdpdGh1Yi5pby9pY29ucy9jb20uZG9pbXR5LnZlZGV0dGUucG5nCk5hbWU6IFZlZGV0dGU=",
+  "metadata_sha256": "e8e7bdc07f3a41651d535dd7b5f172a2fe14fadc753dd6078564c84d8b353fbe",
+  "object_key": "debs/cb99bdc07ee6fef7eeeeddebd93bd7a784c05a84362784ce06d00b96a8ef32eb.deb",
+  "schema": 1,
+  "sha256": "cb99bdc07ee6fef7eeeeddebd93bd7a784c05a84362784ce06d00b96a8ef32eb",
+  "size": 325068,
+  "source": {
+    "filename_b64": "ZGVicy9WZWRldHRlXzEuMS4xNS0xX2lwaG9uZW9zLWFybTY0LmRlYg==",
+    "git_blob": "3e0fe040bc109ca8e0990cc987b7acda662176fa"
+  }
+}
