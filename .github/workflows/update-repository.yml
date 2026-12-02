@@ -16,6 +16,11 @@ on:
         description: 'Exact main head bound to that separately approved historical cleanup plan'
         type: string
         default: ''
+      incremental_stage:
+        description: 'Approved <=100MB isolated incremental stage only'
+        type: choice
+        options: [baseline, delta, noop, full]
+        default: baseline
       force_full_verify:
         description: 'Force full-byte audit (never carry historical evidence)'
         type: boolean
@@ -142,6 +147,7 @@ jobs:
     if: github.event_name == 'workflow_dispatch' && startsWith(github.ref, 'refs/heads/catalog-e2e/')
     permissions:
       contents: write
+      actions: read
     runs-on: ubuntu-latest
     timeout-minutes: 25
     env:
@@ -166,7 +172,10 @@ jobs:
       - run: python3 -m pip install 'boto3>=1.36,<2'
       - name: Real production CAS and publisher, empty inbox and unlist with stale upload
         run: |
-          if [[ "$R2_TEST_BRANCH" == catalog-e2e/r2-gc-* ]]; then
+          if [[ "$R2_TEST_BRANCH" == catalog-e2e/incremental-20261202-8861ebe ]]; then
+            export INCREMENTAL_E2E_STAGE='${{ inputs.incremental_stage }}'
+            python3 scripts/incremental-isolated-e2e.py
+          elif [[ "$R2_TEST_BRANCH" == catalog-e2e/r2-gc-* ]]; then
             python3 scripts/r2-shared-gc-e2e.py
           else
             python3 scripts/catalog-e2e.py
@@ -326,7 +335,12 @@ jobs:
       - run: sudo apt-get update && sudo apt-get install -y apt-utils dpkg-dev bzip2 xz-utils zstd
       - run: python3 -m pip install 'boto3>=1.36,<2'
       - name: Real executor, non-UTF8 tree, rejected races, empty inbox, unlisting, retained R2
-        run: python3 scripts/cleanup-inbox-e2e.py
+        run: |
+          if [[ "$R2_TEST_BRANCH" == catalog-e2e/incremental-20261202-8861ebe ]]; then
+            python3 scripts/cleanup-inbox.py --branch "$R2_TEST_BRANCH"
+          else
+            python3 scripts/cleanup-inbox-e2e.py
+          fi
       - uses: actions/upload-artifact@v4
         if: always()
         with:

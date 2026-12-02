@@ -316,7 +316,8 @@ def main():
         if collections.Counter(rows)!=expected:raise ValueError('full index coverage differs from repository DEBs')
         current={'schema':1,'base':base,'commit':commit,'files':files,'objects':objects,'release_sha256':sha((site/'Release').read_bytes()),'published_at':datetime.datetime.now(datetime.timezone.utc).timestamp()}
         current['history']=(([{'commit':previous['commit'],'objects':list(previous['objects'])}]+previous.get('history',[]))[:3] if previous else [])
-        current['physical_gc_enabled']=bool(catalog_mode and not prepublish and not trusted)
+        isolated_no_gc = bool(scope and scope[1]=='catalog-e2e/incremental-20261202-8861ebe')
+        current['physical_gc_enabled']=bool(catalog_mode and not prepublish and not trusted and not isolated_no_gc)
         if trusted:current['physical_gc_deferred_reason']='incremental proof; require full audit for GC'
         if catalog_mode:
             current['source_of_truth']='packages/*.json'
