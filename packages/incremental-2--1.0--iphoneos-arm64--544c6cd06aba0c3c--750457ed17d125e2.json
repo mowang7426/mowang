@@ -1,0 +1,18 @@
+{
+  "id": "incremental-2--1.0--iphoneos-arm64--544c6cd06aba0c3c--750457ed17d125e2",
+  "identity": {
+    "architecture": "iphoneos-arm64",
+    "package": "incremental-2",
+    "version": "1.0"
+  },
+  "metadata_b64": "UGFja2FnZTogaW5jcmVtZW50YWwtMgpWZXJzaW9uOiAxLjAKQXJjaGl0ZWN0dXJlOiBpcGhvbmVvcy1hcm02NApNYWludGFpbmVyOiBBcHByb3ZlZCBJc29sYXRlZCBUcmlhbApGaWxlbmFtZTogZGVicy9pbmNyZW1lbnRhbC0yLmRlYgpTaXplOiAxNTM3OTIKTUQ1c3VtOiAyOGRlOGUwOTliMGYwM2MwZTcyM2NhMTViMTM5YjUyMApTSEExOiBlYjljYWRkOWExNzNjNDA2MTIxZjgyNzNlN2I1MTI3YzMzMThkZjk2ClNIQTI1NjogNTQ0YzZjZDA2YWJhMGMzY2ZkYjJiYWI4MWRlNDUyNTRmNDJjZDk5MGQyYTYwNmEyMGVkZTdkMzNiMzk1NTNjNgpEZXNjcmlwdGlvbjogU2NyaXB0LWZyZWUgPD0xMDBNQiB0cmlhbA==",
+  "metadata_sha256": "09ac0c292afd67c98f3b4db3e2ca3cee9acc7b7c50ff4df84d692566b0f7d2d2",
+  "object_key": "debs/544c6cd06aba0c3cfdb2bab81de45254f42cd990d2a606a20ede7d33b39553c6.deb",
+  "schema": 1,
+  "sha256": "544c6cd06aba0c3cfdb2bab81de45254f42cd990d2a606a20ede7d33b39553c6",
+  "size": 153792,
+  "source": {
+    "filename_b64": "ZGVicy9pbmNyZW1lbnRhbC0yLmRlYg==",
+    "git_blob": "55f89b045f0dd08f443100b07ceab0a7f99c82e8"
+  }
+}
