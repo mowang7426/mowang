@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """Catalog publication evidence. No uploads, Git mutations or object deletion.
 
-Publication reads permanent committed records, never the inbox. Every currently
-listed content object is HEAD + authenticated full GET + public full GET checked.
+Publication reads permanent committed records, never the inbox as source of truth.
+Listed objects get current full authenticated/public bytes, or validated historical
+full-byte proofs plus a fresh same-owner conditional HEAD fence.
 """
 import hashlib
 import importlib.util
@@ -121,7 +122,7 @@ def public_digest(base, key, size):
 import incremental_publication as incremental
 
 def verify_objects(s3, bucket, base, records, owner, previous=None, gate=lambda: None, trusted=None, force_keys=frozenset()):
-    """All evidence comes from live HEAD/GETs, not from bootstrap or prior receipt."""
+    """Current full-byte evidence, or validated prior proofs + current HEAD fences."""
     objects, files, blobs = catalog_objects(records)
     previous_objects = previous['objects'] if previous else {}
 

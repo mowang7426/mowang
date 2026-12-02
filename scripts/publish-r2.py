@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Serial, fail-closed full-origin publication and manifest-scoped delayed GC."""
+"""Fail-closed full/incremental origin publication and manifest-scoped delayed GC."""
 import collections, datetime, hashlib, importlib.util, io, json, mimetypes, os, re, subprocess, sys
 from pathlib import Path
 import boto3
