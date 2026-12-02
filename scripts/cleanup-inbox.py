@@ -31,7 +31,7 @@ def baseline(root):
 
 def candidates(records, ledger, inbox, proof, excluded):
     ordered=sorted(records,key=lambda r:r['id'])
-    if (proof.get('schema')!=1 or proof.get('success') is not True or
+    if (proof.get('schema') not in (1,2) or proof.get('success') is not True or
         proof.get('physical_gc_enabled') is not False or
         proof.get('catalog_sha256')!=c.sha(c.encoded(ordered)) or
         proof.get('index_sha256')!=c.sha(c.publication_render(ordered)) or

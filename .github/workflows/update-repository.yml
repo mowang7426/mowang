@@ -16,6 +16,10 @@ on:
         description: 'Exact main head bound to that separately approved historical cleanup plan'
         type: string
         default: ''
+      force_full_verify:
+        description: 'Force full-byte audit (never carry historical evidence)'
+        type: boolean
+        default: false
       prepublish:
         description: 'Explicit trusted branch prepublication to isolated repo/ prefix'
         type: boolean
@@ -98,6 +102,7 @@ jobs:
           python3 scripts/test-r2-migration.py
           python3 scripts/test-r2-production.py
           python3 scripts/test-detail-reuse.py
+          python3 scripts/test-incremental-publication.py
           python3 scripts/test-catalog.py
           python3 scripts/test-catalog-bootstrap.py
           python3 scripts/test-catalog-publication.py
@@ -179,6 +184,7 @@ jobs:
     needs: regression
     permissions:
       contents: write
+      actions: read
     # PRs never receive credentials. Only main or explicit trusted branch dispatch.
     if: github.event_name != 'pull_request' && (github.ref == 'refs/heads/main' || (github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/feat/r2-deb-publish' && inputs.prepublish))
     runs-on: ubuntu-latest
@@ -190,6 +196,9 @@ jobs:
       AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
       AWS_DEFAULT_REGION: auto
       R2_PREPUBLISH: ${{ inputs.prepublish && 'true' || 'false' }}
+      # Opt-in only after separately authorized isolated validation/deployment.
+      R2_INCREMENTAL_PUBLISH: ${{ vars.R2_INCREMENTAL_PUBLISH || '0' }}
+      FORCE_FULL_VERIFY: ${{ (github.event_name == 'schedule' || inputs.force_full_verify) && '1' || '0' }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -225,6 +234,8 @@ jobs:
           cp Packages _original/Packages
           bash scripts/update-repository.sh
       - name: Immutable DEBs; Release last; future-only delayed physical GC
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
         run: |
           export R2_PUBLIC_BASE_URL="${R2_PUBLIC_BASE_URL%/}/repo"
           python3 scripts/publish-r2.py
