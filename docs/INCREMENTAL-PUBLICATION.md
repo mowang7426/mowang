@@ -56,7 +56,7 @@ Worker, D1, plans/versions and DEBs are untouched. No live R2 write test was run
 
 ## Offline validation
 
-Run `python3 scripts/test-incremental-publication.py` (52 tests at review time),
+Run `python3 scripts/test-incremental-publication.py` (53 tests at review time),
 then the existing catalog/publication/detail/cleanup/GC/import suites and:
 
 ```

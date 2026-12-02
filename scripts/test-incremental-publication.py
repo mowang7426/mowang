@@ -679,5 +679,17 @@ class FullAssetBatches(unittest.TestCase):
         self.assertFalse(self.s.puts)
 
 
+class OfflineImport(unittest.TestCase):
+    def test_projection_import_requires_no_boto3_or_botocore(self):
+        import subprocess
+        import sys
+        scripts = str(Path(__file__).resolve().parent)
+        code = ('import sys,importlib.util; sys.path.insert(0,sys.argv[1]); '
+                's=importlib.util.spec_from_file_location("publication",sys.argv[1]+"/catalog-publication.py"); '
+                'm=importlib.util.module_from_spec(s); s.loader.exec_module(m); '
+                'assert "botocore" not in sys.modules; assert "boto3" not in sys.modules')
+        subprocess.run([sys.executable, '-S', '-c', code, scripts], check=True)
+
+
 if __name__ == '__main__':
     unittest.main()

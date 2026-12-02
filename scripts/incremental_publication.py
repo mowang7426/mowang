@@ -8,7 +8,6 @@ back to full reads; denied access/foreign ownership/conditional races fail close
 import hashlib, json, os, re, subprocess, urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
-from botocore.exceptions import ClientError
 POINTER = 'publication-proof-head.json'
 MAX_DEPTH = 8
 
@@ -29,6 +28,7 @@ def fingerprint():
 class MissingEvidence(ValueError): pass
 
 def owned_get(s3,bucket,key,owner):
+    from botocore.exceptions import ClientError
     try: r=s3.get_object(Bucket=bucket,Key=key)
     except ClientError as e:
         if e.response['ResponseMetadata']['HTTPStatusCode']==404: raise MissingEvidence('missing '+key)
@@ -161,6 +161,7 @@ def validate_asset(row,a,parent,key):
               a.get('public_full_get_verified') is True):raise MissingEvidence('missing full asset proof')
 
 def fence(s3,bucket,key,row,owner,etag=None):
+    from botocore.exceptions import ClientError
     kw={'Bucket':bucket,'Key':key}
     if etag:kw['IfMatch']=etag
     try:h=s3.head_object(**kw)
