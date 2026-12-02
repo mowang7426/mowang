@@ -1,4 +1,14 @@
 {
-  "processed": {},
+  "processed": {
+    "f0c7ad227fffff80c863d576d44bd7ccd77729b8005270a4aedeb6b2a9b73ef2": {
+      "record": "incremental-1--1.0--iphoneos-arm64--622b9c0342328aaa--f0c7ad227fffff80.json",
+      "sha256": "622b9c0342328aaabefb51f789b6e96373fe09857e84cd3deb2a9e370a057009",
+      "size": 153792,
+      "source": {
+        "filename_b64": "ZGVicy9pbmNyZW1lbnRhbC0xLmRlYg==",
+        "git_blob": "1da56cfc285302cb001de2dbe4c6d5ab66a7b3cd"
+      }
+    }
+  },
   "schema": 1
 }
