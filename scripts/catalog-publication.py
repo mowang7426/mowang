@@ -118,15 +118,35 @@ def public_digest(base, key, size):
         return digest(output, size)
 
 
-def verify_objects(s3, bucket, base, records, owner, previous=None, gate=lambda: None):
+import incremental_publication as incremental
+
+def verify_objects(s3, bucket, base, records, owner, previous=None, gate=lambda: None, trusted=None, force_keys=frozenset()):
     """All evidence comes from live HEAD/GETs, not from bootstrap or prior receipt."""
     objects, files, blobs = catalog_objects(records)
     previous_objects = previous['objects'] if previous else {}
 
     gate()
 
+    def reusable(key, row):
+        if not trusted or key in force_keys:return False
+        proof = trusted['proof']
+        old = proof['manifest']['objects'].get(key)
+        attestation = proof['object_attestations'].get(key, {})
+        return bool(old and all(old.get(f)==row.get(f) for f in ('sha256','size','refs'))
+                    and attestation.get('git_blob')==next(iter(blobs[key]))
+                    and attestation.get('owner')==owner)
+
     def one(item):
         key, row = item
+        if reusable(key, row):
+            p=trusted['proof'];old=p['manifest']['objects'][key]
+            old_a=p['object_attestations'][key]
+            tag=incremental.fence(s3,bucket,key,row,owner,old_a['etag'])
+            if tag:
+                evidence={'sha256':row['sha256'],'size':row['size'],'head_metadata_verified':True,
+                    'full_get_hash_verified':False,'mode':'carried','carried_from':p['manifest_sha256']}
+                details=dict(old_a,etag=tag,s3_full_get_verified=False,public_full_get_verified=False)
+                return key, old['ownership'], evidence, details
         head = s3.head_object(Bucket=bucket, Key=key)
         metadata = head.get('Metadata', {})
         required = {'sha256': row['sha256'], 'size': str(row['size']),
@@ -152,20 +172,34 @@ def verify_objects(s3, bucket, base, records, owner, previous=None, gate=lambda:
         details = {'owner': owner, 'owner_version': '1', 'etag': head.get('ETag'),
                    'git_blob': expected[2], 's3_full_get_verified': True,
                    'public_full_get_verified': True}
+        if incremental.enabled():
+            # Bind full reads to a final unchanged-owner/ETag observation as well.
+            if not head.get('ETag'):raise ValueError('missing object verification ETag')
+            tag=incremental.fence(s3,bucket,key,row,owner,head.get('ETag'))
+            if tag is None:raise ValueError('object changed after full verification')
         return key, ownership, evidence, details
 
     verified, attestations = {}, {}
-    # Deliberately bounded to two threads. R2's public hostname rejects broad fanout.
-    with ThreadPoolExecutor(max_workers=2) as pool:
-        for key, ownership, evidence, details in pool.map(one, sorted(objects.items())):
-            objects[key]['ownership'] = ownership
-            verified[key] = evidence
-            attestations[key] = details
+    # Only conditional HEADs fan out to eight. New/changed/inbox objects keep
+    # the original two full authenticated + public GETs in flight at most.
+    items=sorted(objects.items())
+    groups=[(2,items)] if not trusted else [
+        (8,[item for item in items if reusable(*item)]),
+        (2,[item for item in items if not reusable(*item)])]
+    for workers,group in groups:
+        with ThreadPoolExecutor(max_workers=workers) as pool:
+            for start in range(0,len(group),64):
+                if trusted:gate()
+                for key, ownership, evidence, details in pool.map(one, group[start:start+64]):
+                    objects[key]['ownership'] = ownership
+                    verified[key] = evidence
+                    attestations[key] = details
+                if trusted:gate()
     gate()
     return objects, files, verified, attestations
 
 
-def receipt(records, commit, site, objects, verified, attestations, base, run_id, manifest_bytes):
+def receipt(records, commit, site, objects, verified, attestations, base, run_id, manifest_bytes, trusted=None):
     ordered = sorted(records, key=lambda r: r['id'])
     if (Path(site) / 'Packages').read_bytes() != c.publication_render(ordered):
         raise ValueError('published index is not the exact committed catalog rendering')
@@ -178,7 +212,9 @@ def receipt(records, commit, site, objects, verified, attestations, base, run_id
     if set(objects) != set(expected) or set(verified) != set(expected) or set(attestations) != set(expected):
         raise ValueError('incomplete receipt coverage')
     for key, row in expected.items():
-        if verified[key] != {'sha256': row['sha256'], 'size': row['size'],
+        if trusted and verified[key].get('mode')=='carried':
+            incremental.validate_object(objects[key],verified[key],attestations[key],trusted['proof'],key)
+        elif verified[key] != {'sha256': row['sha256'], 'size': row['size'],
                              'head_metadata_verified': True, 'full_get_hash_verified': True}:
             raise ValueError('invalid object evidence')
     return {'schema': 1, 'success': True, 'commit': commit, 'run_id': run_id,

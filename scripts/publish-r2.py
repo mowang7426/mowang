@@ -8,6 +8,7 @@ SPEC=importlib.util.spec_from_file_location('sync',Path(__file__).with_name('syn
 sync=importlib.util.module_from_spec(SPEC);SPEC.loader.exec_module(sync)
 CATALOG_SPEC=importlib.util.spec_from_file_location('catalog_publication',Path(__file__).with_name('catalog-publication.py'))
 catalog_publication=importlib.util.module_from_spec(CATALOG_SPEC);CATALOG_SPEC.loader.exec_module(catalog_publication)
+import incremental_publication as incremental
 MANIFEST='managed-manifest.json'
 LOCK='production-publish.lock'
 OWNER='mowang7426/mowang-r2-production'
@@ -119,7 +120,12 @@ def put_verify(s3,bucket,base,key,data,immutable=False):
     h=s3.head_object(Bucket=bucket,Key=key)
     if h['ContentLength']!=len(data) or h.get('Metadata',{}).get('sha256')!=sha(data) or read(s3,bucket,key)!=data or public(base,key)!=data:
         raise ValueError('published object verification failed: '+key)
+    if incremental.enabled():
+        if not h.get('ETag'):raise ValueError('missing published object verification ETag: '+key)
+        if incremental.fence(s3,bucket,key,{'sha256':sha(data),'size':len(data)},OWNER,h.get('ETag')) is None:
+            raise ValueError('published object changed before final fence: '+key)
     print('Published and S3/public verified '+key+' '+sha(data),flush=True)
+    return h.get('ETag')
 
 def publish_detail_asset(s3,bucket,base,key,data,expected,gate):
     """Reuse only a byte-verified committed projection; paths are NOT immutable.
@@ -138,8 +144,7 @@ def publish_detail_asset(s3,bucket,base,key,data,expected,gate):
         observed=s3.get_object(Bucket=bucket,Key=key)
     except ClientError as e:
         if e.response['ResponseMetadata']['HTTPStatusCode']!=404:raise
-        gate();put_verify(s3,bucket,base,key,data)
-        return
+        gate();return put_verify(s3,bucket,base,key,data)
     try:
         existing=observed['Body'].read()
     finally:
@@ -152,8 +157,7 @@ def publish_detail_asset(s3,bucket,base,key,data,expected,gate):
     if (existing!=data or len(existing)!=len(data) or sha(existing)!=sha(data) or
         observed.get('ContentLength')!=len(data) or
         any(meta.get(k)!=v for k,v in valid_meta.items())):
-        gate();put_verify(s3,bucket,base,key,data)
-        return
+        gate();return put_verify(s3,bucket,base,key,data)
     etag=observed.get('ETag')
     if not isinstance(etag,str) or not etag:
         raise ValueError('missing detail observation ETag: '+key)
@@ -166,31 +170,41 @@ def publish_detail_asset(s3,bucket,base,key,data,expected,gate):
         raise ValueError('detail changed during reuse verification: '+key)
     gate()
     print('Reused and S3/public verified '+key+' '+sha(data),flush=True)
+    return head['ETag']
 
 
-def publish_assets(s3,bucket,base,site,index_names,detail_assets,gate):
+def publish_assets(s3,bucket,base,site,index_names,detail_assets,gate,skip=frozenset()):
     """Bounded parallelism only for disjoint, strictly projected detail keys.
 
-    Every helper retains both full freshness/lock gates and all reads/fences.
-    Batches never exceed four: on an error only the current batch can finish;
-    no next batch or live index/Release/manifest/receipt is started.
+    Disabled mode retains legacy per-asset gates/four-item batches. Enabled
+    mode gates before/after <=64-key batches, still with four full-read workers.
+    On an error no later batch or live index/Release/manifest/receipt starts.
     """
     from concurrent.futures import ThreadPoolExecutor
-    details=[]
+    details=[]; etags={}
+    batched = incremental.enabled()
+    # A full baseline must not pay thousands of remote git/lock gates either.
+    # Helpers retain byte/owner/CAS checks; enabled mode fences each <=64-key
+    # batch instead, followed by the unchanged final pre-index/Release gates.
+    detail_gate = (lambda: None) if batched else gate
     for path in sorted(site.rglob('*')):
         if not path.is_file():continue
         key=path.relative_to(site).as_posix()
-        if key in index_names|{'Release'}:continue
+        if key in index_names|{'Release'} or key in skip:continue
         if key in detail_assets:
             details.append((key,path))
         else:
-            gate();put_verify(s3,bucket,base,key,path.read_bytes())
+            gate();etags[key]=put_verify(s3,bucket,base,key,path.read_bytes())
     def detail(item):
         key,path=item
-        publish_detail_asset(s3,bucket,base,key,path.read_bytes(),detail_assets[key],gate)
+        return key,publish_detail_asset(s3,bucket,base,key,path.read_bytes(),detail_assets[key],detail_gate)
+    batch_size = 64 if batched else 4
     with ThreadPoolExecutor(max_workers=4) as workers:
-        for start in range(0,len(details),4):
-            list(workers.map(detail,details[start:start+4]))
+        for start in range(0,len(details),batch_size):
+            if batched:gate()
+            etags.update(workers.map(detail,details[start:start+batch_size]))
+            if batched:gate()
+    return etags
 
 
 def verify_indexes(site):
@@ -249,6 +263,7 @@ def main():
             subprocess.run(['git','cat-file','-e',commit+':catalog-state/processed.json'],
                 stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL).returncode==0)
         records=verified=attestations=None
+        trusted=None; asset_evidence={}; noop=False
         detail_assets={}
         if catalog_mode:
             # Never fall back to stale inbox blobs when permanent records exist.
@@ -262,8 +277,20 @@ def main():
             detail_assets = {}
             if Path('details-publication.json').exists():
                 detail_assets = catalog_publication.c.projection().verify(records, '.', site)
+            if incremental.enabled():
+                trusted=incremental.load(s3,bucket,OWNER,base,previous,commit,
+                    scope[1] if scope else 'main',prior)
+            # Any archive still in inbox MUST obtain same-run full evidence so
+            # the existing exact-blob cleanup policy is never weakened.
+            inbox=catalog_publication.c.tree_snapshot('.',commit)
+            force_keys={r['object_key'] for r in records if inbox.get(
+                catalog_publication.c.unb64(r['source']['filename_b64']))==r['source']['git_blob']}
+            if trusted and not set(trusted['proof']['manifest']['objects']).issubset(
+                    catalog_publication.catalog_objects(records)[0]):
+                print('INCREMENTAL FALLBACK FULL: unlist/GC transition',flush=True);trusted=None
             objects,files,verified,attestations=catalog_publication.verify_objects(
-                s3,bucket,base,records,OWNER,previous=previous,gate=gate)
+                s3,bucket,base,records,OWNER,previous=previous,gate=gate,
+                trusted=trusted,force_keys=force_keys)
         else:
             # Compatibility for unmigrated repositories and original regressions.
             for p in sorted(Path('debs').glob('*.deb')):
@@ -289,7 +316,8 @@ def main():
         if collections.Counter(rows)!=expected:raise ValueError('full index coverage differs from repository DEBs')
         current={'schema':1,'base':base,'commit':commit,'files':files,'objects':objects,'release_sha256':sha((site/'Release').read_bytes()),'published_at':datetime.datetime.now(datetime.timezone.utc).timestamp()}
         current['history']=(([{'commit':previous['commit'],'objects':list(previous['objects'])}]+previous.get('history',[]))[:3] if previous else [])
-        current['physical_gc_enabled']=bool(catalog_mode and not prepublish)
+        current['physical_gc_enabled']=bool(catalog_mode and not prepublish and not trusted)
+        if trusted:current['physical_gc_deferred_reason']='incremental proof; require full audit for GC'
         if catalog_mode:
             current['source_of_truth']='packages/*.json'
             current['catalog_sha256']=catalog_publication.c.sha(catalog_publication.c.encoded(sorted(records,key=lambda r:r['id'])))
@@ -297,9 +325,31 @@ def main():
             if detail_assets:
                 current['details']={'schema':1,'assets':detail_assets,'projection_sha256':sha(payload(detail_assets))}
         garbage,candidates=plan(previous,current,current['published_at']);current['garbage']=garbage
+        index_names={p.name for p in site.glob('Packages*') if p.is_file()}
+        if catalog_mode and incremental.enabled():
+            current['site_assets']=incremental.asset_rows(site,index_names)
+            asset_evidence=incremental.carry_assets(s3,bucket,OWNER,current['site_assets'],trusted,gate)
+            # A no-change publication still emits a SAME-RUN receipt for cleanup,
+            # but does not rewrite identical live indexes or all static assets.
+            noop=bool(trusted and current['catalog_sha256']==previous.get('catalog_sha256') and
+                current['site_assets']==previous.get('site_assets') and
+                len(asset_evidence)==len(current['site_assets']))
+            if noop:
+                gate()
+                for name in sorted(index_names|{'Release'}):
+                    raw=incremental.owned_get(s3,bucket,name,OWNER)
+                    if public(base,name)!=raw:raise ValueError('no-op public index mismatch')
+                    (site/name).write_bytes(raw)
+                verify_indexes(site)
+                if sha((site/'Packages').read_bytes())!=current['index_sha256']:
+                    raise ValueError('no-op catalog differs from current live Packages')
+                if sha((site/'Release').read_bytes())!=previous['release_sha256']:
+                    raise ValueError('no-op Release differs from trusted publication')
+                current['release_sha256']=previous['release_sha256']
+                gate()
         gate()
         # Keep immutable per-version index snapshots. Root multi-object PUT is not atomic.
-        for p in sorted(site.iterdir()):
+        for p in ([] if noop else sorted(site.iterdir())):
             if p.is_file() and (p.name.startswith('Packages') or p.name=='Release'):
                 snap='snapshots/'+commit+'/'+p.name
                 existing=read(s3,bucket,snap)
@@ -309,13 +359,25 @@ def main():
         # Fixed paths still have a cross-object window (and client/CDN caching);
         # this is deliberately not an atomic snapshot or by-hash implementation.
         index_names={p.name for p in site.glob('Packages*') if p.is_file()}
-        publish_assets(s3,bucket,base,site,index_names,detail_assets,gate)
+        full_asset_etags={}
+        if not noop:
+            full_asset_etags=publish_assets(s3,bucket,base,site,index_names,detail_assets,gate,skip=set(asset_evidence))
+        if catalog_mode and incremental.enabled():
+            for key,row in current['site_assets'].items():
+                if key not in asset_evidence:
+                    tag=full_asset_etags.get(key)
+                    if not tag:raise ValueError('missing full asset verification: '+key)
+                    # put_verify/reuse performed R2 + public full-byte reads and
+                    # a conditional final HEAD; record those facts explicitly.
+                    asset_evidence[key]=dict(row,etag=tag,mode='full',
+                        s3_full_get_verified=True,public_full_get_verified=True)
         # Short final commit segment: retain every per-object freshness, lock,
         # ownership, CAS and authenticated/public verification gate, then Release.
-        for name in sorted(index_names):
+        for name in ([] if noop else sorted(index_names)):
             p=site/name
             gate();put_verify(s3,bucket,base,name,p.read_bytes())
-        gate();put_verify(s3,bucket,base,'Release',(site/'Release').read_bytes())
+        gate()
+        if not noop:put_verify(s3,bucket,base,'Release',(site/'Release').read_bytes())
         # Read all public indexes back after Release, not just PUT responses.
         for p in site.glob('Packages*'):
             if public(base,p.name)!=p.read_bytes():raise ValueError('post-Release index mismatch')
@@ -327,26 +389,52 @@ def main():
             # never accept an inbox-supplied receipt as authorization.
             gate()
             proof=catalog_publication.receipt(records,commit,site,objects,verified,attestations,
-                base,os.environ.get('GITHUB_RUN_ID'),payload(current))
+                base,os.environ.get('GITHUB_RUN_ID'),payload(current),trusted=trusted)
             run=os.environ.get('GITHUB_RUN_ID','')
             attempt=os.environ.get('GITHUB_RUN_ATTEMPT','1')
             if not re.fullmatch(r'[0-9]+',run) or not re.fullmatch(r'[0-9]+',attempt):
                 raise ValueError('catalog production receipt requires trusted numeric GitHub run/attempt')
+            if incremental.enabled():
+                proof.update(schema=2,run_attempt=attempt,manifest=current,
+                    implementation_sha256=incremental.fingerprint(),
+                    parent_receipt=trusted['reference'] if trusted else None,
+                    depth=trusted['depth'] if trusted else 0,
+                    asset_attestations=asset_evidence,
+                    verification_mode='incremental' if trusted else 'full',no_op=noop,
+                    verification_summary={
+                        'objects_full_now':sum(v['full_get_hash_verified'] is True for v in verified.values()),
+                        'objects_carried':sum(v.get('mode')=='carried' for v in verified.values()),
+                        'bytes_full_now':sum(v['size'] for v in verified.values() if v['full_get_hash_verified'] is True),
+                        'bytes_carried':sum(v['size'] for v in verified.values() if v.get('mode')=='carried'),
+                        'assets_full_now':sum(a['mode']=='full' for a in asset_evidence.values()),
+                        'assets_carried':sum(a['mode']=='carried' for a in asset_evidence.values())})
             receipt_key='receipts/'+commit+'/'+run+'-'+attempt+'.json'
             put_verify(s3,bucket,base,receipt_key,payload(proof),immutable=True)
             gate()
-            Path('r2-publication-receipt.json').write_bytes(payload(proof))
+            if proof.get('schema') == 2:
+                print('VERIFICATION SUMMARY '+json.dumps(proof['verification_summary'],sort_keys=True),flush=True)
             print('CATALOG RECEIPT '+json.dumps({'key':receipt_key,'sha256':sha(payload(proof)),
                 'commit':commit,'records':len(records),'cleanup_enabled':False}),flush=True)
         print('CLEANUP PLAN '+json.dumps({'first_publication':previous is None,'candidates':candidates,'deferred':garbage},sort_keys=True),flush=True)
         gc_result = {'deleted': []}
-        if current['physical_gc_enabled']:
+        if current['physical_gc_enabled'] and not trusted:
             import r2_gc_publication
             import types
             gc_result = r2_gc_publication.after_publication(types.SimpleNamespace(**globals()),
                 s3, bucket, base, current, receipt_key, proof, gate)
-        print('FULL COVERAGE PASS '+json.dumps({'commit':commit,'packages':len(files),'unique_objects':len(objects),'bytes':sum(x['size'] for x in objects.values()),'deleted':len(gc_result['deleted']),'physical_gc_enabled':current['physical_gc_enabled'],'deferred':len(current['garbage'])}),flush=True)
-        Path('r2-publication-result.json').write_bytes(payload(current))
+        if catalog_mode and incremental.enabled():
+            # Last write after the existing GC fences. An interrupted transaction
+            # leaves a stale pointer -> manifest mismatch -> next run FULL.
+            gate()
+            put_verify(s3,bucket,base,incremental.POINTER,payload({'schema':1,
+                'receipt':incremental.ref(proof,payload(proof),receipt_key)}))
+            gate()
     finally:
         mutex_context.__exit__(*sys.exc_info())
+    # Neither a failed final gate nor a failed owner-checked unlock can leave
+    # local success artifacts for a later artifact uploader/cleanup consumer.
+    print(('INCREMENTAL NO-OP PASS ' if noop else 'INCREMENTAL COVERAGE PASS ' if trusted else 'FULL COVERAGE PASS ')+json.dumps({'commit':commit,'packages':len(files),'unique_objects':len(objects),'bytes':sum(x['size'] for x in objects.values()),'deleted':len(gc_result['deleted']),'physical_gc_enabled':current['physical_gc_enabled'],'deferred':len(current['garbage'])}),flush=True)
+    if catalog_mode:
+        Path('r2-publication-receipt.json').write_bytes(payload(proof))
+    Path('r2-publication-result.json').write_bytes(payload(current))
 if __name__=='__main__':main()
