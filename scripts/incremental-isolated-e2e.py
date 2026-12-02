@@ -113,6 +113,17 @@ else:
 api=imp.GitHub('mowang7426/mowang',os.environ['GITHUB_TOKEN'])
 started=time.monotonic()
 with r2_shared_lock.hold(client,bucket,PREFIX):
+ if stage=='baseline':
+  source=b'debs/incremental-1.deb';blob=c.tree_snapshot('.')[source]
+  with tempfile.TemporaryDirectory() as directory:
+   record,package=imp.archived_record(Path('.'),source,blob,Path(directory))
+   imp.r2_upload()(record,package)
+  Path('packages').mkdir(exist_ok=True)
+  Path('packages',record['id']+'.json').write_bytes(c.encoded(record))
+  Path('catalog-state/processed.json').write_bytes(c.encoded({'schema':1,'processed':{c.source_token(record['source']):c.ledger_row(record)}}))
+  git('add','packages','catalog-state/processed.json')
+  git('-c','user.name=Isolated Trial','-c','user.email=isolated@example.invalid','commit','-qm','test: archive-verified isolated baseline bootstrap')
+  subprocess.run(['git','push','origin','HEAD:refs/heads/'+BRANCH],check=True)
  result=imp.transaction('.',BRANCH,api,imp.r2_upload())
  subprocess.run(['git','fetch','--no-tags','origin',result['commit']],check=True)
  subprocess.run(['git','checkout','--detach',result['commit']],check=True)
