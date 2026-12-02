@@ -1,0 +1,18 @@
+{
+  "id": "com.netskao.perfectgrabber--2.0--iphoneos-arm64e--73ead7e33c11167c--286791bf2fbb5038",
+  "identity": {
+    "architecture": "iphoneos-arm64e",
+    "package": "com.netskao.perfectgrabber",
+    "version": "2.0"
+  },
+  "metadata_b64": "UGFja2FnZTogY29tLm5ldHNrYW8ucGVyZmVjdGdyYWJiZXIKVmVyc2lvbjogMi4wCkFyY2hpdGVjdHVyZTogaXBob25lb3MtYXJtNjRlCk1haW50YWluZXI6IE50b25pYQpJbnN0YWxsZWQtU2l6ZTogMTAzMgpEZXBlbmRzOiBtb2JpbGVzdWJzdHJhdGUsIHByZWZlcmVuY2Vsb2FkZXIsIGZpcm13YXJlICg+PSAxNS4wKQpGaWxlbmFtZTogZGVicy9OdG9uaWEt5ri45oiP5L6/5o235L+h5oGv5Y2h54mHXzIuMF9pcGhvbmVvcy1hcm02NGUuZGViClNpemU6IDIyODMxMgpNRDVzdW06IGRkMjZkMDZlNGI2MGYwYWRjNjQ3NDljYTMyMDAwOGY0ClNIQTE6IDBkN2JkNjk0MmQ0MTFmYmZmY2I0NGUxNTQzNmJjNTkxZjc4YmJlMTMKU0hBMjU2OiA3M2VhZDdlMzNjMTExNjdjNTUyNDgyZTM5ZWQ5OGE4YmZjYjExN2JjZTczYTM2MGJmNTkxNzU2YmJhYTc5MDc1ClNlY3Rpb246IFR3ZWFrcwpEZXNjcmlwdGlvbjog5Zyo5ri45oiP5qiq5bGP54q25oCB5LiL5Y2z5Y+v5ZG85Ye6CkF1dGhvcjogTnRvbmlhCkljb246IGh0dHBzOi8vcmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbS95dGoyOTExNDgyMDctZGVzaWduL050b25pYS1HYW1lQ2FyZC9tYWluL2ljb24vTnRvbmlhR2FtZUNhcmQucG5nCk5hbWU6IE50b25pYS3muLjmiI/kvr/mjbfkv6Hmga/ljaHniYcKU2lsZW9kZXBpY3Rpb246IGh0dHBzOi8vcmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbS95dGoyOTExNDgyMDctZGVzaWduL050b25pYS1HYW1lQ2FyZC9tYWluL2RlcGljdGlvbi9kZXBpY3Rpb24uanNvbg==",
+  "metadata_sha256": "56996b03f66c513e089ac20d200a10631191ee10fb7ba22e454b54e65c61d397",
+  "object_key": "debs/73ead7e33c11167c552482e39ed98a8bfcb117bce73a360bf591756bbaa79075.deb",
+  "schema": 1,
+  "sha256": "73ead7e33c11167c552482e39ed98a8bfcb117bce73a360bf591756bbaa79075",
+  "size": 228312,
+  "source": {
+    "filename_b64": "ZGVicy9OdG9uaWEt5ri45oiP5L6/5o235L+h5oGv5Y2h54mHXzIuMF9pcGhvbmVvcy1hcm02NGUuZGVi",
+    "git_blob": "2ca7b3e467e33bda335e4c7a76cc3f4739f0ef0a"
+  }
+}

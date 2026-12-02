@@ -1,0 +1,18 @@
+{
+  "id": "iya.banana.pickerwheeldock--0.1.8--iphoneos-arm64--ec4661aaf2508dd9--ce56119fae794998",
+  "identity": {
+    "architecture": "iphoneos-arm64",
+    "package": "iya.banana.pickerwheeldock",
+    "version": "0.1.8"
+  },
+  "metadata_b64": "UGFja2FnZTogaXlhLmJhbmFuYS5waWNrZXJ3aGVlbGRvY2sKVmVyc2lvbjogMC4xLjgKQXJjaGl0ZWN0dXJlOiBpcGhvbmVvcy1hcm02NApNYWludGFpbmVyOiBCYW5hbmEKSW5zdGFsbGVkLVNpemU6IDk4NApEZXBlbmRzOiBtb2JpbGVzdWJzdHJhdGUgKD49IDAuOS41MDAwKSwgcHJlZmVyZW5jZWxvYWRlciwgZmlybXdhcmUgKD49IDE1LjApLCBmaXJtd2FyZSAoPDwgMTkuMCkgfCBmaXJtd2FyZSAoPj0gMjYuMCksIGZpcm13YXJlICg8PCAyNy4wKQpGaWxlbmFtZTogZGVicy9LaW5ldGljRG9ja18wLjEuOF9pcGhvbmVvcy1hcm02NC5kZWIKU2l6ZTogMTc4NzI0Ck1ENXN1bTogZWQ1N2NiMWZhNzlhZmQ3NWMwODYxOGZlMjVmMTI1MTkKU0hBMTogYzJjZjQ2M2IwMmFiOTEwYjRlZjQyMDA2Yzg4OWRlZjEwYjQ0MDViZgpTSEEyNTY6IGVjNDY2MWFhZjI1MDhkZDlmYTc0NzQxZTk5ZWQzYmRmZDNkYjU0YWJmNGM1Yjk0YTFhODQzYjI1ZTg1NDIyNTAKU2VjdGlvbjogVHdlYWtzCkRlc2NyaXB0aW9uOiBBIG1hZ25pZnlpbmcgYW5kIHNjcm9sbGluZyBEb2NrIGZvciBpT1MgMTUtMTcsIHdpdGggZXhwZXJpbWVudGFsIGlPUyAxOCBhbmQgMjYgc3VwcG9ydC4KQXV0aG9yOiBCYW5hbmEKTmFtZTogS2luZXRpY0RvY2s=",
+  "metadata_sha256": "235ed56b8253ab46488b2e073a79313aacdca47df0c1cc07418db4ae5660e986",
+  "object_key": "debs/ec4661aaf2508dd9fa74741e99ed3bdfd3db54abf4c5b94a1a843b25e8542250.deb",
+  "schema": 1,
+  "sha256": "ec4661aaf2508dd9fa74741e99ed3bdfd3db54abf4c5b94a1a843b25e8542250",
+  "size": 178724,
+  "source": {
+    "filename_b64": "ZGVicy9LaW5ldGljRG9ja18wLjEuOF9pcGhvbmVvcy1hcm02NC5kZWI=",
+    "git_blob": "f549092e19a9d18cf6cbb6b84bd236a60236c8bd"
+  }
+}
