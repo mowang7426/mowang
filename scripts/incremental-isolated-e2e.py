@@ -52,9 +52,13 @@ class Guard:
    assert 'physical-gc' not in key
    if name=='delete_object':assert key==PREFIX+r2_shared_lock.KEY
    if name=='put_object':
-    data=kw['Body'];assert isinstance(data,bytes)
-    written+=len(data);assert existing+written<=LIMIT
-    ops['put_body_bytes']+=len(data)
+    data=kw['Body']
+    if isinstance(data,bytes):size=len(data)
+    else:
+     assert hasattr(data,'read')
+     position=data.tell();data.seek(0,2);size=data.tell()-position;data.seek(position)
+    written+=size;assert existing+written<=LIMIT
+    ops['put_body_bytes']+=size
    ops[name]+=1
    result=getattr(raw,name)(**kw)
    if name=='get_object':result['Body']=Body(result['Body'],key)
