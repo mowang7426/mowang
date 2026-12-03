@@ -1,0 +1,18 @@
+{
+  "id": "com.mlgm.actra--2.0.0--iphoneos-arm64--eca72ebb1db0ce5d--229865129e7b50af",
+  "identity": {
+    "architecture": "iphoneos-arm64",
+    "package": "com.mlgm.actra",
+    "version": "2.0.0"
+  },
+  "metadata_b64": "UGFja2FnZTogY29tLm1sZ20uYWN0cmEKVmVyc2lvbjogMi4wLjAKQXJjaGl0ZWN0dXJlOiBpcGhvbmVvcy1hcm02NApNYWludGFpbmVyOiBtbGdtCkluc3RhbGxlZC1TaXplOiA0MzYwCkRlcGVuZHM6IGZpcm13YXJlICg+PSAxNS4wKSwgbW9iaWxlc3Vic3RyYXRlLCBwcmVmZXJlbmNlbG9hZGVyLCBjb20ub3BhMzM0LmFsdGxpc3QsIHVpa2l0dG9vbHMsIGxhdW5jaGN0bApDb25mbGljdHM6IGNvbS5leGFtcGxlLmFjdHJhLXBsdWdpbgpGaWxlbmFtZTogZGVicy9BY3RyYV8yLjAuMF9pcGhvbmVvcy1hcm02NC5kZWIKU2l6ZTogOTMxOTU0Ck1ENXN1bTogZDdhNDU0MmU0Njk1NjYzNDMwNzNkYWRiNGE3MDU2ZWEKU0hBMTogZDIxMGQ4NmQ3YjBmZjcwOTE1M2EzNWRiYzJmMzdkNDU2MTRlNzA5MwpTSEEyNTY6IGVjYTcyZWJiMWRiMGNlNWQyZGRjOTZlODZiYTBjNWJjZTA4NzBjNDE5MDU0MDBiMzlkYWJmNGI0NDVkYzc3ZGIKU2VjdGlvbjogVHdlYWtzCkRlc2NyaXB0aW9uOiDmiYvlir/kuI7kuovku7boh6rliqjljJblt6XlhbcKQXV0aG9yOiBtbGdtCkljb246IGh0dHBzOi8vbWxnbTY2LmdpdGh1Yi5pby9pY29uL2FjdHJhLnBuZwpOYW1lOiBBY3RyYQ==",
+  "metadata_sha256": "8d8bf93fee7e22dad09310c0148de90390acf5ade70afc340816e076778a3922",
+  "object_key": "debs/eca72ebb1db0ce5d2ddc96e86ba0c5bce0870c41905400b39dabf4b445dc77db.deb",
+  "schema": 1,
+  "sha256": "eca72ebb1db0ce5d2ddc96e86ba0c5bce0870c41905400b39dabf4b445dc77db",
+  "size": 931954,
+  "source": {
+    "filename_b64": "ZGVicy9BY3RyYV8yLjAuMF9pcGhvbmVvcy1hcm02NC5kZWI=",
+    "git_blob": "47d8ddc3eb73e522771869bb40a2d32c9b3161fb"
+  }
+}

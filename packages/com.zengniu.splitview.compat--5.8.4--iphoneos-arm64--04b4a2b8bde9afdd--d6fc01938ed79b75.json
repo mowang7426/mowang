@@ -1,0 +1,18 @@
+{
+  "id": "com.zengniu.splitview.compat--5.8.4--iphoneos-arm64--04b4a2b8bde9afdd--d6fc01938ed79b75",
+  "identity": {
+    "architecture": "iphoneos-arm64",
+    "package": "com.zengniu.splitview.compat",
+    "version": "5.8.4"
+  },
+  "metadata_b64": "UGFja2FnZTogY29tLnplbmduaXUuc3BsaXR2aWV3LmNvbXBhdApWZXJzaW9uOiA1LjguNApBcmNoaXRlY3R1cmU6IGlwaG9uZW9zLWFybTY0Ck1haW50YWluZXI6IFplbmdOaXUKRGVwZW5kczogZmlybXdhcmUgKD49IDE1LjEpLCBtb2JpbGVzdWJzdHJhdGUsIHByZWZlcmVuY2Vsb2FkZXIKQ29uZmxpY3RzOiBjb20uemVuZ25pdS5zcGxpdHZpZXcKRmlsZW5hbWU6IGRlYnMv5pu+54mb5YiG5bGPIGlPUyAxNSDkuJPnlKjniYhfNS44LjRfaXBob25lb3MtYXJtNjQuZGViClNpemU6IDE5MDcwMjgKTUQ1c3VtOiAzNTUwOGRmYmNiOWM0MWViODg1ZmU4ZDYxZWE3ODQzMApTSEExOiAwYmQ2ZDEzOGVjODhlYmEzNWIxOWE2ZjAyZThmZmFjM2I1NTRhMGEyClNIQTI1NjogMDRiNGEyYjhiZGU5YWZkZDNhMTgyYWQxNDAwNTc5MGQyYzRjNmNlZGFjMzhjMzg3MzU5MjY1N2I2NDlhNWIzZApTZWN0aW9uOiBUd2Vha3MKRGVzY3JpcHRpb246IEV4cGVyaW1lbnRhbCBsaXZlIGFwcCB3aW5kb3dzIHdpdGggSG9tZSBTY3JlZW4gaWNvbiBnZXN0dXJlcyBhbmQgYmFzaWMgZG9ja2luZy4KQXV0aG9yOiBaZW5nTml1CkRlcGljdGlvbjogaHR0cHM6Ly95czhzbWp6dHk0LWRvdC5naXRodWIuaW8vWmVuZ05pdXBhY2thZ2VzL2RlcGljdGlvbnMvY29tLnplbmduaXUuc3BsaXR2aWV3L2luZGV4Lmh0bWwKSWNvbjogaHR0cHM6Ly95czhzbWp6dHk0LWRvdC5naXRodWIuaW8vWmVuZ05pdXBhY2thZ2VzL2RlcGljdGlvbnMvY29tLnplbmduaXUuc3BsaXR2aWV3L2ljb24ucG5nCk5hbWU6IOabvueJm+WIhuWxjyBpT1MgMTUg5LiT55So54mIClNpbGVvZGVwaWN0aW9uOiBodHRwczovL3lzOHNtanp0eTQtZG90LmdpdGh1Yi5pby9aZW5nTml1cGFja2FnZXMvZGVwaWN0aW9ucy9jb20uemVuZ25pdS5zcGxpdHZpZXcvZGVwaWN0aW9uLmpzb24=",
+  "metadata_sha256": "b3857f1fe76939d4cb55b9cbc1daf71d54c4e469dd1f19ed526bf4197afa79c7",
+  "object_key": "debs/04b4a2b8bde9afdd3a182ad14005790d2c4c6cedac38c3873592657b649a5b3d.deb",
+  "schema": 1,
+  "sha256": "04b4a2b8bde9afdd3a182ad14005790d2c4c6cedac38c3873592657b649a5b3d",
+  "size": 1907028,
+  "source": {
+    "filename_b64": "ZGVicy/mm77niZvliIblsY8gaU9TIDE1IOS4k+eUqOeJiF81LjguNF9pcGhvbmVvcy1hcm02NC5kZWI=",
+    "git_blob": "db0a48914476ea14eba88ecd8e34920c7347d2dc"
+  }
+}
