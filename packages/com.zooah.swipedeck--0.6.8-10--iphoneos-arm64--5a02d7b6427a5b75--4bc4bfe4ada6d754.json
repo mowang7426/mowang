@@ -1,0 +1,18 @@
+{
+  "id": "com.zooah.swipedeck--0.6.8-10--iphoneos-arm64--5a02d7b6427a5b75--4bc4bfe4ada6d754",
+  "identity": {
+    "architecture": "iphoneos-arm64",
+    "package": "com.zooah.swipedeck",
+    "version": "0.6.8-10"
+  },
+  "metadata_b64": "UGFja2FnZTogY29tLnpvb2FoLnN3aXBlZGVjawpWZXJzaW9uOiAwLjYuOC0xMApBcmNoaXRlY3R1cmU6IGlwaG9uZW9zLWFybTY0Ck1haW50YWluZXI6IHpvb2FoMjEyCkluc3RhbGxlZC1TaXplOiA4NDAwCkRlcGVuZHM6IGZpcm13YXJlICg+PSAxNS4wKSwgcHJlZmVyZW5jZWxvYWRlcgpGaWxlbmFtZTogZGVicy9Td2lwZURlY2sgLSDlv6vmjbfliqnmiYtfMC42LjgtMTBfaXBob25lb3MtYXJtNjQuZGViClNpemU6IDI2ODM0ODAKTUQ1c3VtOiBlYzEwNjkwZDA2YzEyYmY0YWRkYzVhOGJiYTc5MmE5ZgpTSEExOiAzNWNlZTAxMmJkOGY4YzBlZWZmYmQzM2ZjYTU5MWQ5YzhiYTAyN2IzClNIQTI1NjogNWEwMmQ3YjY0MjdhNWI3NWY2NWE4Mjg1OWJiOTQ4ZDUxMmVkZmJiNjNhZmQwMDdlMTRmMDEwZWEzOGYwNmZlMApTZWN0aW9uOiBUd2Vha3MKRGVzY3JpcHRpb246IFF1aWNrIGFjdGlvbiBwYW5lbCBhY2Nlc3NpYmxlIGJ5IHN3aXBpbmcgdXAgZnJvbSB0aGUgYm90dG9tLXJpZ2h0IGNvcm5lci4KICAgICAgICAgICAgIEN1c3RvbWl6YWJsZSBidXR0b25zIGZvciBSZXNwaW5nLCBXZUNoYXQgUGF5LCBBbGlwYXksIExvY2sgU2NyZWVuLCBDYWxjdWxhdG9yLCBhbmQgbW9yZS4KQXV0aG9yOiB6b29haDIxMgpJY29uOiBodHRwczovL2h1YXl1YXJjLmdpdGh1Yi5pby9pY29uL3N3aXBlZGVjay5wbmcKTmFtZTogU3dpcGVEZWNrIC0g5b+r5o235Yqp5omLClNpbGVvZGVwaWN0aW9uOiBodHRwczovL2h1YXl1YXJjLmdpdGh1Yi5pby9zaWxlb2RlcGljdGlvbi9zd2lwZWRlY2svc3dpcGVkZWNrLmpzb24=",
+  "metadata_sha256": "97887daa76d35ff0493fd88450e643839c1da71aeb38c9f82fd3ccb74ef638e4",
+  "object_key": "debs/5a02d7b6427a5b75f65a82859bb948d512edfbb63afd007e14f010ea38f06fe0.deb",
+  "schema": 1,
+  "sha256": "5a02d7b6427a5b75f65a82859bb948d512edfbb63afd007e14f010ea38f06fe0",
+  "size": 2683480,
+  "source": {
+    "filename_b64": "ZGVicy9Td2lwZURlY2sgLSDlv6vmjbfliqnmiYtfMC42LjgtMTBfaXBob25lb3MtYXJtNjQuZGVi",
+    "git_blob": "d26893f34c825ad84c8addeab9236c1b15c251eb"
+  }
+}

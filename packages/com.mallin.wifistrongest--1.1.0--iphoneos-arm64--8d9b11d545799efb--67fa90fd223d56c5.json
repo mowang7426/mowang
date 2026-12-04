@@ -1,0 +1,18 @@
+{
+  "id": "com.mallin.wifistrongest--1.1.0--iphoneos-arm64--8d9b11d545799efb--67fa90fd223d56c5",
+  "identity": {
+    "architecture": "iphoneos-arm64",
+    "package": "com.mallin.wifistrongest",
+    "version": "1.1.0"
+  },
+  "metadata_b64": "UGFja2FnZTogY29tLm1hbGxpbi53aWZpc3Ryb25nZXN0ClZlcnNpb246IDEuMS4wCkFyY2hpdGVjdHVyZTogaXBob25lb3MtYXJtNjQKTWFpbnRhaW5lcjogTWFsbGluCkluc3RhbGxlZC1TaXplOiAxMDYwCkRlcGVuZHM6IGZpcm13YXJlICg+PSAxNi4wKSwgcHJlZmVyZW5jZWxvYWRlcgpGaWxlbmFtZTogZGVicy9XaUZpIOiHquWKqOS8mOmAiV8xLjEuMF9pcGhvbmVvcy1hcm02NC5kZWIKU2l6ZTogMTM1MDI4Ck1ENXN1bTogOWUyOWM4MmEzMWNhNTFjM2YzZGZlYTBmYTU4N2EwNzAKU0hBMTogNmNlOTMzMjI2MTMyN2Y1NmNhMmFhNTBjZjNlMDNkNWVkOGEzMmIxYgpTSEEyNTY6IDhkOWIxMWQ1NDU3OTllZmJkY2FkODI2NzRjMDJkNjQ5NTcyYTg2OTM1NDNiZTY2ZTVjYjUyNzQ4YWQ1NzgwMDgKU2VjdGlvbjogVHdlYWtzCkRlc2NyaXB0aW9uOiBXaUZp6Ieq5Yqo5LyY6YCJ77ya5Zyo5bey5L+d5a2Y6L+e5o6l6L+H55qEV2lGaemHjOmdouiHquWKqOmAieaLqeacgOW8uuS/oeWPt+eahOeahFdpRmnov57mjqXvvIzlvZPliY3lj6rmnInkuIDkuKpXaUZp5LiU5L+h5Y+35oiW6ICF5peg572R57uc5pe25YiZ6Ieq5Yqo5YiH5o2i5Yiw6JyC56qd572R57uc77yBClRhZzogcm9sZTo6ZW5kdXNlcgpBdXRob3I6IE1hbGxpbgpJY29uOiBodHRwczovL21hbGxpbnJlcG8ucGFnZXMuZGV2L2RlcGljdGlvbnMvV2lGaVN0cm9uZ2VzdC9pY29uLnBuZwpOYW1lOiBXaUZpIOiHquWKqOS8mOmAiQ==",
+  "metadata_sha256": "234ed32ce9c04a3fa22c8dd8cb4ee565c3c8cd3ce1fc388b342368e1e5ec1342",
+  "object_key": "debs/8d9b11d545799efbdcad82674c02d649572a8693543be66e5cb52748ad578008.deb",
+  "schema": 1,
+  "sha256": "8d9b11d545799efbdcad82674c02d649572a8693543be66e5cb52748ad578008",
+  "size": 135028,
+  "source": {
+    "filename_b64": "ZGVicy9XaUZpIOiHquWKqOS8mOmAiV8xLjEuMF9pcGhvbmVvcy1hcm02NC5kZWI=",
+    "git_blob": "2422fe2a54ae452d295f95590e7376365ed0d8fb"
+  }
+}

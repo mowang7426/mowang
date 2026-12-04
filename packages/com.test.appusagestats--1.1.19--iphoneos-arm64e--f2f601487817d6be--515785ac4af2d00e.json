@@ -1,0 +1,18 @@
+{
+  "id": "com.test.appusagestats--1.1.19--iphoneos-arm64e--f2f601487817d6be--515785ac4af2d00e",
+  "identity": {
+    "architecture": "iphoneos-arm64e",
+    "package": "com.test.appusagestats",
+    "version": "1.1.19"
+  },
+  "metadata_b64": "UGFja2FnZTogY29tLnRlc3QuYXBwdXNhZ2VzdGF0cwpWZXJzaW9uOiAxLjEuMTkKQXJjaGl0ZWN0dXJlOiBpcGhvbmVvcy1hcm02NGUKTWFpbnRhaW5lcjogTGl2Ckluc3RhbGxlZC1TaXplOiAyNDgKRGVwZW5kczogZmlybXdhcmUgKD49IDE2LjApLCBtb2JpbGVzdWJzdHJhdGUsIHByZWZlcmVuY2Vsb2FkZXIKRmlsZW5hbWU6IGRlYnMv5bqU55So5L2/55So57uf6K6hXzEuMS4xOV9pcGhvbmVvcy1hcm02NGUuZGViClNpemU6IDQxNDgwCk1ENXN1bTogZDFlNzE5M2QxNjBmMWMyODJhNzIyYTRmM2I1NTQ5YTQKU0hBMTogNGIxMzNhOTkwMWE3NTEwN2JlMmM4ODFhYjU5M2ZiN2RhYzZjMjYxZApTSEEyNTY6IGYyZjYwMTQ4NzgxN2Q2YmU3ZDBmOGY1MTI0NTQ3ZDNiM2ZjYjg4NmI3NzQ4ZmUwNTNjMDVjNDVjYmE2MDRhNjcKU2VjdGlvbjogVHdlYWtzCkRlc2NyaXB0aW9uOiDnu5/orqHmiYDmnInlupTnlKjnmoTkvb/nlKjml7bplb/vvIzmlK/mjIHml6Uv5ZGoL+aciC/ntK/orqHmn6XnnIsKQXV0aG9yOiBMaXYKSWNvbjogaHR0cHM6Ly9yYXcuZ2l0aHVidXNlcmNvbnRlbnQuY29tL2xpdnl1OTE5L2FwcC11c2FnZS1pY29ucy9tYWluL2ljb24ucG5nCk5hbWU6IOW6lOeUqOS9v+eUqOe7n+iuoQ==",
+  "metadata_sha256": "7a018c9316b42e4480e13d8c4f487fefae0129fa522490aeb0eeed990da44386",
+  "object_key": "debs/f2f601487817d6be7d0f8f5124547d3b3fcb886b7748fe053c05c45cba604a67.deb",
+  "schema": 1,
+  "sha256": "f2f601487817d6be7d0f8f5124547d3b3fcb886b7748fe053c05c45cba604a67",
+  "size": 41480,
+  "source": {
+    "filename_b64": "ZGVicy/lupTnlKjkvb/nlKjnu5/orqFfMS4xLjE5X2lwaG9uZW9zLWFybTY0ZS5kZWI=",
+    "git_blob": "32ed3199f799f10339bed09dec3e7e975ce595a4"
+  }
+}

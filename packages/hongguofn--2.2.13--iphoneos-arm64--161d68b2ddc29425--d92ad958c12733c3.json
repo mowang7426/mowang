@@ -1,0 +1,18 @@
+{
+  "id": "hongguofn--2.2.13--iphoneos-arm64--161d68b2ddc29425--d92ad958c12733c3",
+  "identity": {
+    "architecture": "iphoneos-arm64",
+    "package": "hongguofn",
+    "version": "2.2.13"
+  },
+  "metadata_b64": "UGFja2FnZTogaG9uZ2d1b2ZuClZlcnNpb246IDIuMi4xMwpBcmNoaXRlY3R1cmU6IGlwaG9uZW9zLWFybTY0Ck1haW50YWluZXI6IEp1bmhvbmcKSW5zdGFsbGVkLVNpemU6IDE2MTEyCkZpbGVuYW1lOiBkZWJzL+e6ouaenOWHgOWMll8yLjIuMTNfaXBob25lb3MtYXJtNjQuZGViClNpemU6IDgyMzcwODgKTUQ1c3VtOiBkNDhhNTNjZWRjMjZjOGIwZWE0MjE2NTFmYzgyNWIyZgpTSEExOiBiMTJmZTRmMDc5Y2QzOGQxMGFhMzMyYWZlYTU5ZDc5M2EyYzgyZTI1ClNIQTI1NjogMTYxZDY4YjJkZGMyOTQyNWQ0NDQzOWNlYzYxMTJiYjZhYWVjMDdiNjg4ZGE5OTYxYjJmYmFhYWJmNzNmZDZiYgpTZWN0aW9uOiBUd2Vha3MKRGVzY3JpcHRpb246IOmAgueUqOS6jue6ouaenOefreWJp+S4jue6ouaenOa8q+WJp++8jOaUr+aMgea2suaAgeeOu+eSg+W6leagj+OAgeeVjOmdouWHgOWMluOAgeW5v+WRiuaOp+WItuOAgeaSreaUvuWinuW8uuS4juinhumikeS/neWtmOOAggpBdXRob3I6IEp1bmhvbmcKSWNvbjogaHR0cHM6Ly9odWF5dWFyYy5naXRodWIuaW8vaWNvbi9ob25nZ3VvLnBuZwpOYW1lOiDnuqLmnpzlh4DljJY=",
+  "metadata_sha256": "98a34624e3e75619d529b04d6ddf09490ebf9ce1e764b1aeb6892935e9384fb7",
+  "object_key": "debs/161d68b2ddc29425d44439cec6112bb6aaec07b688da9961b2fbaaabf73fd6bb.deb",
+  "schema": 1,
+  "sha256": "161d68b2ddc29425d44439cec6112bb6aaec07b688da9961b2fbaaabf73fd6bb",
+  "size": 8237088,
+  "source": {
+    "filename_b64": "ZGVicy/nuqLmnpzlh4DljJZfMi4yLjEzX2lwaG9uZW9zLWFybTY0LmRlYg==",
+    "git_blob": "06cf4bb790b4e950d2d9dc0751e8749d786619c6"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "com.jumping.wxcallmute--1.0.47--iphoneos-arm64--ccc19e8eb2e5184d--fdce66f057a373c3",
+  "identity": {
+    "architecture": "iphoneos-arm64",
+    "package": "com.jumping.wxcallmute",
+    "version": "1.0.47"
+  },
+  "metadata_b64": "UGFja2FnZTogY29tLmp1bXBpbmcud3hjYWxsbXV0ZQpWZXJzaW9uOiAxLjAuNDcKQXJjaGl0ZWN0dXJlOiBpcGhvbmVvcy1hcm02NApNYWludGFpbmVyOiBqdW1waW5nCkRlcGVuZHM6IGZpcm13YXJlICg+PSAxNC4wKQpGaWxlbmFtZTogZGVicy/lvq7kv6HpgJror53liqnmiYtfMS4wLjQ3X2lwaG9uZW9zLWFybTY0LmRlYgpTaXplOiA2NjI4OApNRDVzdW06IDM1NTJlOTQzMjBmZDM3NmZmODVhNGM5NGQwYzE2NDA1ClNIQTE6IGNlY2NkODIyNzI0YmI5MTAzMzRkZTVjMDNmYmM5NGU1OTk5MTBhODAKU0hBMjU2OiBjY2MxOWU4ZWIyZTUxODRkZGQyZjgzYWMzYzJlMTBjZDRmMzJhNGU1N2ViOTA3MzRjOTQzNzQ3NDM4MjhkMTYyClNlY3Rpb246IFR3ZWFrcwpEZXNjcmlwdGlvbjog5ouo5omT5pe25ZKM5o6l6YCa5ZCO6YO96Z2Z6Z+z6bqm5YWL6aOO77yM6YG/5YWN5bCP5a2p6K+v6Kem6YCa6K+d77yM5oiW6ICF5LiN55+l5L2V5pe25o6l6YCa77yM6L+Z6L656K6y6K+d6KKr5a+55pa56K+v5ZCs5Yiw55qE5bC05bCs5Zy65pmv77yB5LuF6Ieq55So5a2m5Lmg56CU56m277yBMjTlsI/ml7blhoXor7fljbjovb0KQXV0aG9yOiBqdW1waW5nCkljb246IGh0dHBzOi8vaHVheXVhcmMuZ2l0aHViLmlvL2ljb24vV2VDaGF0LmpwZwpOYW1lOiDlvq7kv6HpgJror53liqnmiYs=",
+  "metadata_sha256": "1d3465ff73e7fa9cebeac8c8a52881b26e7e36fdc911e1445926ee36e668ed7f",
+  "object_key": "debs/ccc19e8eb2e5184ddd2f83ac3c2e10cd4f32a4e57eb90734c94374743828d162.deb",
+  "schema": 1,
+  "sha256": "ccc19e8eb2e5184ddd2f83ac3c2e10cd4f32a4e57eb90734c94374743828d162",
+  "size": 66288,
+  "source": {
+    "filename_b64": "ZGVicy/lvq7kv6HpgJror53liqnmiYtfMS4wLjQ3X2lwaG9uZW9zLWFybTY0LmRlYg==",
+    "git_blob": "9a910dccf5bdb22b181e4f996c61be1991c1443e"
+  }
+}

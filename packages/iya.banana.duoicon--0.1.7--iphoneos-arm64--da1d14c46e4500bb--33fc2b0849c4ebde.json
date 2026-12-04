@@ -1,0 +1,18 @@
+{
+  "id": "iya.banana.duoicon--0.1.7--iphoneos-arm64--da1d14c46e4500bb--33fc2b0849c4ebde",
+  "identity": {
+    "architecture": "iphoneos-arm64",
+    "package": "iya.banana.duoicon",
+    "version": "0.1.7"
+  },
+  "metadata_b64": "UGFja2FnZTogaXlhLmJhbmFuYS5kdW9pY29uClZlcnNpb246IDAuMS43CkFyY2hpdGVjdHVyZTogaXBob25lb3MtYXJtNjQKTWFpbnRhaW5lcjogQmFuYW5hCkluc3RhbGxlZC1TaXplOiAxODE2CkRlcGVuZHM6IGZpcm13YXJlICg+PSAxNS4xKSwgZmlybXdhcmUgKDw8IDI3LjApLCBtb2JpbGVzdWJzdHJhdGUsIHByZWZlcmVuY2Vsb2FkZXIKQ29uZmxpY3RzOiBjb20uODJmbGV4LnNpbmdsZXZwbgpGaWxlbmFtZTogZGVicy9MdW5vcmEgRHVvSWNvbl8wLjEuN19pcGhvbmVvcy1hcm02NC5kZWIKU2l6ZTogMzEyMTEyCk1ENXN1bTogMzA3OGQ1NGFlM2Q2OWQ5MGRkYzU3NTg4OTBjNGFhNjgKU0hBMTogNmYyNGMxODkzZGNiN2Q1OTM5ODJhZWY1MGNjNzMxNzE3OGYwMDNhYQpTSEEyNTY6IGRhMWQxNGM0NmU0NTAwYmI0M2Q0OTY0NjhkNDViYzU5YjdmMjgwZmRlZGZkYTYyYmZhNDA2YjhhODViMmJlMWQKU2VjdGlvbjogVHdlYWtzCkRlc2NyaXB0aW9uOiBMdW5vcmEg55qE57K+566A54mI5pys77yM5LuF5YyF5ZCr5Y+z5L6n5pif546v5Yqf6IO944CCUmlnaHQtc2lkZSBPcmJpdCBhbmQgQ2Fwc3VsZSBzdGF0dXMgaWNvbnMgd2l0aCBuYXRpdmUgcmV2ZWFsIGFuaW1hdGlvbnMuCkF1dGhvcjogQmFuYW5hCkljb246IGh0dHBzOi8vaHVheXVhcmMuZ2l0aHViLmlvL2ljb24vaVBob25lRHVvSWNvbi5wbmcKTmFtZTogTHVub3JhIER1b0ljb24=",
+  "metadata_sha256": "dae4eeaea1e2ff41a3776bde72a75434f45f13a3380a3383140f76f34321916c",
+  "object_key": "debs/da1d14c46e4500bb43d496468d45bc59b7f280fdedfda62bfa406b8a85b2be1d.deb",
+  "schema": 1,
+  "sha256": "da1d14c46e4500bb43d496468d45bc59b7f280fdedfda62bfa406b8a85b2be1d",
+  "size": 312112,
+  "source": {
+    "filename_b64": "ZGVicy9MdW5vcmEgRHVvSWNvbl8wLjEuN19pcGhvbmVvcy1hcm02NC5kZWI=",
+    "git_blob": "d675efb171cba0b00cb23cf10492e4241cc567e9"
+  }
+}
