@@ -1,0 +1,18 @@
+{
+  "id": "com.crctdd.memtrim--0.1.2--iphoneos-arm64--081cf03b36797cb5--41b922443060880e",
+  "identity": {
+    "architecture": "iphoneos-arm64",
+    "package": "com.crctdd.memtrim",
+    "version": "0.1.2"
+  },
+  "metadata_b64": "UGFja2FnZTogY29tLmNyY3RkZC5tZW10cmltClZlcnNpb246IDAuMS4yCkFyY2hpdGVjdHVyZTogaXBob25lb3MtYXJtNjQKTWFpbnRhaW5lcjogY3JjdGRkCkluc3RhbGxlZC1TaXplOiAxMjA0CkRlcGVuZHM6IG1vYmlsZXN1YnN0cmF0ZSwgcHJlZmVyZW5jZWxvYWRlciwgZmlybXdhcmUgKD49IDE1LjApLCBmaXJtd2FyZSAoPDwgMTguMCkKRmlsZW5hbWU6IGRlYnMvTWVtVHJpbV8wLjEuMl9pcGhvbmVvcy1hcm02NC5kZWIKU2l6ZTogOTA2OTIKTUQ1c3VtOiA0ZjAxZmZlMjM3YzBjNWRjODg0YTU4MDg5MDAxZWUzYQpTSEExOiBiNGViMTdhNjk3ZWQ5OTlhNWIxZjViZTc0MTQ5ZGQxYzUxNGQ2NjVkClNIQTI1NjogMDgxY2YwM2IzNjc5N2NiNTFmY2EzNDg1ZDk2OTI3ZTIwOWE5YzcwODU1YjEwZmFjMmNiNjZlYTIxYzk3ZjMzMwpTZWN0aW9uOiBUd2Vha3MKSG9tZXBhZ2U6IGh0dHBzOi8vY3JjdGRkLmdpdGh1Yi5pby9yZXBvLwpEZXNjcmlwdGlvbjog5LyY5YyW5bm26YeK5pS+6YOo5YiG6L+Q6KGM5YaF5a2Y44CCKOaUr+aMgWlPUyAxNS0xNykKQXV0aG9yOiBjcmN0ZGQKTmFtZTogTWVtVHJpbQ==",
+  "metadata_sha256": "882d65a558b42cbcb25dba42bb4dcf93ddaf922f93c7b655a3907c3a26b98719",
+  "object_key": "debs/081cf03b36797cb51fca3485d96927e209a9c70855b10fac2cb66ea21c97f333.deb",
+  "schema": 1,
+  "sha256": "081cf03b36797cb51fca3485d96927e209a9c70855b10fac2cb66ea21c97f333",
+  "size": 90692,
+  "source": {
+    "filename_b64": "ZGVicy9NZW1UcmltXzAuMS4yX2lwaG9uZW9zLWFybTY0LmRlYg==",
+    "git_blob": "62838cb4acc5f5d250e58cb6a7b9b4593629cf36"
+  }
+}
