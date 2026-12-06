@@ -3582,6 +3582,15 @@
         "git_blob": "6f2a2fbbb2bc3ed790768bf633a33a39d8f44427"
       }
     },
+    "34a6d16670c603e7aed96acd3c91443cef1a772ce3e4c764ed3126a5c012c0ed": {
+      "record": "com.mowang.quicktimefestival--0.3.17--iphoneos-arm64e--a9eb3d93ca525a20--34a6d16670c603e7.json",
+      "sha256": "a9eb3d93ca525a20495af68c9a283e3bf560c5cff349d5c384c60a442f3aa7b7",
+      "size": 188322,
+      "source": {
+        "filename_b64": "ZGVicy9jb20ubW93YW5nLnF1aWNrdGltZWZlc3RpdmFsXzAuMy4xN19pcGhvbmVvcy1hcm02NGUuZGVi",
+        "git_blob": "e26510c16767314ac705d92e0e7a418c65710b0f"
+      }
+    },
     "3594b4ccc5159a05f05695402a93d5d1fcbc972df144554018c95bd775954847": {
       "record": "com.huayuarc.cputhermal--1.6.2-171--iphoneos-arm64--12c23bbe4fe794bd--3594b4ccc5159a05.json",
       "sha256": "12c23bbe4fe794bdf58bd0b149856245d6f720a97001c06803fb8af52654ea75",
@@ -10330,6 +10339,15 @@
       "source": {
         "filename_b64": "ZGVicy9EZWJSZWNvcmRzXzEuMi4xX2lwaG9uZW9zLWFybTY0ZS5kZWI=",
         "git_blob": "a646e4728d17a52cb4d29a7fd93fc305cb852e37"
+      }
+    },
+    "a4566f95903e1d7711b064470759d31c63bf8bdfa085331a3a1b94f3a3d304a2": {
+      "record": "com.mowang.quicktimefestival--0.3.17--iphoneos-arm64--5d82ebe932c7462c--a4566f95903e1d77.json",
+      "sha256": "5d82ebe932c7462cbae0de0a53cdca13db64c0a7ece97f1592effb6fff15402f",
+      "size": 361664,
+      "source": {
+        "filename_b64": "ZGVicy9jb20ubW93YW5nLnF1aWNrdGltZWZlc3RpdmFsXzAuMy4xN19pcGhvbmVvcy1hcm02NC5kZWI=",
+        "git_blob": "6abe012b3af082b0e7f2c2d805fd5ac5be507f32"
       }
     },
     "a476d0194ac2173c09c82f240b325779e00c845bcc2996593e9d01743e5cc58d": {
