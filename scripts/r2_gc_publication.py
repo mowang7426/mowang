@@ -4,6 +4,7 @@
 State advances only after a complete successful publisher receipt. A failure
 before that point cannot confirm absence or create new deletion candidates.
 """
+import copy
 import importlib.util
 import json
 import os
@@ -30,13 +31,23 @@ def clock(prefix):
 
 
 def validate_state(value, owner, prefix, now):
-    if (value.get('schema') != 2 or value.get('owner') != owner or
+    if (value.get('schema') not in (2,3) or value.get('owner') != owner or
             value.get('prefix') != prefix):
         raise ValueError('old or foreign physical GC state; manual review required')
+    if 'live_manifest_sha256' in value:
+        binding = value['live_manifest_sha256']
+        if not isinstance(binding, str) or not re.fullmatch('[0-9a-f]{64}', binding):
+            raise ValueError('invalid GC live manifest binding')
     state = value['engine']
     if state.get('schema') != 1 or state['observed_at'] > now:
         raise ValueError('invalid GC clock/schema')
     gc.objects(state)
+    if value['schema']==3:
+        present=state.get('present_receipts')
+        if not isinstance(present,dict) or set(present)!=set(state['objects']):
+            raise ValueError('incomplete per-object present receipts')
+        if any(not isinstance(v,str) or not re.fullmatch('[0-9a-f]{64}',v) for v in present.values()):
+            raise ValueError('invalid present receipt identity')
     for field in ('last_receipt', 'baseline_receipt'):
         if not re.fullmatch('[0-9a-f]{64}', state[field]):
             raise ValueError('invalid receipt hash')
@@ -53,12 +64,16 @@ def validate_state(value, owner, prefix, now):
     return state
 
 
-def after_publication(pub, s3, bucket, base, current, receipt_key, proof, gate):
+def after_publication(pub, s3, bucket, base, current, receipt_key, proof, gate, *,
+                      prior_manifest_sha256, audit=True):
     """Only invoked in publisher's still-held shared critical section.
 
     pub is the publisher module: supplies authenticated reads/CAS puts and curl.
     Git head must still equal the published commit. Legitimate later inbox-only
     cleanup is handled by the NEXT schedule publication, not by weakening gate.
+    prior_manifest_sha256 is captured from raw live bytes BEFORE this transaction
+    replaces them. Comparing to the new manifest would reset every audit; using
+    the final proof-head instead would miss failed journal writes after restore.
     """
     now = clock(pub.PREFIX)
     receipt_raw = pub.payload(proof)
@@ -91,9 +106,43 @@ def after_publication(pub, s3, bucket, base, current, receipt_key, proof, gate):
     if old_raw is not None:
         if gc.owned_bytes(s3, bucket, STATE, pub.OWNER) != old_raw:
             raise ValueError('GC state changed')
-        old = validate_state(json.loads(old_raw), pub.OWNER, pub.PREFIX, now)
+        old_wrapper=json.loads(old_raw)
+        old = validate_state(old_wrapper, pub.OWNER, pub.PREFIX, now)
+        if old_wrapper['schema']==2:
+            old=copy.deepcopy(old)
+            old['present_receipts']={key:old['last_receipt'] for key in old['objects']}
+        if (old_wrapper['schema']==2 or
+                old_wrapper.get('live_manifest_sha256') != prior_manifest_sha256 or
+                'live_manifest_sha256' not in old_wrapper):
+            # A live publication may have restored a key but failed its state
+            # write (including an ambiguous commit). The prior live bytes, NOT
+            # the new manifest or proof-head, must match our last reconciliation.
+            # Missing legacy binding has the same conservative meaning. Keep
+            # ONLY already-tracked evidence; never claim this receipt saw these
+            # pending objects present, and never adopt history/garbage/orphans.
+            old=copy.deepcopy(old)
+            for key,event in old['pending'].items():
+                old['objects'][key]=copy.deepcopy(event['object'])
+                old['present_receipts'][key]=event['last_present_receipt']
+            old['pending']={}
+    if not audit:
+        if current.get('physical_gc_enabled') or proof.get('verification_mode')!='incremental':
+            raise ValueError('presence-only reconciliation requires incremental receipt')
+        restored=sorted(set(old['pending']) & set(current['objects'])) if old else []
+        engine=gc.note_present(old,current,receipt_sha,now)
+        wrapper={'schema':3,'owner':pub.OWNER,'prefix':pub.PREFIX,'engine':engine,
+                 'live_manifest_sha256':gc.digest(manifest_raw)}
+        validate_state(wrapper,pub.OWNER,pub.PREFIX,now)
+        if old_raw!=pub.payload(wrapper):
+            live_gate()
+            pub.put_verify(s3,bucket,base,STATE,pub.payload(wrapper))
+            live_gate()
+        result={'deleted':[],'restored':restored,'audit':False}
+        print('PHYSICAL GC PRESENCE ONLY '+json.dumps(result,sort_keys=True),flush=True)
+        return result
     engine = gc.observe(old, current, receipt_sha, now)
-    wrapper = {'schema': 2, 'owner': pub.OWNER, 'prefix': pub.PREFIX, 'engine': engine}
+    wrapper = {'schema': 3, 'owner': pub.OWNER, 'prefix': pub.PREFIX, 'engine': engine,
+               'live_manifest_sha256': gc.digest(manifest_raw)}
     validate_state(wrapper, pub.OWNER, pub.PREFIX, now)
     live_gate()
     # put_verify does IfNoneMatch for baseline, IfMatch on existing state.

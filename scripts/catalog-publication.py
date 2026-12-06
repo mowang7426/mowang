@@ -137,17 +137,20 @@ def verify_objects(s3, bucket, base, records, owner, previous=None, gate=lambda:
                     and attestation.get('git_blob')==next(iter(blobs[key]))
                     and attestation.get('owner')==owner)
 
+    def carry(item):
+        key, row = item
+        p=trusted['proof'];old=p['manifest']['objects'][key]
+        old_a=p['object_attestations'][key]
+        tag=incremental.fence(s3,bucket,key,row,owner,old_a['etag'])
+        if tag is None:
+            return None  # Retry only on the TWO-worker full-read lane.
+        evidence={'sha256':row['sha256'],'size':row['size'],'head_metadata_verified':True,
+            'full_get_hash_verified':False,'mode':'carried','carried_from':p['manifest_sha256']}
+        details=dict(old_a,etag=tag,s3_full_get_verified=False,public_full_get_verified=False)
+        return key, old['ownership'], evidence, details
+
     def one(item):
         key, row = item
-        if reusable(key, row):
-            p=trusted['proof'];old=p['manifest']['objects'][key]
-            old_a=p['object_attestations'][key]
-            tag=incremental.fence(s3,bucket,key,row,owner,old_a['etag'])
-            if tag:
-                evidence={'sha256':row['sha256'],'size':row['size'],'head_metadata_verified':True,
-                    'full_get_hash_verified':False,'mode':'carried','carried_from':p['manifest_sha256']}
-                details=dict(old_a,etag=tag,s3_full_get_verified=False,public_full_get_verified=False)
-                return key, old['ownership'], evidence, details
         head = s3.head_object(Bucket=bucket, Key=key)
         metadata = head.get('Metadata', {})
         required = {'sha256': row['sha256'], 'size': str(row['size']),
@@ -181,23 +184,47 @@ def verify_objects(s3, bucket, base, records, owner, previous=None, gate=lambda:
         return key, ownership, evidence, details
 
     verified, attestations = {}, {}
-    # Only conditional HEADs fan out to eight. New/changed/inbox objects keep
-    # the original two full authenticated + public GETs in flight at most.
+    def remember(result):
+        key, ownership, evidence, details = result
+        objects[key]['ownership'] = ownership
+        verified[key] = evidence
+        attestations[key] = details
+
+    # HEAD-only fanout may never fall through to eight concurrent full GETs.
     items=sorted(objects.items())
-    groups=[(2,items)] if not trusted else [
-        (8,[item for item in items if reusable(*item)]),
-        (2,[item for item in items if not reusable(*item)])]
-    for workers,group in groups:
-        with ThreadPoolExecutor(max_workers=workers) as pool:
-            for start in range(0,len(group),64):
-                if trusted:gate()
-                for key, ownership, evidence, details in pool.map(one, group[start:start+64]):
-                    objects[key]['ownership'] = ownership
-                    verified[key] = evidence
-                    attestations[key] = details
-                if trusted:gate()
+    carried=[item for item in items if reusable(*item)]
+    full=[item for item in items if not reusable(*item)]
+    if carried:
+        with ThreadPoolExecutor(max_workers=8) as pool:
+            for start in range(0,len(carried),64):
+                batch=carried[start:start+64]
+                gate()
+                for item,result in zip(batch,pool.map(carry,batch)):
+                    if result is None:full.append(item)
+                    else:remember(result)
+                gate()
+    # Full reads: gates in BOTH baseline and delta mode, <=2 objects AND
+    # <=64 MiB catalog bytes per batch (one oversized object travels alone).
+    # No next batch is queued on a stale head/lost mutex/error. Already-blocked
+    # I/O is not preempted: curl retains its existing 1800s total-time bound.
+    with ThreadPoolExecutor(max_workers=2) as pool:
+        for batch in full_batches(full):
+            gate()
+            for result in pool.map(one,batch):remember(result)
+            gate()
     gate()
     return objects, files, verified, attestations
+
+
+def full_batches(items, max_objects=2, max_bytes=64*1024*1024):
+    batch=[];size=0
+    for item in items:
+        length=item[1]['size']
+        if batch and (len(batch)>=max_objects or size+length>max_bytes):
+            yield batch
+            batch=[];size=0
+        batch.append(item);size+=length
+    if batch:yield batch
 
 
 def receipt(records, commit, site, objects, verified, attestations, base, run_id, manifest_bytes, trusted=None):

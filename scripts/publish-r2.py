@@ -285,9 +285,14 @@ def main():
             inbox=catalog_publication.c.tree_snapshot('.',commit)
             force_keys={r['object_key'] for r in records if inbox.get(
                 catalog_publication.c.unb64(r['source']['filename_b64']))==r['source']['git_blob']}
-            if trusted and not set(trusted['proof']['manifest']['objects']).issubset(
-                    catalog_publication.catalog_objects(records)[0]):
-                print('INCREMENTAL FALLBACK FULL: unlist/GC transition',flush=True);trusted=None
+            if trusted:
+                removed=set(trusted['proof']['manifest']['objects'])-set(
+                    catalog_publication.catalog_objects(records)[0])
+                if removed:
+                    # Unlisting is an index delta, not authorization to DELETE.
+                    # Remaining objects still satisfy every per-object carry fence.
+                    print('INCREMENTAL UNLIST DELTA: '+str(len(removed))+
+                        ' objects; physical GC deferred to full audit',flush=True)
             objects,files,verified,attestations=catalog_publication.verify_objects(
                 s3,bucket,base,records,OWNER,previous=previous,gate=gate,
                 trusted=trusted,force_keys=force_keys)
@@ -417,11 +422,15 @@ def main():
                 'commit':commit,'records':len(records),'cleanup_enabled':False}),flush=True)
         print('CLEANUP PLAN '+json.dumps({'first_publication':previous is None,'candidates':candidates,'deferred':garbage},sort_keys=True),flush=True)
         gc_result = {'deleted': []}
-        if current['physical_gc_enabled'] and not trusted:
+        if current['physical_gc_enabled'] or (trusted and not prepublish):
             import r2_gc_publication
             import types
+            # Fast publications can revoke restored candidates, but cannot
+            # initialize/confirm absence, advance its clock or DELETE a DEB.
             gc_result = r2_gc_publication.after_publication(types.SimpleNamespace(**globals()),
-                s3, bucket, base, current, receipt_key, proof, gate)
+                s3, bucket, base, current, receipt_key, proof, gate,
+                prior_manifest_sha256=sha(prior) if prior is not None else None,
+                audit=current['physical_gc_enabled'])
         if catalog_mode and incremental.enabled():
             # Last write after the existing GC fences. An interrupted transaction
             # leaves a stale pointer -> manifest mismatch -> next run FULL.

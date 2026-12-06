@@ -51,7 +51,8 @@ def observe(previous, snapshot, receipt_sha, now):
     current = objects(snapshot)
     if previous is None:
         return {'schema': 1, 'baseline_receipt': receipt_sha, 'last_receipt': receipt_sha,
-                'observed_at': now, 'objects': copy.deepcopy(current), 'pending': {}}
+                'observed_at': now, 'objects': copy.deepcopy(current), 'pending': {},
+                'present_receipts': {key: receipt_sha for key in current}}
     if previous.get('schema') != 1 or now < previous['observed_at']:
         raise ValueError('invalid state or backward clock')
     if previous['last_receipt'] == receipt_sha:
@@ -68,9 +69,37 @@ def observe(previous, snapshot, receipt_sha, now):
     for key, row in previous['objects'].items():
         if key not in current and row['ownership'] == 'managed':
             pending.setdefault(key, {'removed_at': now, 'confirmations': 1,
-                'last_present_receipt': previous['last_receipt'],
+                'last_present_receipt': previous.get('present_receipts', {}).get(key, previous['last_receipt']),
                 'first_absent_receipt': receipt_sha, 'object': copy.deepcopy(row)})
-    result.update(last_receipt=receipt_sha, observed_at=now, objects=copy.deepcopy(current))
+    result.update(last_receipt=receipt_sha, observed_at=now, objects=copy.deepcopy(current),
+                  present_receipts={key: receipt_sha for key in current})
+    return result
+
+
+def note_present(previous, snapshot, receipt_sha, now):
+    """Authenticated current presence only; NEVER confirms absence or deletes.
+
+    Keep unseen-since-last-audit tracked rows until a full audit observes them.
+    Every new/changed/restored row has its OWN present receipt; the global
+    last_receipt continues to identify the last absence-capable full audit.
+    """
+    if previous is None:
+        return observe(None, snapshot, receipt_sha, now)
+    if not re.fullmatch('[0-9a-f]{64}', receipt_sha) or now < previous['observed_at']:
+        raise ValueError('invalid present receipt/clock')
+    current=objects(snapshot)
+    result=copy.deepcopy(previous)
+    present=result['present_receipts']
+    for key,row in current.items():
+        restored=key in result['pending']
+        result['pending'].pop(key,None)
+        if restored or result['objects'].get(key)!=row:
+            result['objects'][key]=copy.deepcopy(row)
+            present[key]=receipt_sha
+    # Do not turn a fast missing key into an event, increment confirmations,
+    # or change the audit identity. The wrapper still binds every publication's
+    # live manifest, even when this engine has no presence changes.
+    if result!=previous:result['observed_at']=now
     return result
 
 
