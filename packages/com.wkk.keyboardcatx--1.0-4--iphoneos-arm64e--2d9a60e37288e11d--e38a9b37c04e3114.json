@@ -1,0 +1,18 @@
+{
+  "id": "com.wkk.keyboardcatx--1.0-4--iphoneos-arm64e--2d9a60e37288e11d--e38a9b37c04e3114",
+  "identity": {
+    "architecture": "iphoneos-arm64e",
+    "package": "com.wkk.keyboardcatx",
+    "version": "1.0-4"
+  },
+  "metadata_b64": "UGFja2FnZTogY29tLndray5rZXlib2FyZGNhdHgKVmVyc2lvbjogMS4wLTQKQXJjaGl0ZWN0dXJlOiBpcGhvbmVvcy1hcm02NGUKTWFpbnRhaW5lcjogd2trCkluc3RhbGxlZC1TaXplOiA5NjAKRGVwZW5kczogbW9iaWxlc3Vic3RyYXRlICg+PSAwLjkuNTAwMCksIGZpcm13YXJlICg+PSAxNS4wKSwgcHJlZmVyZW5jZWxvYWRlcgpGaWxlbmFtZTogZGVicy/plK7nm5jlsI/njKtfMS4wLTRfaXBob25lb3MtYXJtNjRlLmRlYgpTaXplOiAxNzc2ODAKTUQ1c3VtOiBhZjE4MjEyOTQzMzgzZDNhY2VhMTFjZTlhNjJlZjUyNgpTSEExOiBhMDg0NmVhYmIwNjE2NDYzMzg0MWE1OWM2YjJmYTc2MmM1YmY3MTJjClNIQTI1NjogMmQ5YTYwZTM3Mjg4ZTExZGMxNmUyMWJjMzVjYWZkN2IwODM0MzIzYjU2YjZlNWExMDY1NTdkZDBmNDg4YzVlZQpTZWN0aW9uOiBUd2Vha3MKRGVzY3JpcHRpb246IGNvb2wKQXV0aG9yOiB3a2sKSWNvbjogaHR0cHM6Ly9odWF5dWFyYy5naXRodWIuaW8vaWNvbi9rZXlib2FyZGNhdHgucG5nCk5hbWU6IOmUruebmOWwj+eMqw==",
+  "metadata_sha256": "ac019f3812129936020c4469daa2d3469b24c06805e00b3663c94ac6f7c660d0",
+  "object_key": "debs/2d9a60e37288e11dc16e21bc35cafd7b0834323b56b6e5a106557dd0f488c5ee.deb",
+  "schema": 1,
+  "sha256": "2d9a60e37288e11dc16e21bc35cafd7b0834323b56b6e5a106557dd0f488c5ee",
+  "size": 177680,
+  "source": {
+    "filename_b64": "ZGVicy/plK7nm5jlsI/njKtfMS4wLTRfaXBob25lb3MtYXJtNjRlLmRlYg==",
+    "git_blob": "a21bafc46ae22b7811789727462c2b00ca78eb9e"
+  }
+}
