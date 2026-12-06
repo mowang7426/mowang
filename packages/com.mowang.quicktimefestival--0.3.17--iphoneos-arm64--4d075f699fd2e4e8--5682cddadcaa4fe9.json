@@ -1,0 +1,18 @@
+{
+  "id": "com.mowang.quicktimefestival--0.3.17--iphoneos-arm64--4d075f699fd2e4e8--5682cddadcaa4fe9",
+  "identity": {
+    "architecture": "iphoneos-arm64",
+    "package": "com.mowang.quicktimefestival",
+    "version": "0.3.17"
+  },
+  "metadata_b64": "UGFja2FnZTogY29tLm1vd2FuZy5xdWlja3RpbWVmZXN0aXZhbApWZXJzaW9uOiAwLjMuMTcKQXJjaGl0ZWN0dXJlOiBpcGhvbmVvcy1hcm02NApNYWludGFpbmVyOiBtb3dhbmcKRGVwZW5kczogZmlybXdhcmUgKD49IDE2LjApLCBtb2JpbGVzdWJzdHJhdGUgfCBlbGxla2l0LCBwcmVmZXJlbmNlbG9hZGVyCkNvbmZsaWN0czogY29tLnpodWlmZW5nLmRhdGVpbmZvCkZpbGVuYW1lOiBkZWJzL2NvbS5tb3dhbmcucXVpY2t0aW1lZmVzdGl2YWxfMC4zLjE3X2lwaG9uZW9zLWFybTY0LmRlYgpTaXplOiAxNDU1OTYKTUQ1c3VtOiAwZjc0MGIwM2JhYjVkNjRjYTE3ODZhNTllN2Q0NzFmYwpTSEExOiBkNDMxOWM0OWJkNTdlYTYzYzFlMGFiMjM1ZDVhOGFmNDI0MWE5ZTUxClNIQTI1NjogNGQwNzVmNjk5ZmQyZTRlODI5ZWFiZDgxMDhhNTUwYjVhNzY5NjY3OWRmNjhlODU1NDJmZjM2ODdmNWY5NTYxOApTZWN0aW9uOiBUd2Vha3MKRGVzY3JpcHRpb246IOeCueWHu+eKtuaAgeagj+aXtumXtOafpeeci+WFrOWOhuS4juWGnOWOhuOAgeenkumSn+OAgee9kemAn+OAgeW9k+WJjeWPiuacquadpeS4ieWkqeWkqeawlOOAgTgw6aG56IqC5pel5LiO6IqC5rCU5YCS6K6h5pe244CC54us56uL6YeN5YaZ54mI77yM5YCS6K6h5pe25LiN5Luj6KGo6LCD5LyR5pS+5YGH44CCCkF1dGhvcjogbW93YW5nCk5hbWU6IOW/q+aNt+aXtumXtCDCtyDoioLml6XniYg=",
+  "metadata_sha256": "0b677719ae1032b818293fd67a8a9193e670b38d2d8b737fcc2a285b1203cc7e",
+  "object_key": "debs/4d075f699fd2e4e829eabd8108a550b5a7696679df68e85542ff3687f5f95618.deb",
+  "schema": 1,
+  "sha256": "4d075f699fd2e4e829eabd8108a550b5a7696679df68e85542ff3687f5f95618",
+  "size": 145596,
+  "source": {
+    "filename_b64": "ZGVicy9jb20ubW93YW5nLnF1aWNrdGltZWZlc3RpdmFsXzAuMy4xN19pcGhvbmVvcy1hcm02NC5kZWI=",
+    "git_blob": "047654d00143fbc9ff4374c2917c2d811e21bdac"
+  }
+}
