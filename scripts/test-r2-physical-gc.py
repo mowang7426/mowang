@@ -107,5 +107,70 @@ class FutureOnly(unittest.TestCase):
         client.delete_object.assert_not_called()
 
 
+
+class CoordinatedDeletion(unittest.TestCase):
+    def client(self,owner=None):
+        s=Mock()
+        s.head_object.side_effect=[{'ContentLength':3,'ETag':'tag','Metadata':{
+            'owner':owner or gc.OWNER,'owner-version':'1','sha256':'a'*64,'size':'3'}},self.error(404)]
+        return s
+
+    @staticmethod
+    def error(code):
+        from botocore.exceptions import ClientError
+        return ClientError({'ResponseMetadata':{'HTTPStatusCode':code}},'HeadObject')
+
+    def delete(self,s,gate=None):
+        return gc.delete_coordinated(s,'b',gc.OWNER,mature(),gc.GRACE+1,gate or (lambda:'3'*64))
+
+    def test_owned_delete_requires_authenticated_post_head_404(self):
+        s=self.client();result=self.delete(s)
+        self.assertEqual(result['deleted'],[K]);s.delete_object.assert_called_once_with(Bucket='b',Key=K)
+
+    def test_foreign_candidate_is_protected(self):
+        s=self.client('foreign');result=self.delete(s)
+        self.assertEqual(result['protected'],[K]);s.delete_object.assert_not_called()
+
+    def test_403_412_500_are_not_absence(self):
+        for code in [403,412,500]:
+            with self.subTest(code=code):
+                s=self.client();s.head_object.side_effect=self.error(code)
+                with self.assertRaises(type(self.error(code))):self.delete(s)
+                s.delete_object.assert_not_called()
+
+    def test_stale_or_lost_lock_before_head_and_after_head(self):
+        for index in [0,1]:
+            s=self.client();gate=Mock(side_effect=(['4'*64] if index==0 else ['3'*64,'4'*64]))
+            with self.assertRaises(ValueError):self.delete(s,gate)
+            s.delete_object.assert_not_called()
+            self.assertEqual(s.head_object.call_count,index)
+
+    def test_post_delete_200_or_403_is_failure(self):
+        for bad in [{'ContentLength':3},self.error(403)]:
+            s=self.client();head=s.head_object.side_effect
+            s.head_object.side_effect=[next(head),bad]
+            with self.assertRaises((ValueError,type(self.error(403)))):self.delete(s)
+            s.delete_object.assert_called_once()
+
+    def test_presence_journal_does_not_confirm_other_missing_candidates(self):
+        first=gc.observe(state(),snapshot(0),'2'*64,1)
+        # An unrelated valid present publication does not advance the missing
+        # round or its clock, nor turn legacy garbage into a tracked candidate.
+        other='debs/'+'b'*64+'.deb'
+        row=dict(ROW,sha256='b'*64)
+        noted=gc.note_present(first,{'objects':{other:row}},'4'*64,100)
+        self.assertEqual(noted['pending'][K],first['pending'][K])
+        self.assertEqual(noted['last_receipt'],'2'*64)
+        self.assertEqual(noted['present_receipts'][other],'4'*64)
+        self.assertNotIn(K,noted['objects'])
+        self.assertEqual(gc.candidates(noted,10*gc.GRACE),{})
+
+    def test_external_present_transition_revokes_managed_pending(self):
+        noted=gc.note_present(mature(),snapshot(1,external=True),'4'*64,2*gc.GRACE)
+        self.assertEqual(noted['pending'],{})
+        missing=gc.observe(noted,snapshot(0),'5'*64,3*gc.GRACE)
+        self.assertEqual(missing['pending'],{})
+
+
 if __name__ == '__main__':
     unittest.main()

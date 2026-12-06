@@ -1,7 +1,9 @@
 # Trusted incremental R2 publication — review / rollout gate
 
-Status: candidate only; NOT deployed or enabled. Existing production queue, lock,
-Worker, D1, plans/versions and DEBs are untouched. No live R2 write test was run.
+Status: this unlist/presence repair is a review candidate, NOT deployed. The
+existing incremental implementation from PR21 is already enabled on main; this
+repair does not change its repository variable, production queue, lock, Worker,
+D1, package records/versions or DEBs. No live R2 write test was run for this repair.
 
 ## Trust and verification contract
 
@@ -40,11 +42,32 @@ Worker, D1, plans/versions and DEBs are untouched. No live R2 write test was run
   stale HEAD, owner/version changes, 403/network errors and 412 races abort;
   they do not authorize writes or silently downgrade to reuse. Missing, old,
   malformed or hash-inconsistent proof selects the full verifier, not a bypass.
-- Deleted/unlisted objects force full. Incremental paths never execute physical
-  GC; existing full-publication GC ownership/history/grace/receipt fences remain.
-  Interrupted finalization leaves manifest/proof-head mismatch, or an unsuccessful
-  publisher provenance, requiring a full run next time. Pointer is the last R2
-  transaction write, after existing GC gates.
+- Deleted/unlisted keys do NOT invalidate the remaining trusted subset. They
+  rebuild live indexes/changed assets (never no-op); changed refs still force
+  that object full. Incremental paths keep `physical_gc_enabled=false` and never
+  DELETE DEBs. In the same authenticated/live-gated mutex section they may only
+  journal current presence, cancel restored candidates and conservatively migrate
+  legacy GC state; fast absence never starts/increments missing confirmation.
+  Existing full-publication GC ownership/grace/receipt fences remain. Every
+  coordinated publication (even fast with unchanged presence) persists the new
+  raw live manifest SHA in GC wrapper v3 `live_manifest_sha256`. Before live
+  replacement the publisher captures the prior manifest's raw-byte SHA. If this
+  prior SHA differs from the authenticated state binding, an intervening live
+  restore may have failed its journal write: discard ALL old pending clocks and
+  confirmations, retaining only already-tracked rows and their actual historical
+  present receipts. Full starts fresh absence at now/1; fast does not. Schema 2
+  and old schema 3 without a binding use the same one-time conservative reset;
+  malformed bindings fail closed. Matching later full audits do not reset again.
+  State read403/412, PUT403/412 and ambiguous commits abort without DELETE or
+  local success. A non-committed journal is detected next time by the binding;
+  a committed journal already canceled restored pending. No history/bucket
+  adoption or fabricated current present receipt is used. First baseline still
+  tracks only currently referenced objects.
+  Interrupted finalization leaves manifest/proof-head mismatch, or unsuccessful
+  publisher provenance, requiring a full run next time; that fallback ALONE is
+  not continuity proof. Pointer remains the final R2 write
+  after GC/presence gates. A live-content observation before that pointer may be
+  valid even if the eventual Actions job fails; it is not Actions-success proof.
 - No-op means NO rewrite of live indexes, Release or site assets, NOT zero writes:
   authenticated/public index reads, current fences, fresh manifest/immutable
   receipt/proof-head and same-run cleanup evidence are still required. Inbox
@@ -56,7 +79,7 @@ Worker, D1, plans/versions and DEBs are untouched. No live R2 write test was run
 
 ## Offline validation
 
-Run `python3 scripts/test-incremental-publication.py` (53 tests at review time),
+Run `python3 scripts/test-incremental-publication.py` (expanded lifecycle suite),
 then the existing catalog/publication/detail/cleanup/GC/import suites and:
 
 ```
@@ -87,8 +110,15 @@ and at most nine receipt bodies. With those old objects eligible, archive body
 traffic falls from approximately 8.02GB to 50.5MB for this batch (~99.37% less).
 HEAD RTT, bounded thread pools, 116 detail batch gates, proof-chain bytes, build,
 public rate limits and cleanup remain real costs. No-op still scans HEADs; it is
-not O(1). A first migration, missing proof, rollback/unlist, depth exhaustion,
+not O(1). A first migration, missing proof, rollback, depth exhaustion,
 implementation change, or daily full audit is intentionally still expensive.
+Full archive reads now gate before/after batches of <=2 objects and <=64 MiB
+catalog bytes (a larger single object travels alone), with only two full-read
+workers. Carry HEAD misses retry in that two-worker lane, not eight HEAD workers.
+A stale head or lost lock prevents the next batch and live publication. Blocking
+in-flight I/O is not preempted; existing curl `--max-time 1800`, retry settings and
+SDK timeouts remain. This is a bounded request/byte scheduling guarantee, not a
+seconds-level wall-clock deadline.
 
 Target for separately approved live trials: last upload -> Release <=10min and
 cleanup <=12min; measure p50/p95 across repeated trials before promising it.

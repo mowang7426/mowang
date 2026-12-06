@@ -271,16 +271,36 @@ class Pipeline(Harness):
             cleanup.candidates(self.f.records, self.f.ledger,
                                m.c.tree_snapshot('.', self.f.head), forged, set())
 
-    def test_unlist_forces_full_and_retains_r2_deb(self):
-        self.baseline()
+    def test_unlist_delta_carries_remaining_objects_and_retains_r2_deb(self):
+        old = self.baseline()
         removed = self.f.records[1]
+        ledger = Path('catalog-state/processed.json').read_bytes()
+        gc_before = self.s.data['physical-gc-state-v2.json']
         Path('packages', removed['id'] + '.json').unlink()
         self.f.commit()
         proof = self.run_publish()
-        self.assertEqual(proof['verification_mode'], 'full')
-        self.assertIn('unlist/GC transition', self.output)
+        self.assertEqual(proof['verification_mode'], 'incremental')
+        self.assertIn('INCREMENTAL UNLIST DELTA', self.output)
+        self.assertFalse(proof['no_op'])
+        self.assertFalse(proof['manifest']['physical_gc_enabled'])
+        self.assertNotIn(removed['object_key'], proof['manifest']['objects'])
         self.assertIn(removed['object_key'], self.s.data)
         self.assertEqual(self.s.deleted, [p.LOCK])
+        gc_after=json.loads(self.s.data['physical-gc-state-v2.json'])
+        self.assertEqual(gc_after['engine'],json.loads(gc_before)['engine'])
+        self.assertEqual(gc_after['live_manifest_sha256'],p.sha(self.s.data[p.MANIFEST]))
+        self.assertIn('physical-gc-state-v2.json',self.s.puts)
+        self.assertEqual(Path('catalog-state/processed.json').read_bytes(), ledger)
+        self.assertIn(old['commit'], [h['commit'] for h in proof['manifest']['history']])
+        self.assertIn('Packages', self.s.puts)
+        self.assertIn('Release', self.s.puts)
+        self.assertNotIn(ASSET, self.s.get_keys)
+        self.assertEqual(proof['verification_summary']['objects_full_now'], 0)
+        self.assertEqual(proof['verification_summary']['objects_carried'], 1)
+        for key in old['manifest']['objects']:
+            self.assertNotIn(key, self.s.get_keys)
+        self.assertEqual(self.s.data['Packages'], m.c.publication_render([self.f.records[0]]))
+        self.assertIsNotNone(self.load())  # New subset proof also validates as a parent.
 
     def test_stale_head_stops_before_release_or_success_artifact(self):
         self.baseline()
@@ -689,6 +709,445 @@ class OfflineImport(unittest.TestCase):
                 'm=importlib.util.module_from_spec(s); s.loader.exec_module(m); '
                 'assert "botocore" not in sys.modules; assert "boto3" not in sys.modules')
         subprocess.run([sys.executable, '-S', '-c', code, scripts], check=True)
+
+
+
+class UnlistLifecycles(Harness):
+    def add(self, data, number):
+        record=fixture.record(data,number)
+        Path('packages',record['id']+'.json').write_bytes(m.c.encoded(record))
+        self.f.ledger['processed'][m.c.source_token(record['source'])]=m.c.ledger_row(record)
+        Path('catalog-state/processed.json').write_bytes(m.c.encoded(self.f.ledger))
+        self.f.commit();stamp(self.s,record['object_key'],data)
+        return record
+
+    def test_four_unique_subset_then_subset_chain(self):
+        self.add(b'fixture-3',3);self.add(b'fixture-4',4)
+        root=self.baseline()
+        for removed in [self.f.records[1],self.f.records[0]]:
+            Path('packages',removed['id']+'.json').unlink();self.f.commit()
+            self.s.reset_counts();proof=self.run_publish()
+            self.assertFalse(proof['no_op'])
+            self.assertEqual(proof['verification_mode'],'incremental')
+            self.assertEqual(set(proof['manifest']['objects']),set(proof['verified_objects']))
+            self.assertEqual(set(proof['manifest']['objects']),set(proof['object_attestations']))
+            self.assertFalse(set(root['manifest']['objects']) & set(self.s.get_keys))
+            self.assertFalse(any(k.startswith('debs/') for k in self.s.deleted))
+            self.assertIsNotNone(self.load())
+        self.assertEqual(len(proof['manifest']['objects']),2)
+        self.assertEqual(proof['depth'],2)
+
+    def test_shared_object_refs_change_only_that_object_full(self):
+        alias=self.add(b'fixture-1',3)
+        self.baseline()
+        Path('packages',alias['id']+'.json').unlink();self.f.commit()
+        proof=self.run_publish();key=alias['object_key']
+        self.assertEqual(proof['manifest']['objects'][key]['refs'],1)
+        self.assertEqual(proof['verification_summary']['objects_full_now'],1)
+        self.assertEqual(proof['verification_summary']['objects_carried'],1)
+        self.assertTrue(proof['verified_objects'][key]['full_get_hash_verified'])
+        self.assertEqual([k for k in self.s.get_keys if k.startswith('debs/')],[key])
+        state=json.loads(self.s.data['physical-gc-state-v2.json'])['engine']
+        self.assertNotIn(key,state['pending'])
+
+    def test_stale_inbox_unlist_does_not_resurrect_or_clear_ledger(self):
+        self.baseline();removed=self.f.records[1]
+        ledger=Path('catalog-state/processed.json').read_bytes()
+        Path('packages',removed['id']+'.json').unlink()
+        Path('debs').mkdir();Path('debs/source2.deb').write_bytes(b'fixture-2')
+        self.f.git('add','debs');self.f.commit()
+        proof=self.run_publish()
+        self.assertNotIn(removed['object_key'],proof['manifest']['objects'])
+        self.assertEqual(Path('catalog-state/processed.json').read_bytes(),ledger)
+        self.assertEqual(len(m.c.paragraphs(self.s.data['Packages'])),1)
+        self.assertTrue(Path('debs/source2.deb').exists())
+
+    def test_same_source_new_blob_is_pending_then_new_object_requires_full(self):
+        self.baseline()
+        Path('debs').mkdir();Path('debs/source1.deb').write_bytes(b'new-upload')
+        self.f.git('add','debs');self.f.git('-c','user.name=Test','-c','user.email=test@example.invalid','commit','-qm','new blob')
+        self.f.head=self.f.git('rev-parse','HEAD')
+        with self.assertRaises(ValueError):self.run_publish()
+        self.assertNotIn('Release',self.s.puts)
+        self.assertTrue(m.c.pending(m.c.tree_snapshot('.',self.f.head),self.f.ledger))
+        # Simulate the committed result of the separately archive-tested importer:
+        # same filename, NEW blob/token and content key must get same-run full GETs.
+        added=self.add(b'new-upload',1)
+        proof=self.run_publish();key=added['object_key']
+        self.assertEqual(proof['verification_mode'],'incremental')
+        self.assertTrue(proof['verified_objects'][key]['full_get_hash_verified'])
+        self.assertTrue(proof['object_attestations'][key]['public_full_get_verified'])
+        self.assertEqual(proof['verification_summary']['objects_full_now'],1)
+
+    def test_all_unlist_still_requires_independent_approval(self):
+        self.baseline()
+        for r in self.f.records:Path('packages',r['id']+'.json').unlink()
+        self.f.commit()
+        with self.assertRaises(ValueError):self.run_publish()
+        self.assertNotIn('Release',self.s.puts)
+        self.assertFalse(any(k.startswith('debs/') for k in self.s.deleted))
+
+    def test_missing_proof_after_unlist_requires_full(self):
+        self.baseline();self.s.data.pop(inc.POINTER)
+        Path('packages',self.f.records[1]['id']+'.json').unlink();self.f.commit()
+        proof=self.run_publish()
+        self.assertEqual(proof['verification_mode'],'full')
+        self.assertEqual(proof['verification_summary']['objects_full_now'],1)
+
+    def test_carry_only_receipt_never_authorizes_inbox_cleanup(self):
+        self.baseline();proof=self.run_publish();proof['_owner']=p.OWNER
+        # An exact old upload may appear after this receipt: it had NO same-run
+        # full proof, so it cannot be cleaned merely because its key was carried.
+        snapshot={m.c.unb64(r['source']['filename_b64']):r['source']['git_blob'] for r in self.f.records}
+        with self.assertRaises(ValueError):
+            cleanup.candidates(self.f.records,self.f.ledger,snapshot,proof,set())
+
+
+class BoundedFullReads(unittest.TestCase):
+    def test_full_stale_or_lock_loss_reads_only_first_two_objects(self):
+        records=[fixture.record(('fixture-'+str(i)).encode(),i) for i in range(1,131)]
+        for reason in ['branch changed','lost shared mutex']:
+            with self.subTest(reason=reason):
+                s=S3()
+                for i,r in enumerate(records,1):stamp(s,r['object_key'],('fixture-'+str(i)).encode())
+                previous={'objects':{r['object_key']:{'ownership':'managed'} for r in records}}
+                checkpoints=[]
+                def gate():
+                    count=sum(k.startswith('debs/') for k in s.get_keys)
+                    checkpoints.append(count)
+                    if count:raise RuntimeError(reason)
+                def public(base,key,size):return m.digest(io.BytesIO(s.data[key]),size)
+                with patch.dict(os.environ,{'R2_INCREMENTAL_PUBLISH':'1'}),patch.object(m,'public_digest',side_effect=public) as get:
+                    with self.assertRaises(RuntimeError):m.verify_objects(s,'b',BASE,records,p.OWNER,previous,gate=gate)
+                self.assertEqual(checkpoints,[0,0,2])
+                self.assertEqual(get.call_count,2)
+                self.assertEqual(s.ops,{'HEAD':4,'GET':2})
+                self.assertFalse(s.puts)
+
+    def test_full_batch_byte_budget_and_oversized_solo(self):
+        mib=1024*1024
+        items=[(str(i),{'size':n*mib}) for i,n in enumerate([40,40,100,1,1,1])]
+        batches=list(m.full_batches(items))
+        self.assertEqual([[r[1]['size']//mib for r in b] for b in batches],[[40],[40],[100],[1,1],[1]])
+        self.assertTrue(all(len(b)<=2 for b in batches))
+
+    def test_full_abort_never_writes_release_or_success(self):
+        h=Harness();h.setUp()
+        try:
+            h.baseline()
+            import r2_shared_lock
+            verify=r2_shared_lock.Mutex.verify
+            def stale(lock):
+                if any(k.startswith('debs/') for k in h.s.get_keys):raise RuntimeError('lost mutex after bounded reads')
+                return verify(lock)
+            with patch.dict(os.environ,{'FORCE_FULL_VERIFY':'1'}),patch.object(r2_shared_lock.Mutex,'verify',new=stale):
+                with self.assertRaises(RuntimeError):h.run_publish()
+            self.assertNotIn('Release',h.s.puts)
+            self.assertNotIn('Packages',h.s.puts)
+            self.assertFalse(Path('r2-publication-receipt.json').exists())
+            self.assertLessEqual(sum(k.startswith('debs/') for k in h.s.get_keys),2)
+        finally:h.tearDown()
+
+class FastGCLifecycles(Harness):
+    def setUp(self):
+        super().setUp()
+        import r2_gc_publication
+        self.integration=r2_gc_publication
+        self.now=0
+        self.clock=patch.object(r2_gc_publication,'clock',side_effect=lambda prefix:self.now)
+        self.clock.start()
+
+    def tearDown(self):
+        self.clock.stop();super().tearDown()
+
+    def state(self):return json.loads(self.s.data[self.integration.STATE])['engine']
+
+    def publish_at(self,now,full=False):
+        self.now=now
+        with patch.dict(os.environ,{'FORCE_FULL_VERIFY':'1' if full else '0'}):return self.run_publish()
+
+    def remove(self):
+        r=self.f.records[1];self.path=Path('packages',r['id']+'.json')
+        self.original=self.path.read_bytes();self.path.unlink();self.f.commit()
+        return r['object_key']
+
+    def test_fast_restore_reunlist_needs_new_48h_and_confirmations(self):
+        for claimed in [True,False]:
+            if claimed is False:
+                # Each variant gets an independent fake bucket/catalog/state.
+                self.tearDown();self.setUp()
+            self.publish_at(0);key=self.remove();self.publish_at(1,full=True)
+            first=self.state()['pending'][key]
+            self.assertEqual(first['removed_at'],1)
+            self.path.write_bytes(self.original);self.f.commit()
+            import r2_object_claims
+            with patch.object(r2_object_claims,'verified',return_value=claimed):restored=self.publish_at(172791)
+            self.assertEqual(restored['verification_mode'],'incremental')
+            self.assertEqual(restored['manifest']['objects'][key]['ownership'],'managed' if claimed else 'external')
+            self.assertNotIn(key,self.state()['pending'])
+            self.assertEqual(self.state()['present_receipts'][key],p.sha(p.payload(restored)))
+            self.path.unlink();self.f.commit();self.publish_at(172796)
+            self.publish_at(172801,full=True)
+            self.assertIn(key,self.s.data)
+            if claimed:
+                event=self.state()['pending'][key]
+                self.assertEqual(event['removed_at'],172801)
+                self.assertEqual(event['confirmations'],1)
+                self.publish_at(172801+self.integration.gc.GRACE-1,full=True)
+                self.assertIn(key,self.s.data)
+                self.publish_at(172801+self.integration.gc.GRACE,full=True)
+                self.assertNotIn(key,self.s.data)
+            else:
+                self.assertNotIn(key,self.state()['pending'])
+                self.publish_at(10*self.integration.gc.GRACE,full=True)
+                self.assertIn(key,self.s.data)
+
+    def test_fast_new_managed_then_fast_unlist_is_eventually_reclaimed(self):
+        self.publish_at(0)
+        data=b'fresh-managed';r=fixture.record(data,3)
+        Path('packages',r['id']+'.json').write_bytes(m.c.encoded(r))
+        self.f.ledger['processed'][m.c.source_token(r['source'])]=m.c.ledger_row(r)
+        Path('catalog-state/processed.json').write_bytes(m.c.encoded(self.f.ledger))
+        self.f.commit();stamp(self.s,r['object_key'],data)
+        import r2_object_claims
+        with patch.object(r2_object_claims,'verified',return_value=True):added=self.publish_at(1)
+        key=r['object_key']
+        self.assertEqual(added['verification_mode'],'incremental')
+        self.assertTrue(added['verified_objects'][key]['full_get_hash_verified'])
+        self.assertEqual(self.state()['objects'][key]['ownership'],'managed')
+        self.assertEqual(self.state()['present_receipts'][key],p.sha(p.payload(added)))
+        Path('packages',r['id']+'.json').unlink();self.f.commit();self.publish_at(10)
+        self.assertNotIn(key,self.state()['pending'])
+        self.publish_at(100,full=True)
+        self.assertEqual(self.state()['pending'][key]['removed_at'],100)
+        self.assertEqual(self.state()['pending'][key]['confirmations'],1)
+        self.publish_at(100+self.integration.gc.GRACE-1,full=True)
+        self.assertIn(key,self.s.data)
+        self.publish_at(100+self.integration.gc.GRACE,full=True)
+        self.assertNotIn(key,self.s.data)
+
+    def test_legacy_mature_pending_is_restarted_not_deleted(self):
+        self.publish_at(0);key=self.remove();self.publish_at(1,full=True)
+        wrapper=json.loads(self.s.data[self.integration.STATE]);wrapper['schema']=2
+        wrapper['engine'].pop('present_receipts')
+        wrapper['engine']['pending'][key]['confirmations']=5
+        stamp(self.s,self.integration.STATE,p.payload(wrapper))
+        now=10*self.integration.gc.GRACE
+        self.publish_at(now,full=True)
+        self.assertIn(key,self.s.data)
+        wrapper=json.loads(self.s.data[self.integration.STATE])
+        self.assertEqual(wrapper['schema'],3)
+        self.assertEqual(wrapper['engine']['pending'][key]['removed_at'],now)
+        self.assertEqual(wrapper['engine']['pending'][key]['confirmations'],1)
+        self.publish_at(now+self.integration.gc.GRACE-1,full=True)
+        self.assertIn(key,self.s.data)
+        self.publish_at(now+self.integration.gc.GRACE,full=True)
+        self.assertNotIn(key,self.s.data)
+
+    def test_pointer_failure_after_live_receipt_keeps_valid_observation(self):
+        self.publish_at(0);key=self.remove();writer=p.put_verify
+        def fail(s3,bucket,base,name,*args,**kw):
+            if name==inc.POINTER:raise RuntimeError('late pointer failure')
+            return writer(s3,bucket,base,name,*args,**kw)
+        self.now=1
+        with patch.dict(os.environ,{'FORCE_FULL_VERIFY':'1'}),patch.object(p,'put_verify',side_effect=fail):
+            with self.assertRaises(RuntimeError):self.run_publish()
+        self.assertEqual(self.state()['pending'][key]['confirmations'],1)
+        self.assertFalse(Path('r2-publication-receipt.json').exists())
+        self.assertFalse(Path('r2-publication-result.json').exists())
+        self.assertIn(key,self.s.data)
+
+    def test_interrupted_live_restore_cannot_reuse_old_absence_clock(self):
+        failures=['read403','read412','put403','put412','committed-error','pointer']
+        for index,failure in enumerate(failures):
+            with self.subTest(failure=failure):
+                if index:self.tearDown();self.setUp()
+                self.publish_at(0);key=self.remove();self.publish_at(1,full=True)
+                self.path.write_bytes(self.original);self.f.commit()
+                import r2_object_claims
+                stamp(self.s,r2_object_claims.key(self.f.records[1]),
+                      r2_object_claims.data(self.f.records[1]))
+                getter=self.s.get_object;putter=self.s.put_object;writer=p.put_verify
+                def get(**kw):
+                    if kw['Key']==self.integration.STATE and failure.startswith('read'):
+                        raise error(int(failure[4:]))
+                    return getter(**kw)
+                def put(**kw):
+                    if kw['Key']==self.integration.STATE:
+                        if failure=='committed-error':
+                            putter(**kw)
+                            raise RuntimeError('state committed but response lost')
+                        if failure.startswith('put'):raise error(int(failure[3:]))
+                    return putter(**kw)
+                def write(s3,bucket,base,name,*args,**kw):
+                    if name==inc.POINTER and failure=='pointer':
+                        raise RuntimeError('pointer tail failure')
+                    return writer(s3,bucket,base,name,*args,**kw)
+                with patch.object(self.s,'get_object',side_effect=get), \
+                        patch.object(self.s,'put_object',side_effect=put), \
+                        patch.object(p,'put_verify',side_effect=write):
+                    with self.assertRaises((ClientError,RuntimeError)):
+                        self.publish_at(172791)
+                manifest=json.loads(self.s.data[p.MANIFEST])
+                self.assertIn(key,manifest['objects'])
+                self.assertIn(key.encode(),self.s.data['Packages'])
+                receipt=f'receipts/{self.f.head}/{self.counter}-1.json'
+                self.assertTrue(json.loads(self.s.data[receipt])['success'])
+                self.assertFalse(Path('r2-publication-result.json').exists())
+                self.assertFalse(Path('r2-publication-receipt.json').exists())
+                self.assertNotIn(key,self.s.deleted)
+                self.path.unlink();self.f.commit()
+                self.publish_at(172796)
+                self.assertEqual(self.proof['verification_mode'],'full')
+                event=self.state()['pending'][key]
+                self.assertEqual(event['removed_at'],172796)
+                self.assertEqual(event['confirmations'],1)
+                # Lost non-commits retain the last TRUE presence receipt, not
+                # the failed restore/new absence receipt as fictional presence.
+                if failure not in ('committed-error','pointer'):
+                    self.assertNotEqual(event['last_present_receipt'],
+                                        p.sha(self.s.data[receipt]))
+                self.publish_at(172801,full=True)
+                self.assertIn(key,self.s.data)
+                self.assertNotIn(key,self.s.deleted)
+                self.assertEqual(self.state()['pending'][key]['removed_at'],172796)
+                self.publish_at(172796+self.integration.gc.GRACE-1,full=True)
+                self.assertIn(key,self.s.data)
+                self.publish_at(172796+self.integration.gc.GRACE,full=True)
+                self.assertNotIn(key,self.s.data)
+
+    def test_fast_unchanged_presence_updates_binding_without_confirming_absence(self):
+        self.publish_at(0);key=self.remove();self.publish_at(1,full=True)
+        before=self.state()
+        for now in [2,3]:
+            self.publish_at(now)
+            wrapper=json.loads(self.s.data[self.integration.STATE])
+            self.assertEqual(wrapper['live_manifest_sha256'],p.sha(self.s.data[p.MANIFEST]))
+            self.assertEqual(wrapper['engine'],before)
+            self.assertIn(self.integration.STATE,self.s.puts)
+        self.publish_at(1+self.integration.gc.GRACE,full=True)
+        self.assertNotIn(key,self.s.data)
+
+    def test_unbound_legacy_states_restart_once_via_full_or_fast(self):
+        for index,(schema,fast) in enumerate([(2,False),(2,True),(3,False),(3,True)]):
+            with self.subTest(schema=schema,fast=fast):
+                if index:self.tearDown();self.setUp()
+                self.publish_at(0);key=self.remove();self.publish_at(1,full=True)
+                wrapper=json.loads(self.s.data[self.integration.STATE])
+                wrapper['schema']=schema;wrapper.pop('live_manifest_sha256')
+                if schema==2:wrapper['engine'].pop('present_receipts')
+                old_present=wrapper['engine']['pending'][key]['last_present_receipt']
+                stamp(self.s,self.integration.STATE,p.payload(wrapper))
+                now=10*self.integration.gc.GRACE
+                if fast:
+                    self.publish_at(now)
+                    self.assertEqual(self.state()['pending'],{})
+                    self.assertEqual(self.state()['present_receipts'][key],old_present)
+                    now+=1
+                self.publish_at(now,full=True)
+                self.assertIn(key,self.s.data)
+                event=self.state()['pending'][key]
+                self.assertEqual(event['removed_at'],now)
+                self.assertEqual(event['confirmations'],1)
+                self.assertEqual(event['last_present_receipt'],old_present)
+                self.publish_at(now+1,full=True)
+                self.assertEqual(self.state()['pending'][key]['removed_at'],now)
+                self.publish_at(now+self.integration.gc.GRACE,full=True)
+                self.assertNotIn(key,self.s.data)
+
+    def test_missing_baseline_after_live_restore_failure_adopts_only_current(self):
+        self.publish_at(0);key=self.remove();self.publish_at(1,full=True)
+        self.s.data.pop(self.integration.STATE);self.s.meta.pop(self.integration.STATE)
+        self.path.write_bytes(self.original);self.f.commit();writer=p.put_verify
+        def fail(s3,bucket,base,name,*args,**kw):
+            if name==self.integration.STATE:raise error(403)
+            return writer(s3,bucket,base,name,*args,**kw)
+        with patch.object(p,'put_verify',side_effect=fail):
+            with self.assertRaises(ClientError):self.publish_at(172791)
+        self.path.unlink();self.f.commit();self.publish_at(172796)
+        self.assertNotIn(key,self.state()['objects'])
+        self.assertNotIn(key,self.state()['pending'])
+        self.publish_at(10*self.integration.gc.GRACE,full=True)
+        self.assertIn(key,self.s.data)
+
+    def test_initial_baseline_failed_or_ambiguous_write_never_adopts_absent_key(self):
+        for index,committed in enumerate([False,True]):
+            with self.subTest(committed=committed):
+                if index:self.tearDown();self.setUp()
+                putter=self.s.put_object
+                def put(**kw):
+                    if kw['Key']==self.integration.STATE:
+                        if committed:putter(**kw)
+                        raise RuntimeError('first baseline response unavailable')
+                    return putter(**kw)
+                with patch.object(self.s,'put_object',side_effect=put):
+                    with self.assertRaises(RuntimeError):self.publish_at(0)
+                self.assertEqual(self.integration.STATE in self.s.data,committed)
+                self.assertFalse(Path('r2-publication-result.json').exists())
+                key=self.remove();self.publish_at(1,full=True)
+                if committed:
+                    self.assertEqual(self.state()['pending'][key]['removed_at'],1)
+                    self.assertEqual(self.state()['pending'][key]['confirmations'],1)
+                    self.publish_at(1+self.integration.gc.GRACE,full=True)
+                    self.assertNotIn(key,self.s.data)
+                else:
+                    self.assertNotIn(key,self.state()['objects'])
+                    self.assertNotIn(key,self.state()['pending'])
+                    self.publish_at(10*self.integration.gc.GRACE,full=True)
+                    self.assertIn(key,self.s.data)
+
+    def test_public_index_failure_before_observation_does_not_advance(self):
+        self.publish_at(0);before=self.s.data[self.integration.STATE];self.remove();self.now=1
+        with self.assertRaises(ValueError):self.run_publish('public-index')
+        self.assertEqual(self.s.data[self.integration.STATE],before)
+        self.assertFalse(any(k.startswith('debs/') for k in self.s.deleted))
+
+
+
+class CompressionAndFallback(Harness):
+    def test_unlist_compressed_indexes_equal_forced_full_content(self):
+        import gzip,bz2,lzma,subprocess
+        self.baseline();removed=self.f.records[1]
+        Path('packages',removed['id']+'.json').unlink();self.f.commit()
+        raw=m.c.publication_render([self.f.records[0]])
+        compressed={'Packages.gz':gzip.compress(raw,mtime=0),'Packages.bz2':bz2.compress(raw),
+                    'Packages.xz':lzma.compress(raw),
+                    'Packages.zst':subprocess.check_output(['zstd','-q','--stdout'],input=raw)}
+        for name,data in compressed.items():Path('_site',name).write_bytes(data)
+        delta=self.run_publish()
+        live={k:self.s.data[k] for k in ['Packages','Release',*compressed]}
+        self.assertFalse(delta['no_op']);self.assertEqual(delta['verification_mode'],'incremental')
+        self.assertEqual(gzip.decompress(live['Packages.gz']),raw)
+        self.assertEqual(bz2.decompress(live['Packages.bz2']),raw)
+        self.assertEqual(lzma.decompress(live['Packages.xz']),raw)
+        self.assertEqual(subprocess.check_output(['zstd','-dq','--stdout'],input=live['Packages.zst']),raw)
+        with patch.dict(os.environ,{'FORCE_FULL_VERIFY':'1'}):full=self.run_publish()
+        self.assertEqual(full['verification_mode'],'full')
+        self.assertEqual(live,{k:self.s.data[k] for k in live})
+
+    def test_carry_miss_falls_back_on_two_worker_lane_only(self):
+        for i in range(3,9):
+            record=fixture.record(('fixture-'+str(i)).encode(),i)
+            Path('packages',record['id']+'.json').write_bytes(m.c.encoded(record))
+            self.f.ledger['processed'][m.c.source_token(record['source'])]=m.c.ledger_row(record)
+            stamp(self.s,record['object_key'],('fixture-'+str(i)).encode())
+        Path('catalog-state/processed.json').write_bytes(m.c.encoded(self.f.ledger));self.f.commit()
+        self.baseline();fence=inc.fence;seen=set();guard=threading.Lock();active=0;peak=0
+        def missed(s3,bucket,key,row,owner,etag=None):
+            if key.startswith('debs/') and key not in seen:
+                seen.add(key);return None
+            return fence(s3,bucket,key,row,owner,etag)
+        get=self.s.get_object
+        def body(**kw):
+            nonlocal active,peak
+            with guard:active+=1;peak=max(peak,active)
+            try:return get(**kw)
+            finally:
+                with guard:active-=1
+        with patch.object(inc,'fence',side_effect=missed),patch.object(self.s,'get_object',side_effect=body):
+            proof=self.run_publish()
+        self.assertEqual(proof['verification_summary']['objects_full_now'],8)
+        self.assertLessEqual(peak,2)
 
 
 if __name__ == '__main__':

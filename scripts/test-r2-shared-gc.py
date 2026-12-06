@@ -202,6 +202,31 @@ class IntegratedPublisher(unittest.TestCase):
         self.assertIn(key, self.f.s.data)
         self.assertNotIn(key, self.f.s.deleted)
 
+    def test_invalid_present_binding_fails_closed_not_legacy_migration(self):
+        self.publish()
+        wrapper=json.loads(self.f.s.data[integration.STATE])
+        for binding in [None,123,{},'bad','A'*64]:
+            with self.subTest(binding=binding):
+                wrapper['live_manifest_sha256']=binding
+                raw=p.payload(wrapper)
+                self.f.s.data[integration.STATE]=raw
+                self.f.s.meta[integration.STATE].update(sha256=p.sha(raw),size=str(len(raw)))
+                with self.assertRaises(ValueError):self.publish()
+                self.assertEqual(self.f.s.data[integration.STATE],raw)
+                self.assertFalse(any(k.startswith('debs/') for k in self.f.s.deleted))
+                self.assertFalse(Path('r2-publication-result.json').exists())
+
+    def test_matching_binding_retains_clock_after_pointer_independent_fulls(self):
+        self.publish();key=self.remove();self.now=1;self.publish()
+        for now in [2,3,integration.gc.GRACE]:
+            self.now=now;self.publish()
+            self.assertEqual(self.state()['pending'][key]['removed_at'],1)
+            wrapper=json.loads(self.f.s.data[integration.STATE])
+            self.assertEqual(wrapper['live_manifest_sha256'],p.sha(self.f.s.data[p.MANIFEST]))
+            self.assertIn(key,self.f.s.data)
+        self.now=integration.gc.GRACE+1;self.publish()
+        self.assertNotIn(key,self.f.s.data)
+
     def test_stale_head_never_updates_state(self):
         self.publish()
         before = self.f.s.data[integration.STATE]
