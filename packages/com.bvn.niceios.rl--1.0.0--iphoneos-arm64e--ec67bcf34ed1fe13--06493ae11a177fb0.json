@@ -1,0 +1,18 @@
+{
+  "id": "com.bvn.niceios.rl--1.0.0--iphoneos-arm64e--ec67bcf34ed1fe13--06493ae11a177fb0",
+  "identity": {
+    "architecture": "iphoneos-arm64e",
+    "package": "com.bvn.niceios.rl",
+    "version": "1.0.0"
+  },
+  "metadata_b64": "UGFja2FnZTogY29tLmJ2bi5uaWNlaW9zLnJsClZlcnNpb246IDEuMC4wCkFyY2hpdGVjdHVyZTogaXBob25lb3MtYXJtNjRlCk1haW50YWluZXI6IEJWTgpJbnN0YWxsZWQtU2l6ZTogMjQwCkRlcGVuZHM6IG1vYmlsZXN1YnN0cmF0ZSwgZmlybXdhcmUgKD49IDE1LjApCkZpbGVuYW1lOiBkZWJzL05pY2VJT1MgVklQXzEuMC4wX2lwaG9uZW9zLWFybTY0ZS5kZWIKU2l6ZTogMzE2ODQKTUQ1c3VtOiA4ZGI0ZDE1ZjUwNzRmNGNlZmZkZDk0YzQ3NDhhYjhlMQpTSEExOiBmNzEzNmYwOTYyZTY4ZDY1YmUyODA5NzNjNWYwNDBmZjg3YTg1MDlmClNIQTI1NjogZWM2N2JjZjM0ZWQxZmUxMzkzNDFjNDE3YzI0YmQ0OWFkYjJhZTQxN2ZhNTVhODA4NmMzMGQzNTZkYzcyYTIzNQpTZWN0aW9uOiBUd2Vha3MKRGVzY3JpcHRpb246IOemu+e6v+aOiOadg25pY2XnirbmgIHmoI/jgIFuaWNl5bKb44CCTmljZUJhclggaU9TIDE1LTE377yMTmljZUFwZXJ0dXJl77yMCkF1dGhvcjogQlZOCkljb246IGh0dHBzOi8vcWktdGluZy16aGFuZy5naXRodWIuaW8vc2lsZW8vaW1hZ2VzL2ljb24vbmljZS5wbmcKTmFtZTogTmljZUlPUyBWSVA=",
+  "metadata_sha256": "913377f763795c9ad68d5db0f71f020923738fe95d1a782b1f909eba2fbe505e",
+  "object_key": "debs/ec67bcf34ed1fe139341c417c24bd49adb2ae417fa55a8086c30d356dc72a235.deb",
+  "schema": 1,
+  "sha256": "ec67bcf34ed1fe139341c417c24bd49adb2ae417fa55a8086c30d356dc72a235",
+  "size": 31684,
+  "source": {
+    "filename_b64": "ZGVicy9OaWNlSU9TIFZJUF8xLjAuMF9pcGhvbmVvcy1hcm02NGUuZGVi",
+    "git_blob": "6e329b3a38f9de73faf14cda302ec53ee45fc40f"
+  }
+}

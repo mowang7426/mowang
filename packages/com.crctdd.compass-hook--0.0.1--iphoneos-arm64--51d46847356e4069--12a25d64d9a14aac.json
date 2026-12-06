@@ -1,0 +1,18 @@
+{
+  "id": "com.crctdd.compass-hook--0.0.1--iphoneos-arm64--51d46847356e4069--12a25d64d9a14aac",
+  "identity": {
+    "architecture": "iphoneos-arm64",
+    "package": "com.crctdd.compass-hook",
+    "version": "0.0.1"
+  },
+  "metadata_b64": "UGFja2FnZTogY29tLmNyY3RkZC5jb21wYXNzLWhvb2sKVmVyc2lvbjogMC4wLjEKQXJjaGl0ZWN0dXJlOiBpcGhvbmVvcy1hcm02NApNYWludGFpbmVyOiBjcmN0ZGQKSW5zdGFsbGVkLVNpemU6IDI5NgpEZXBlbmRzOiBmaXJtd2FyZSAoPj0gMTUuMCksIG1vYmlsZXN1YnN0cmF0ZQpGaWxlbmFtZTogZGVicy9jb21wYXNzLWhvb2tfMC4wLjFfaXBob25lb3MtYXJtNjQuZGViClNpemU6IDY4Njk0Ck1ENXN1bTogMDY0OTJiNzE0MWNjM2Q5Mzg3NDFmZmI4ZTA0Yzk0NzkKU0hBMTogYTk3OTcwNWQzMTRjNzFkZWYyNzNkODMwMmM5NTBjZTdjMzg5NDk2YwpTSEEyNTY6IDUxZDQ2ODQ3MzU2ZTQwNjkwMGVjNWJjYTA1OTJlOGE1NDhlNDZiNTI0ODU1ZGQ2MWM2N2NjNTBiNGU3NzEyZGMKU2VjdGlvbjogVHdlYWtzCkRlc2NyaXB0aW9uOiDorqnns7vnu5/mjIfljZfpkojph43mlrDmmL7npLrnu4/nuqzluqblkozmtbfmi5TvvIzlubblop7liqDnsr7luqbjgIHmsJTljovjgIHno4HlgY/op5LjgIHml6Xlh7rml6XokL3nrYnkv6Hmga/jgIIo5pSv5oyBaU9TIDE1LTE3KQpBdXRob3I6IGNyY3RkZApOYW1lOiBjb21wYXNzLWhvb2s=",
+  "metadata_sha256": "8c168b6913be1ba88b6f1c90ca3e0bf21f3168d811e5cf8ebae813b9bd06f70d",
+  "object_key": "debs/51d46847356e406900ec5bca0592e8a548e46b524855dd61c67cc50b4e7712dc.deb",
+  "schema": 1,
+  "sha256": "51d46847356e406900ec5bca0592e8a548e46b524855dd61c67cc50b4e7712dc",
+  "size": 68694,
+  "source": {
+    "filename_b64": "ZGVicy9jb21wYXNzLWhvb2tfMC4wLjFfaXBob25lb3MtYXJtNjQuZGVi",
+    "git_blob": "4b7e6b8066b7e60e94bf13304077d04aee0229b6"
+  }
+}

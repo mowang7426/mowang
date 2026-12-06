@@ -1,0 +1,18 @@
+{
+  "id": "com.wkk.onestepx--1.2-3--iphoneos-arm64e--a1a34d535b0c576d--4ddcae64344e3194",
+  "identity": {
+    "architecture": "iphoneos-arm64e",
+    "package": "com.wkk.onestepx",
+    "version": "1.2-3"
+  },
+  "metadata_b64": "UGFja2FnZTogY29tLndray5vbmVzdGVweApWZXJzaW9uOiAxLjItMwpBcmNoaXRlY3R1cmU6IGlwaG9uZW9zLWFybTY0ZQpNYWludGFpbmVyOiB3a2sKSW5zdGFsbGVkLVNpemU6IDk2OApEZXBlbmRzOiBtb2JpbGVzdWJzdHJhdGUgKD49IDAuOS41MDAwKSwgcHJlZmVyZW5jZWxvYWRlciwgZmlybXdhcmUgKD49IDE1LjApCkZpbGVuYW1lOiBkZWJzL09uZVN0ZXBYXzEuMi0zX2lwaG9uZW9zLWFybTY0ZS5kZWIKU2l6ZTogMTU2NjgwCk1ENXN1bTogOWI5MmY4M2VmNGM2YmZiZDdhNGJlYjUyNTkyOGZhOTAKU0hBMTogYjczYmY3NzRmYmQwMDZlNTlkZGZhMTBmYWE2NjM3Yzk1YTViNTc3OApTSEEyNTY6IGExYTM0ZDUzNWIwYzU3NmRjYmVmZjQ5ZDhhMGUxOWExZGQ5Mjk1NzU1ZmQ0MjU0NTU4Y2QwYmFiM2E4OTU1Y2YKU2VjdGlvbjogVHdlYWtzCkRlc2NyaXB0aW9uOiBjb29sCkF1dGhvcjogd2trCkljb246IGh0dHBzOi8vaHVheXVhcmMuZ2l0aHViLmlvL2ljb24vb25lc3RlcHgucG5nCk5hbWU6IE9uZVN0ZXBY",
+  "metadata_sha256": "6a2f28d91b84b7332883fd2c54568ba2cffdd652d63dc7138e0745cbf4f95baa",
+  "object_key": "debs/a1a34d535b0c576dcbeff49d8a0e19a1dd9295755fd4254558cd0bab3a8955cf.deb",
+  "schema": 1,
+  "sha256": "a1a34d535b0c576dcbeff49d8a0e19a1dd9295755fd4254558cd0bab3a8955cf",
+  "size": 156680,
+  "source": {
+    "filename_b64": "ZGVicy9PbmVTdGVwWF8xLjItM19pcGhvbmVvcy1hcm02NGUuZGVi",
+    "git_blob": "89b8ec7ac227f3ed8847a77543e20578500f0382"
+  }
+}
