@@ -1,0 +1,18 @@
+{
+  "id": "com.tizzy3.dyskin--1.7.2--iphoneos-arm64--7f9a99484a6fc2e0--b607134c01751148",
+  "identity": {
+    "architecture": "iphoneos-arm64",
+    "package": "com.tizzy3.dyskin",
+    "version": "1.7.2"
+  },
+  "metadata_b64": "UGFja2FnZTogY29tLnRpenp5My5keXNraW4KVmVyc2lvbjogMS43LjIKQXJjaGl0ZWN0dXJlOiBpcGhvbmVvcy1hcm02NApNYWludGFpbmVyOiBUaXp6eS0zCkluc3RhbGxlZC1TaXplOiAxODgyCkRlcGVuZHM6IG1vYmlsZXN1YnN0cmF0ZSwgZmlybXdhcmUgKD49IDE1LjApCkZpbGVuYW1lOiBkZWJzL2NvbS50aXp6eTMuZHlza2luXzEuNy4yX2lwaG9uZW9zLWFybTY0LmRlYgpTaXplOiA5MjAyMTYKTUQ1c3VtOiBkY2RjZTBhMzYyNjYwNDI1MjQwZTk5OTNiZGViNzJkNQpTSEExOiBmZDM3ZGM5Y2Y3MjNmODBhMmVmYWNjOTU5NGI1OGIxMGY4ZWZkNjE3ClNIQTI1NjogN2Y5YTk5NDg0YTZmYzJlMGIyNjcyYzUwYjcyNDFlNTdkN2E4ODZmNTVhNGM1MjEzMmRmNmNlNGQ5ZDgwZWI2MgpTZWN0aW9uOiBUd2Vha3MKUHJpb3JpdHk6IG9wdGlvbmFsCkRlc2NyaXB0aW9uOiBMaXF1aWQgZ2xhc3Mgc3R5bGluZyBmb3IgdGhlIERvdXlpbiBhcHAuCkF1dGhvcjogVGl6enktMwpOYW1lOiBEeVNraW4=",
+  "metadata_sha256": "383fd7f18980ff67098cf28e58447a3ac30fd58c5d07394c85cb4cb4fe1771ba",
+  "object_key": "debs/7f9a99484a6fc2e0b2672c50b7241e57d7a886f55a4c52132df6ce4d9d80eb62.deb",
+  "schema": 1,
+  "sha256": "7f9a99484a6fc2e0b2672c50b7241e57d7a886f55a4c52132df6ce4d9d80eb62",
+  "size": 920216,
+  "source": {
+    "filename_b64": "ZGVicy9jb20udGl6enkzLmR5c2tpbl8xLjcuMl9pcGhvbmVvcy1hcm02NC5kZWI=",
+    "git_blob": "14434d674335945898bbcdbc28c5688538142966"
+  }
+}
