@@ -1,0 +1,18 @@
+{
+  "id": "com.banana.ipadkeyboard--0.1.3--iphoneos-arm64--878ad54357182673--ca82b6f122db0d21",
+  "identity": {
+    "architecture": "iphoneos-arm64",
+    "package": "com.banana.ipadkeyboard",
+    "version": "0.1.3"
+  },
+  "metadata_b64": "UGFja2FnZTogY29tLmJhbmFuYS5pcGFka2V5Ym9hcmQKVmVyc2lvbjogMC4xLjMKQXJjaGl0ZWN0dXJlOiBpcGhvbmVvcy1hcm02NApNYWludGFpbmVyOiBCYW5hbmEKSW5zdGFsbGVkLVNpemU6IDU2NApEZXBlbmRzOiBtb2JpbGVzdWJzdHJhdGUgKD49IDAuOS41MDAwKSwgcHJlZmVyZW5jZWxvYWRlciwgZmlybXdhcmUgKD49IDE1LjApLCBmaXJtd2FyZSAoPDwgMTguMCkKRmlsZW5hbWU6IGRlYnMvRmxpY2tCYXJfMC4xLjNfaXBob25lb3MtYXJtNjQuZGViClNpemU6IDcxNjIyCk1ENXN1bTogNzI4ZmVmYzcxMTM1Y2IxNGZhNzY3MzgwYTczYmMzNjQKU0hBMTogYTc1Y2YyODJlNzY5ZjU0M2RiMDdiNDk5NmY3YmNlM2M0ZDI0N2RjOQpTSEEyNTY6IDg3OGFkNTQzNTcxODI2NzMzYzE0NTk3OTYwNmFlOGM3YTZkNzg0NzY4ZjM0NjJjMWRlZGY0YzJiNmJiYjFiMTUKU2VjdGlvbjogVHdlYWtzCkRlc2NyaXB0aW9uOiBLZWVwIHRoZSBuYXRpdmUgaVBob25lIGtleWJvYXJkIHdpdGggY3VzdG9taXphYmxlIGVkaXRpbmcgdG9vbHMsIG1lbnUgb3IgaG9yaXpvbnRhbCBzY3JvbGxpbmcsIGNvbXBhdGlibGUgdGhpcmQtcGFydHkgYm90dG9tIHRvb2xiYXJzLCBhbmQgbnVtYmVyL3N5bWJvbCBmbGlja3Mgb24gc3VwcG9ydGVkIEFwcGxlIGxheW91dHMgKGlPUyAxNS0xNykuCkF1dGhvcjogQmFuYW5hCk5hbWU6IEZsaWNrQmFy",
+  "metadata_sha256": "97901f9f429f2738695683b357763854f9a46d318e719878fac1ec19b5185d4c",
+  "object_key": "debs/878ad543571826733c145979606ae8c7a6d784768f3462c1dedf4c2b6bbb1b15.deb",
+  "schema": 1,
+  "sha256": "878ad543571826733c145979606ae8c7a6d784768f3462c1dedf4c2b6bbb1b15",
+  "size": 71622,
+  "source": {
+    "filename_b64": "ZGVicy9GbGlja0Jhcl8wLjEuM19pcGhvbmVvcy1hcm02NC5kZWI=",
+    "git_blob": "fb75c40207879c8561c7aae4a7c2c43cf4e30cf4"
+  }
+}

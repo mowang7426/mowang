@@ -1,0 +1,18 @@
+{
+  "id": "iya.banana.multitask--0.1.11--iphoneos-arm64--1a4ac3e1a0255c38--8bc23a0e4d322890",
+  "identity": {
+    "architecture": "iphoneos-arm64",
+    "package": "iya.banana.multitask",
+    "version": "0.1.11"
+  },
+  "metadata_b64": "UGFja2FnZTogaXlhLmJhbmFuYS5tdWx0aXRhc2sKVmVyc2lvbjogMC4xLjExCkFyY2hpdGVjdHVyZTogaXBob25lb3MtYXJtNjQKTWFpbnRhaW5lcjogQmFuYW5hCkluc3RhbGxlZC1TaXplOiAyODMyCkRlcGVuZHM6IGZpcm13YXJlICg+PSAxNS4wKSwgZmlybXdhcmUgKDw8IDI3LjApLCBtb2JpbGVzdWJzdHJhdGUsIHByZWZlcmVuY2Vsb2FkZXIsIGNvbS5vcGEzMzQuY2NzdXBwb3J0CkZpbGVuYW1lOiBkZWJzL+S4gOiKveWIhuWxjyAoSXlhIFNwbGl0KV8wLjEuMTFfaXBob25lb3MtYXJtNjQuZGViClNpemU6IDUxMDYyNApNRDVzdW06IGRiNDgwM2EzNzE5ZmJiODZlZjlmY2E5M2E0MjFkZmFmClNIQTE6IDg4ZWFjYzdiNzRjMzBlYzVhNjE1ODJiZGExZGQxMzY0NGY5OGVmM2IKU0hBMjU2OiAxYTRhYzNlMWEwMjU1YzM4MjdhNTBiOWYxZjZiNzgyYjQyNDMxNTExNTY0OTkyYjUzMzc4MmIxN2VjMzcxNTY2ClNlY3Rpb246IFR3ZWFrcwpEZXNjcmlwdGlvbjogQWRqdXN0YWJsZSBzcGxpdC1zY3JlZW4sIGZsb2F0aW5nIHdpbmRvd3MgYW5kIFN0YWdlIG11bHRpdGFza2luZyBmb3IgaU9TIDE1IC0gMjYuCkF1dGhvcjogQmFuYW5hCk5hbWU6IOS4gOiKveWIhuWxjyAoSXlhIFNwbGl0KQ==",
+  "metadata_sha256": "24137d80aaeef3c60c8de6d9feb8601417fb27d3fa79fdae86ac348ad777b0fd",
+  "object_key": "debs/1a4ac3e1a0255c3827a50b9f1f6b782b42431511564992b533782b17ec371566.deb",
+  "schema": 1,
+  "sha256": "1a4ac3e1a0255c3827a50b9f1f6b782b42431511564992b533782b17ec371566",
+  "size": 510624,
+  "source": {
+    "filename_b64": "ZGVicy/kuIDoir3liIblsY8gKEl5YSBTcGxpdClfMC4xLjExX2lwaG9uZW9zLWFybTY0LmRlYg==",
+    "git_blob": "291aebbcf8434a2cd19df52d5af8cdb7c3becd58"
+  }
+}
