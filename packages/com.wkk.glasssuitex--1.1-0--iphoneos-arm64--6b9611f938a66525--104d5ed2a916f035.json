@@ -1,0 +1,18 @@
+{
+  "id": "com.wkk.glasssuitex--1.1-0--iphoneos-arm64--6b9611f938a66525--104d5ed2a916f035",
+  "identity": {
+    "architecture": "iphoneos-arm64",
+    "package": "com.wkk.glasssuitex",
+    "version": "1.1-0"
+  },
+  "metadata_b64": "UGFja2FnZTogY29tLndray5nbGFzc3N1aXRleApWZXJzaW9uOiAxLjEtMApBcmNoaXRlY3R1cmU6IGlwaG9uZW9zLWFybTY0Ck1haW50YWluZXI6IHdrawpEZXBlbmRzOiBmaXJtd2FyZSAoPj0gMTUuMCksIGZpcm13YXJlICg8PCAxOC4wKSwgbW9iaWxlc3Vic3RyYXRlLCBwcmVmZXJlbmNlbG9hZGVyLCBjb20ub3BhMzM0LmFsdGxpc3QKRmlsZW5hbWU6IGRlYnMvR2xhc3NTdWl0ZVhfMS4xLTBfaXBob25lb3MtYXJtNjQuZGViClNpemU6IDM5NjU0NApNRDVzdW06IDA5NmExYzMzOTI0NDdlYWMxZmQ2NDQwYTI4ZjE1YTViClNIQTE6IGViZDEyOTJjNDc5MzQ1M2ZkZmRlYzZlZGY1YTIzYjBjMjUxNjlhYTIKU0hBMjU2OiA2Yjk2MTFmOTM4YTY2NTI1MDFmNjE4ZjcwYjExZTAzODY1MTlkNGUwMjk1ODRhZmFkNGIyMTcxZWY1ZjlkMWVkClNlY3Rpb246IFR3ZWFrcwpEZXNjcmlwdGlvbjogR2xhc3NTdWl0ZVgKQXV0aG9yOiB3a2sKTmFtZTogR2xhc3NTdWl0ZVg=",
+  "metadata_sha256": "18c426f967ff54be7770f7672e2774408f14f5d8c64caddd763b6e6e0f1cf45c",
+  "object_key": "debs/6b9611f938a6652501f618f70b11e0386519d4e029584afad4b2171ef5f9d1ed.deb",
+  "schema": 1,
+  "sha256": "6b9611f938a6652501f618f70b11e0386519d4e029584afad4b2171ef5f9d1ed",
+  "size": 396544,
+  "source": {
+    "filename_b64": "ZGVicy9HbGFzc1N1aXRlWF8xLjEtMF9pcGhvbmVvcy1hcm02NC5kZWI=",
+    "git_blob": "f0498b8e35de14e6d3600f69add9a387714f43d9"
+  }
+}
