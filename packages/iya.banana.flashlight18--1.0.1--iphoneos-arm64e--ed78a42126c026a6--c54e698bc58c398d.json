@@ -1,0 +1,18 @@
+{
+  "id": "iya.banana.flashlight18--1.0.1--iphoneos-arm64e--ed78a42126c026a6--c54e698bc58c398d",
+  "identity": {
+    "architecture": "iphoneos-arm64e",
+    "package": "iya.banana.flashlight18",
+    "version": "1.0.1"
+  },
+  "metadata_b64": "UGFja2FnZTogaXlhLmJhbmFuYS5mbGFzaGxpZ2h0MTgKVmVyc2lvbjogMS4wLjEKQXJjaGl0ZWN0dXJlOiBpcGhvbmVvcy1hcm02NGUKTWFpbnRhaW5lcjogQmFuYW5hCkluc3RhbGxlZC1TaXplOiA4MTYKRGVwZW5kczogbW9iaWxlc3Vic3RyYXRlICg+PSAwLjkuNTAwMCksIHByZWZlcmVuY2Vsb2FkZXIsIGZpcm13YXJlICg+PSAxNS4wKSwgZmlybXdhcmUgKDw8IDE4LjApCkZpbGVuYW1lOiBkZWJzL0ZsYXNobGlnaHQxOF8xLjAuMV9pcGhvbmVvcy1hcm02NGUuZGViClNpemU6IDk5MjIwCk1ENXN1bTogN2NlNjBmZDYyOTljYmFkZDllNTMxZjE2ZmM3NmQ1YjIKU0hBMTogMWRkM2ZkMTQwMzc1YTI1MmQ2MjhiNDc0ZmU3NTA5MWUxYjZkZjlkOApTSEEyNTY6IGVkNzhhNDIxMjZjMDI2YTZjMDM5MzI0YWNjMjQxNzI2MzNmNmFjZDdkMDExMzU1MTUwNjdiZTk3YjQ1NmYwMjAKU2VjdGlvbjogVHdlYWtzCkRlc2NyaXB0aW9uOiBpT1MgMTgtc3R5bGUgZmxhc2hsaWdodCBjb250cm9scyB3aXRoIGFuIGluc3RhbnQgZW5hYmxlIHN3aXRjaCBmb3IgaU9TIDE1LCAxNiBhbmQgMTcuCkF1dGhvcjogQmFuYW5hCk5hbWU6IEZsYXNobGlnaHQxOA==",
+  "metadata_sha256": "8fb419174e9bab4a64257843316ac22cb75d4ba3e3df585813e245a3cb829ac2",
+  "object_key": "debs/ed78a42126c026a6c039324acc24172633f6acd7d01135515067be97b456f020.deb",
+  "schema": 1,
+  "sha256": "ed78a42126c026a6c039324acc24172633f6acd7d01135515067be97b456f020",
+  "size": 99220,
+  "source": {
+    "filename_b64": "ZGVicy9GbGFzaGxpZ2h0MThfMS4wLjFfaXBob25lb3MtYXJtNjRlLmRlYg==",
+    "git_blob": "c725bd282b6140614f4d11a61b35271302536e12"
+  }
+}
