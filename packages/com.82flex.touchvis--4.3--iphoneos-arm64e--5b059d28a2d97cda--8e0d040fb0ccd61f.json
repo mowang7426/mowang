@@ -1,0 +1,18 @@
+{
+  "id": "com.82flex.touchvis--4.3--iphoneos-arm64e--5b059d28a2d97cda--8e0d040fb0ccd61f",
+  "identity": {
+    "architecture": "iphoneos-arm64e",
+    "package": "com.82flex.touchvis",
+    "version": "4.3"
+  },
+  "metadata_b64": "UGFja2FnZTogY29tLjgyZmxleC50b3VjaHZpcwpWZXJzaW9uOiA0LjMKQXJjaGl0ZWN0dXJlOiBpcGhvbmVvcy1hcm02NGUKTWFpbnRhaW5lcjogTGVzc2ljYSA8ODJmbGV4QGdtYWlsLmNvbT4KSW5zdGFsbGVkLVNpemU6IDM1MzIKRGVwZW5kczogZmlybXdhcmUgKD49IDE1LjApLCBtb2JpbGVzdWJzdHJhdGUsIHByZWZlcmVuY2Vsb2FkZXIKRmlsZW5hbWU6IGRlYnMvVG91Y2gtVml6XzQuM19pcGhvbmVvcy1hcm02NGUuZGViClNpemU6IDczOTY2OApNRDVzdW06IGIyNjY5NzYxODdlZjJiMTcwYjE3MWFhOWZhZDM5OTVlClNIQTE6IDYzYWU2ZDBhOWM2OGIwZjYzYjQ0Y2E2ZTYzYjhhYzM4MDFiMWRiOWEKU0hBMjU2OiA1YjA1OWQyOGEyZDk3Y2RhZTQzYjJkOTNhZmY1NTk2OWExMGQxNjdmOWExNjAxODI5Zjk5N2I3YWZmYmNmYTg5ClNlY3Rpb246IFR3ZWFrcwpEZXNjcmlwdGlvbjogRGlzcGxheSB5b3VyIHRvdWNoIGludGVyYWN0aW9ucyEKQXV0aG9yOiBMZXNzaWNhIDw4MmZsZXhAZ21haWwuY29tPgpOYW1lOiBUb3VjaC1WaXo=",
+  "metadata_sha256": "6b2a8853a48c27e0b64f40d1abeb29cfa8312a392f833cd88092797b1137fa52",
+  "object_key": "debs/5b059d28a2d97cdae43b2d93aff55969a10d167f9a1601829f997b7affbcfa89.deb",
+  "schema": 1,
+  "sha256": "5b059d28a2d97cdae43b2d93aff55969a10d167f9a1601829f997b7affbcfa89",
+  "size": 739668,
+  "source": {
+    "filename_b64": "ZGVicy9Ub3VjaC1WaXpfNC4zX2lwaG9uZW9zLWFybTY0ZS5kZWI=",
+    "git_blob": "573d112e182bfe6c1a2920686efe2e452c74b883"
+  }
+}

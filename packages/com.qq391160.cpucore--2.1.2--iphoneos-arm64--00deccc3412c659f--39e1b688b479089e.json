@@ -1,0 +1,18 @@
+{
+  "id": "com.qq391160.cpucore--2.1.2--iphoneos-arm64--00deccc3412c659f--39e1b688b479089e",
+  "identity": {
+    "architecture": "iphoneos-arm64",
+    "package": "com.qq391160.cpucore",
+    "version": "2.1.2"
+  },
+  "metadata_b64": "UGFja2FnZTogY29tLnFxMzkxMTYwLmNwdWNvcmUKVmVyc2lvbjogMi4xLjIKQXJjaGl0ZWN0dXJlOiBpcGhvbmVvcy1hcm02NApNYWludGFpbmVyOiBxcTM5MTE2MApJbnN0YWxsZWQtU2l6ZTogNDQ0NApEZXBlbmRzOiBmaXJtd2FyZSAoPj0gMTYuMCkKQ29uZmxpY3RzOiBjb20uaHVheXVhcmMuY3B1dGhlcm1hbCwgY29tLmh1YXl1YXJjLmNwdXRoZXJtYWxwcm8sIGNvbS5xcTM5MTE2MC5jcHVzZW50cnkKUmVwbGFjZXM6IGNvbS5odWF5dWFyYy5jcHV0aGVybWFsLCBjb20uaHVheXVhcmMuY3B1dGhlcm1hbHBybywgY29tLnFxMzkxMTYwLmNwdXNlbnRyeQpGaWxlbmFtZTogZGVicy9DUFXmmbrog73muKnmjqcoaU9TMTZfMTcpXzIuMS4yX2lwaG9uZW9zLWFybTY0LmRlYgpTaXplOiA2ODQxODQKTUQ1c3VtOiAzNzkyOGNjYWQ4NDYxNzIyNjQ1Y2E3NjdjZjI4OWUxZQpTSEExOiA1ZDA0NmRlYTZmMTE3ZDZjMmU5MWY3OGNlNTU5MGVhYTlhYWI3MjgwClNIQTI1NjogMDBkZWNjYzM0MTJjNjU5ZmU4MDEyYjAxZTYzMjg2NjRiZmY5MDhlM2QzMTU0NmM0NmMzMDE3OGJlY2E0M2YxMQpTZWN0aW9uOiBUd2Vha3MKUHJpb3JpdHk6IG9wdGlvbmFsCkRlc2NyaXB0aW9uOiDkuInnp43mqKHlvI/kuIDplK7liIfmjaLnmoTmmbrog73muKnmjqfnrqHnkIbjgIIg5pm66IO977ya5ri45oiP6auY5oCn6IO944CB5bqU55So5L2O6aKR546H44CB5qGM6Z2i5Y6f55Sf44CB5ruR5Yqo5o+Q6YCf44CB54aE5bGP55yB55S177ybIOS9juWKn+iAl++8muWFqOWxgOecgeeUte+8jOWPr+aUvuihjOS4quWIq+W6lOeUqO+8myDmgKfog73mqKHlvI/vvJrlhajlsYDpq5jmgKfog73vvIzlj6/ljZXni6zljovkvY7mjIflrprlupTnlKjvvJsg5q+P5Liq5bqU55So5Y+v5Y2V54us6K6+572u5qGj5L2N44CCCkF1dGhvcjogcXEzOTExNjAKSWNvbjogaHR0cHM6Ly9xcTM5MTE2MC5naXRodWIuaW8vcmVwby9pY29ucy90aGVybWFsLnBuZwpOYW1lOiBDUFXmmbrog73muKnmjqcoaU9TMTYvMTcp",
+  "metadata_sha256": "817fcea85bc42f622f66676d7e61e6872ca13824a1acceb878987c79fc56b459",
+  "object_key": "debs/00deccc3412c659fe8012b01e6328664bff908e3d31546c46c30178beca43f11.deb",
+  "schema": 1,
+  "sha256": "00deccc3412c659fe8012b01e6328664bff908e3d31546c46c30178beca43f11",
+  "size": 684184,
+  "source": {
+    "filename_b64": "ZGVicy9DUFXmmbrog73muKnmjqcoaU9TMTZfMTcpXzIuMS4yX2lwaG9uZW9zLWFybTY0LmRlYg==",
+    "git_blob": "0ace88e858abe9a3e7d84a549da8b51f63db4645"
+  }
+}
