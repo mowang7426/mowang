@@ -1,0 +1,18 @@
+{
+  "id": "com.sileowallpaper.tweak--0.1.11--iphoneos-arm64--3c71678539ac2ce2--9da2329ec749ad1b",
+  "identity": {
+    "architecture": "iphoneos-arm64",
+    "package": "com.sileowallpaper.tweak",
+    "version": "0.1.11"
+  },
+  "metadata_b64": "UGFja2FnZTogY29tLnNpbGVvd2FsbHBhcGVyLnR3ZWFrClZlcnNpb246IDAuMS4xMQpBcmNoaXRlY3R1cmU6IGlwaG9uZW9zLWFybTY0Ck1haW50YWluZXI6IE1vV2FuZwpEZXBlbmRzOiBtb2JpbGVzdWJzdHJhdGUsIGZpcm13YXJlICg+PSAxNi4wKQpGaWxlbmFtZTogZGVicy9jb20uc2lsZW93YWxscGFwZXIudHdlYWtfMC4xLjExX2lwaG9uZW9zLWFybTY0LmRlYgpTaXplOiAyNDY0OApNRDVzdW06IGU1ZWQ2MWE2OTk4ZjI0NWJkMTRlNTFhODIwZmUzODM1ClNIQTE6IDNlMzYyZmJkMjUyMWZhNTAzMmRjZDMwNDI4M2EyMTM1MTY3ZDI1NDQKU0hBMjU2OiAzYzcxNjc4NTM5YWMyY2UyYzAxMzQ0NWY5MzQ3NTcyM2E5MTE1MmQ0MWY1Y2I0OTYzNDYyYjgxYzA3ZWZiZDU5ClNlY3Rpb246IFR3ZWFrcwpEZXNjcmlwdGlvbjog5Li6IFNpbGVvIOiuvue9ruiHquWumuS5ieiDjOaZr+Wjgee6uO+8jOaUr+aMgeebuOWGjOmAieWbvuOAgeaWh+Wtl+minOiJsuOAgeiDjOaZr+aflOWMluWSjOWIl+ihqOW6leiJsuiwg+iKguOAggpBdXRob3I6IE1vV2FuZwpOYW1lOiBzaWxlbyDlo4Hnurg=",
+  "metadata_sha256": "bde0fe6377e039e4e9c31f63c0e0fa998f689d80a86b684ace39e329700f735f",
+  "object_key": "debs/3c71678539ac2ce2c013445f93475723a91152d41f5cb4963462b81c07efbd59.deb",
+  "schema": 1,
+  "sha256": "3c71678539ac2ce2c013445f93475723a91152d41f5cb4963462b81c07efbd59",
+  "size": 24648,
+  "source": {
+    "filename_b64": "ZGVicy9jb20uc2lsZW93YWxscGFwZXIudHdlYWtfMC4xLjExX2lwaG9uZW9zLWFybTY0LmRlYg==",
+    "git_blob": "3d1f7bd34e9949f0cb28d04cc5e9a451c8a8ac83"
+  }
+}
