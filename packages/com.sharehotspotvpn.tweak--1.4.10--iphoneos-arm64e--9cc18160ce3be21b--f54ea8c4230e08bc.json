@@ -1,0 +1,18 @@
+{
+  "id": "com.sharehotspotvpn.tweak--1.4.10--iphoneos-arm64e--9cc18160ce3be21b--f54ea8c4230e08bc",
+  "identity": {
+    "architecture": "iphoneos-arm64e",
+    "package": "com.sharehotspotvpn.tweak",
+    "version": "1.4.10"
+  },
+  "metadata_b64": "UGFja2FnZTogY29tLnNoYXJlaG90c3BvdHZwbi50d2VhawpWZXJzaW9uOiAxLjQuMTAKQXJjaGl0ZWN0dXJlOiBpcGhvbmVvcy1hcm02NGUKTWFpbnRhaW5lcjogemh1aWZlbmcKSW5zdGFsbGVkLVNpemU6IDEyMDAKRGVwZW5kczogcHJlZmVyZW5jZWxvYWRlciwgY29tLm9wYTMzNC5jY3N1cHBvcnQsIGZpcm13YXJlICg+PSAxNS4wKQpGaWxlbmFtZTogZGVicy9WUE7ng63ngrnlhbHkuqtfMS40LjEwX2lwaG9uZW9zLWFybTY0ZS5kZWIKU2l6ZTogMTIyNTg0Ck1ENXN1bTogZThiM2JmOGIyY2FlNjFmMTc0MjgyZWI5ZjQwMTczZjQKU0hBMTogYmI3NDAzOGQzNmI3NmVjNWQ1NmRmODZlYzVhZWMzMWYzNDllNzA2MApTSEEyNTY6IDljYzE4MTYwY2UzYmUyMWI0M2YyOGVjY2Y5MThlOThkZTVhN2QwM2Y1ZjNhNDI4NzZiZjNmMGQ1MzNmYWMyMjEKU2VjdGlvbjogVHdlYWtzCkRlc2NyaXB0aW9uOiDkuIDplK7pgJrov4fkuKrkurrng63ngrnlhbHkuqvmnKzmnLogV2ktRmnjgIHnp7vliqjmlbDmja7miJYgU2hhZG93cm9ja2V0L1ZQTu+8iFdpLUZpIOS4jiBXaS1GaStWUE4g5Y+g5Yqg6ZyAIGlQaG9uZSBYUyDlj4rku6XkuIrmnLrlnovvvIzmlK/mjIHml6DljaEv5YWz6JyC56qdL+mjnuihjOaooeW8j+OAgeeKtuaAgeagj+S/neeVmSBXaS1GaSDlm77moIfvvJvogIHmnLrlnovmlK/mjIHmj5LljaHonILnqp0rVlBOIOWFseS6q++8ie+8jOi/nuWFpeiuvuWkh+mbtumFjee9ru+8jOaOp+WItuS4reW/g+aUr+aMgei9u+eCueW8gOWFs+S4jumVv+aMiSA1IOaooeW8j+iPnOWNleWIh+aNou+8jOS6i+S7tumpseWKqOi2heecgeeUte+8jOWFvOWuuSBpT1MgMTXigJMxNyBSb290bGVzcy9Sb290SGlkZeOAggpBdXRob3I6IHpodWlmZW5nCkRlcGljdGlvbjogaHR0cHM6Ly90ZW1wbGUwMDIuZ2l0aHViLmlvL3podWlmZW5nL2RlcGljdGlvbnMvc2hhcmVob3RzcG90dnBuLmh0bWwKSWNvbjogaHR0cHM6Ly90ZW1wbGUwMDIuZ2l0aHViLmlvL3podWlmZW5nL2RlcGljdGlvbnMvc2hhcmVob3RzcG90dnBuL2ljb24ucG5nCk5hbWU6IFZQTueDreeCueWFseS6qwpTaWxlb2RlcGljdGlvbjogaHR0cHM6Ly90ZW1wbGUwMDIuZ2l0aHViLmlvL3podWlmZW5nL2RlcGljdGlvbnMvc2hhcmVob3RzcG90dnBuLmpzb24=",
+  "metadata_sha256": "8fffd760c04202f22fb249470413a3438d41f77ef6c5eceb018c366686dc1ae6",
+  "object_key": "debs/9cc18160ce3be21b43f28eccf918e98de5a7d03f5f3a42876bf3f0d533fac221.deb",
+  "schema": 1,
+  "sha256": "9cc18160ce3be21b43f28eccf918e98de5a7d03f5f3a42876bf3f0d533fac221",
+  "size": 122584,
+  "source": {
+    "filename_b64": "ZGVicy9WUE7ng63ngrnlhbHkuqtfMS40LjEwX2lwaG9uZW9zLWFybTY0ZS5kZWI=",
+    "git_blob": "f615b42ae177e949d7044745a48e26240de954f5"
+  }
+}

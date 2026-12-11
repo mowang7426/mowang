@@ -1,0 +1,18 @@
+{
+  "id": "com.sunny-guo.replace5gplus--3.0--iphoneos-arm64--a77490a185574eb8--880e7512f4037a80",
+  "identity": {
+    "architecture": "iphoneos-arm64",
+    "package": "com.sunny-guo.replace5gplus",
+    "version": "3.0"
+  },
+  "metadata_b64": "UGFja2FnZTogY29tLnN1bm55LWd1by5yZXBsYWNlNWdwbHVzClZlcnNpb246IDMuMApBcmNoaXRlY3R1cmU6IGlwaG9uZW9zLWFybTY0Ck1haW50YWluZXI6IFN1bm55LUd1bwpJbnN0YWxsZWQtU2l6ZTogMTY4CkRlcGVuZHM6IG1vYmlsZXN1YnN0cmF0ZQpGaWxlbmFtZTogZGVicy9SZXBsYWNlNUdBXzMuMF9pcGhvbmVvcy1hcm02NC5kZWIKU2l6ZTogNDUyMApNRDVzdW06IGQyMWJkNjZjZTAwYzJhYzg3NjUwOWU3MDY1NDAyOTM2ClNIQTE6IGE5YzM5YjJlMGIzOGJiMTQ2ZGJhMGE2YjA2MzRiZWRjNWNjYjVlZmUKU0hBMjU2OiBhNzc0OTBhMTg1NTc0ZWI4ZTEyNjUxOGYyNWJiZjUxMTVhYjgyMTE2NjBhMzgwZTIxMDY5MGE3ODljMTEyOGNhClNlY3Rpb246IFR3ZWFrcwpEZXNjcmlwdGlvbjog5oqK54q25oCB5qCPNUcr5pu/5o2i5oiQNUfhtIDvvIwyLjDniYjmlrDlop7pgILphY1DYXJQbGF577yMMy4w54mI5paw5aKeQ2FyUGxheeeUteaxoOWOn+eUn+aVsOWtl+eZvuWIhuavlOOAggpBdXRob3I6IFN1bm55LUd1bwpOYW1lOiBSZXBsYWNlNUdB",
+  "metadata_sha256": "d36fd3434833dd48954490ce836ec2573fe61e1680b4f17689bacb0170d2df7e",
+  "object_key": "debs/a77490a185574eb8e126518f25bbf5115ab8211660a380e210690a789c1128ca.deb",
+  "schema": 1,
+  "sha256": "a77490a185574eb8e126518f25bbf5115ab8211660a380e210690a789c1128ca",
+  "size": 4520,
+  "source": {
+    "filename_b64": "ZGVicy9SZXBsYWNlNUdBXzMuMF9pcGhvbmVvcy1hcm02NC5kZWI=",
+    "git_blob": "7e56b61ff4aaccafca911454ef8053a187cd2563"
+  }
+}
