@@ -1,0 +1,18 @@
+{
+  "id": "org.coolstar.sileo--2.5.1+3--iphoneos-arm64--09d98108b3f5a7f1--9ff6e067d9ddb164",
+  "identity": {
+    "architecture": "iphoneos-arm64",
+    "package": "org.coolstar.sileo",
+    "version": "2.5.1+3"
+  },
+  "metadata_b64": "UGFja2FnZTogb3JnLmNvb2xzdGFyLnNpbGVvClZlcnNpb246IDIuNS4xKzMKQXJjaGl0ZWN0dXJlOiBpcGhvbmVvcy1hcm02NApNYWludGFpbmVyOiBBbXkgV2hpbGUgPG1lQGFuYW15LmdheT4KRGVwZW5kczogZmlybXdhcmUgKD49IDE1LjApLCBjb3JldXRpbHMgKD49IDguMzAtMSksIGRwa2cgKD49IDEuMTkuNC0xKSwgYXB0ICg+PSAxLjguMiksIGxpYnpzdGQxCkZpbGVuYW1lOiBkZWJzL1NpbGVvXzIuNS4xKzNfaXBob25lb3MtYXJtNjQuZGViClNpemU6IDI2MzA5MDgKTUQ1c3VtOiBhMDgwZTJlMWNlNGNjZTU3MWViYzcwMDFjNWUxNjI3MApTSEExOiA0NTk4MmRhMjkzZDAyM2NiMmIwYmE0MWQ1NTdhNjZmYTQzYWUzYjg0ClNIQTI1NjogMDlkOTgxMDhiM2Y1YTdmMTllNDc0MTBlOTFiMjUxZjgwMDg5NjhkYzg3NWExNWQ5ZDBlNmUyMDkwZTQ5ZWU3NApTZWN0aW9uOiBQYWNrYWdpbmcKRGVzY3JpcHRpb246IEEgbW9kZXJuIEFQVCBwYWNrYWdlIG1hbmFnZXIgZnJvbnRlbmQKQXV0aG9yOiBBbXkgV2hpbGUgPG1lQGFuYW15LmdheT4KSWNvbjogaHR0cHM6Ly9nZXRzaWxlby5hcHAvaW1nL2ljb24ucG5nCk5hbWU6IFNpbGVvClNpbGVvZGVwaWN0aW9uOiBodHRwczovL2ZlYXR1cmVkcGFnZS5nZXRzaWxlby5hcHAvZGVwaWN0aW9uLmpzb24=",
+  "metadata_sha256": "8cccefa85b13605dd19282f65296b7fdc033d60f8feb0cd25672ce614ead1cf3",
+  "object_key": "debs/09d98108b3f5a7f19e47410e91b251f8008968dc875a15d9d0e6e2090e49ee74.deb",
+  "schema": 1,
+  "sha256": "09d98108b3f5a7f19e47410e91b251f8008968dc875a15d9d0e6e2090e49ee74",
+  "size": 2630908,
+  "source": {
+    "filename_b64": "ZGVicy9TaWxlb18yLjUuMSszX2lwaG9uZW9zLWFybTY0LmRlYg==",
+    "git_blob": "025b272d650e364403518fbc95e797bb04e33432"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "im.mjh.antitgupdate--0.1.0+1--iphoneos-arm64--72442a234485618f--0825466c7fe19a99",
+  "identity": {
+    "architecture": "iphoneos-arm64",
+    "package": "im.mjh.antitgupdate",
+    "version": "0.1.0+1"
+  },
+  "metadata_b64": "UGFja2FnZTogaW0ubWpoLmFudGl0Z3VwZGF0ZQpWZXJzaW9uOiAwLjEuMCsxCkFyY2hpdGVjdHVyZTogaXBob25lb3MtYXJtNjQKTWFpbnRhaW5lcjogSnVuaG9uZwpGaWxlbmFtZTogZGVicy/lsY/olL10ZWxlZ3JhbeabtOaWsF8wLjEuMCsxX2lwaG9uZW9zLWFybTY0LmRlYgpTaXplOiA2NTM2Ck1ENXN1bTogOWMxM2RhMzNlMjZhNWI4ZmFjOWZlMWZmMzM0YzM5NTUKU0hBMTogODA1NDZmODFjYWEyMGFlZDc0NGQ5MWRhZDA2YzY4NDJjZGZkYTA4YQpTSEEyNTY6IDcyNDQyYTIzNDQ4NTYxOGYzMzM3YzI2N2RlMTE4MjUxNzUxOTViZTY3MzZmOTJlMmJmOTBlYjYyZWNlZDg4MzMKU2VjdGlvbjogVHdlYWtzCkRlc2NyaXB0aW9uOiDlsY/olL0gVGVsZWdyYW0g5bqU55So5YaF55qE5pu05paw5o+Q56S644CCCkF1dGhvcjogVW5rbm93bgpOYW1lOiDlsY/olL10ZWxlZ3JhbeabtOaWsA==",
+  "metadata_sha256": "103eab636f38639eeb1d924d71c77a2e0d86d46d9c12b668f58034fc1089696f",
+  "object_key": "debs/72442a234485618f3337c267de11825175195be6736f92e2bf90eb62eced8833.deb",
+  "schema": 1,
+  "sha256": "72442a234485618f3337c267de11825175195be6736f92e2bf90eb62eced8833",
+  "size": 6536,
+  "source": {
+    "filename_b64": "ZGVicy/lsY/olL10ZWxlZ3JhbeabtOaWsF8wLjEuMCsxX2lwaG9uZW9zLWFybTY0LmRlYg==",
+    "git_blob": "080874713d0b23b503507c52f02910f7ae1215bb"
+  }
+}
