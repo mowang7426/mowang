@@ -1,0 +1,18 @@
+{
+  "id": "im.mjh.sileo--2.5.1+4--iphoneos-arm64--c5fabae4d96379b3--39c648aeed27fdde",
+  "identity": {
+    "architecture": "iphoneos-arm64",
+    "package": "im.mjh.sileo",
+    "version": "2.5.1+4"
+  },
+  "metadata_b64": "UGFja2FnZTogaW0ubWpoLnNpbGVvClZlcnNpb246IDIuNS4xKzQKQXJjaGl0ZWN0dXJlOiBpcGhvbmVvcy1hcm02NApNYWludGFpbmVyOiBBbXkgV2hpbGUgPG1lQGFuYW15LmdheT4KRGVwZW5kczogZmlybXdhcmUgKD49IDE1LjApLCBjb3JldXRpbHMgKD49IDguMzAtMSksIGRwa2cgKD49IDEuMTkuNC0xKSwgYXB0ICg+PSAxLjguMiksIGxpYnpzdGQxClJlcGxhY2VzOiBvcmcuY29vbHN0YXIuc2lsZW8KRmlsZW5hbWU6IGRlYnMvU2lsZW9fMi41LjErNF9pcGhvbmVvcy1hcm02NC5kZWIKU2l6ZTogMjYzMTY2OApNRDVzdW06IDNjYTgwZjM2ZWExOTA0ZDA3OGRmYzc1NGFhNDQzNDEwClNIQTE6IGUzNzMyNWIyZTgzOWIyZWMwODk3NjY2MzI4ODE0OGI5YTliNjU1NDAKU0hBMjU2OiBjNWZhYmFlNGQ5NjM3OWIzYWEzYTZlMzNiNWUxMzlkZTZkYzRhNTI2YTZhNjY1MTNmOTQ1NmFlOTcxMDY0MTNlClNlY3Rpb246IFBhY2thZ2luZwpEZXNjcmlwdGlvbjogQSBtb2Rlcm4gQVBUIHBhY2thZ2UgbWFuYWdlciBmcm9udGVuZApBdXRob3I6IEFteSBXaGlsZSA8bWVAYW5hbXkuZ2F5PgpJY29uOiBodHRwczovL2dldHNpbGVvLmFwcC9pbWcvaWNvbi5wbmcKTmFtZTogU2lsZW8KU2lsZW9kZXBpY3Rpb246IGh0dHBzOi8vZmVhdHVyZWRwYWdlLmdldHNpbGVvLmFwcC9kZXBpY3Rpb24uanNvbg==",
+  "metadata_sha256": "80141e1d21194bd4d7e9ca1dc60d09033611eecfbf90c539401f33fe5d9482ac",
+  "object_key": "debs/c5fabae4d96379b3aa3a6e33b5e139de6dc4a526a6a66513f9456ae97106413e.deb",
+  "schema": 1,
+  "sha256": "c5fabae4d96379b3aa3a6e33b5e139de6dc4a526a6a66513f9456ae97106413e",
+  "size": 2631668,
+  "source": {
+    "filename_b64": "ZGVicy9TaWxlb18yLjUuMSs0X2lwaG9uZW9zLWFybTY0LmRlYg==",
+    "git_blob": "516c22418f85ffb65bd752eed5c5494653c43d6f"
+  }
+}
