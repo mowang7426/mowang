@@ -1,0 +1,18 @@
+{
+  "id": "com.jiboteng.prefsorganizer--2.0.3--iphoneos-arm64e--336242a093c19c1b--c829fcca6bcb6a69",
+  "identity": {
+    "architecture": "iphoneos-arm64e",
+    "package": "com.jiboteng.prefsorganizer",
+    "version": "2.0.3"
+  },
+  "metadata_b64": "UGFja2FnZTogY29tLmppYm90ZW5nLnByZWZzb3JnYW5pemVyClZlcnNpb246IDIuMC4zCkFyY2hpdGVjdHVyZTogaXBob25lb3MtYXJtNjRlCk1haW50YWluZXI6IOWto+S8r+iFvgpJbnN0YWxsZWQtU2l6ZTogNTc2CkRlcGVuZHM6IG1vYmlsZXN1YnN0cmF0ZSB8IGVsbGVraXQsIHByZWZlcmVuY2Vsb2FkZXIsIGZpcm13YXJlICg+PSAxNS4wKSwgZmlybXdhcmUgKDw8IDE3LjMuMikKQ29uZmxpY3RzOiBuZXQuYW5nZWx4d2luZC5wcmVmZXJlbmNlb3JnYW5pemVyMiwgY29tLmt1bGluaWNoeC5wcmVmZXJlbmNlb3JnYW5pemVyMnJoLCBjb20uc3VsbC5wcmVmZXJlbmNlb3JnYW5pemVyMgpGaWxlbmFtZTogZGVicy/lraPkvK/lvZLnsbtfMi4wLjNfaXBob25lb3MtYXJtNjRlLmRlYgpTaXplOiAxMDExNjAKTUQ1c3VtOiAyOWQ4NTNkYTBmNDI4NjM2NmNiNzc4MmNhMTVkZDlkNApTSEExOiBhMDdlNmU1NWJkOGZlYTQ1MzcyZTYxYjBjMWQ5YTEwMWJiNDUyNDdiClNIQTI1NjogMzM2MjQyYTA5M2MxOWMxYmQ0NDVkZDAyYmQwODk0NTY2NDZkZTg3Y2NlMTU3MGE0YWZkOTEzMzhmMjcwYzI3NQpTZWN0aW9uOiBUd2Vha3MKSG9tZXBhZ2U6IGh0dHBzOi8vZ2l0aHViLmNvbS94aWFvaHVvY2hlMS9KQlByZWZzT3JnYW5pemVyMgpEZXNjcmlwdGlvbjog6K6+572u6aaW6aG16LSm5oi3L+S4quS6uui1hOaWmeaooeWdl+S4i+aWueeahOaPkuS7tuW9kuexu+WFpeWPo++8jOaUr+aMgeW4uOeUqOaUtuiXj+OAgeaLluWKqOaOkuW6j+OAgeiHquWumuS5ieaPkuS7tuWQjeensOWSjOWbvuagh++8jOS7peWPiummlumhteWFpeWPo+aUueWQjeOAgeaNouWbvuagh+WSjOmakOiXj+Wbvuagh+OAgumAgueUqOS6jiBpT1MgMTUuMOKAkzE3LjMuMSDnmoTml6DmoLnkuI7pmpDmoLnnjq/looPjgILkv53nlZnns7vnu5/ljp/mnInooYzmlbDkuI7ntKLlvJXvvIzlnKjmmL7npLrlsYLpmpDol4/lt7LlvZLnsbvmj5Lku7blhaXlj6PvvJvlpI3nlKjljp/nlJ/lhaXlj6PmiZPlvIDmj5Lku7bvvIzkuI3lnKjlvZLnsbvpobXph43lpI3op6PmnpDpnaLmnb/jgIIKQXV0aG9yOiDlraPkvK/ohb4KTmFtZTog5a2j5Lyv5b2S57G7",
+  "metadata_sha256": "16bb45bf3384bd35daeb4eab69c9b7d6070c39231feb4e6f8061cf85a35c4a2c",
+  "object_key": "debs/336242a093c19c1bd445dd02bd089456646de87cce1570a4afd91338f270c275.deb",
+  "schema": 1,
+  "sha256": "336242a093c19c1bd445dd02bd089456646de87cce1570a4afd91338f270c275",
+  "size": 101160,
+  "source": {
+    "filename_b64": "ZGVicy/lraPkvK/lvZLnsbtfMi4wLjNfaXBob25lb3MtYXJtNjRlLmRlYg==",
+    "git_blob": "0fe70f74cc6cd02972e4c353db3f2aec3d784a30"
+  }
+}
