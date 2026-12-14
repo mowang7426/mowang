@@ -1,0 +1,18 @@
+{
+  "id": "com.hang.squidgesturepro-ios17fix--2.3--iphoneos-arm64e--ecb5cb35b8fa79f0--2bbdf3446e7527c9",
+  "identity": {
+    "architecture": "iphoneos-arm64e",
+    "package": "com.hang.squidgesturepro-ios17fix",
+    "version": "2.3"
+  },
+  "metadata_b64": "UGFja2FnZTogY29tLmhhbmcuc3F1aWRnZXN0dXJlcHJvLWlvczE3Zml4ClZlcnNpb246IDIuMwpBcmNoaXRlY3R1cmU6IGlwaG9uZW9zLWFybTY0ZQpNYWludGFpbmVyOiDoiKoKSW5zdGFsbGVkLVNpemU6IDkyCkRlcGVuZHM6IG1vYmlsZXN1YnN0cmF0ZSAoPj0gMC45LjUwMDApLCBmaXJtd2FyZSAoPj0gMTcuMCkKQ29uZmxpY3RzOiBjb20uY29kZXguc3F1aWRnZXN0dXJlMTdmaXgKRmlsZW5hbWU6IGRlYnMv5LmM6LS85omL5Yq/IGlPUyAxNyDooaXkuIFfMi4zX2lwaG9uZW9zLWFybTY0ZS5kZWIKU2l6ZTogMTQ5NDIKTUQ1c3VtOiAzYzk0MWUwNDMxYzkyZDk2YjllZmVlNjM1NzE1Y2M4NApTSEExOiAxZWM4M2RmMzY3NTE0OTY0NDdkYWIyNWNkYWZjNzcxOWQ5ZGIzMGQ2ClNIQTI1NjogZWNiNWNiMzViOGZhNzlmMGNjOTU3YzY4MjA4ZDgyMzlmZGNhNzkxNDNiMjI3ZTI3NTU4OWNjNjI1OTRkOTljZApTZWN0aW9uOiBUd2Vha3MKRGVzY3JpcHRpb246IOS/ruWkjVNxdWlkR2VzdHVyZVByb+WcqGlPUzE354q25oCB5qCP5LiN55Sf5pWI5LiO5ZCv5Yqo5b+r5o235oyH5Luk5pe25a+86Ie055qE5a6J5YWo5qih5byP44CCCiDkuI3nlJ/mlYjlsLHmiormiYvlir/lhoXmgLvlvIDlhbPot5/lsI/lvIDlhbPph43mlrDlvIDlkK/kuIDkuIvvvIzmnInpl67popjor7fljbjovb3jgIIKQXV0aG9yOiDoiKoKTmFtZTog5LmM6LS85omL5Yq/IGlPUyAxNyDooaXkuIE=",
+  "metadata_sha256": "aac009cb3beb8e6ee49e16b7e0f0d9bc95102471bd3eb455303c13e3d3de59c2",
+  "object_key": "debs/ecb5cb35b8fa79f0cc957c68208d8239fdca79143b227e275589cc62594d99cd.deb",
+  "schema": 1,
+  "sha256": "ecb5cb35b8fa79f0cc957c68208d8239fdca79143b227e275589cc62594d99cd",
+  "size": 14942,
+  "source": {
+    "filename_b64": "ZGVicy/kuYzotLzmiYvlir8gaU9TIDE3IOihpeS4gV8yLjNfaXBob25lb3MtYXJtNjRlLmRlYg==",
+    "git_blob": "2bed2d8b546b4bdbd21adc0b4111782e9e706be2"
+  }
+}
