@@ -11835,6 +11835,15 @@
         "git_blob": "fcfc4c3eeb75dc3fa64cafa44d0cafc52df91766"
       }
     },
+    "b36422bb75ef471b0c4a40f06bce505de15ff48eb277028c10c898858d447e71": {
+      "record": "com.sbcpu.floating--6.6.9--iphoneos-arm64e--d065c07d38748016--b36422bb75ef471b.json",
+      "sha256": "d065c07d387480164c3481fd27fb42c0543f5da5225be631ed69300df88baabc",
+      "size": 1139978,
+      "source": {
+        "filename_b64": "ZGVicy9jb20uc2JjcHUuZmxvYXRpbmdfNi42LjlfaXBob25lb3MtYXJtNjRlLmRlYg==",
+        "git_blob": "09731dbc8ca6256cee2a1f7672c3fb88e4913972"
+      }
+    },
     "b372468bec7b1e801a73a6f99c929fd46105519764b536ea5243a1c39670c369": {
       "record": "iya.banana.appleintelligenceenabler--0.1.0--iphoneos-arm64e--a139ed8d0712424a--b372468bec7b1e80.json",
       "sha256": "a139ed8d0712424a4f3f5f70d2c87c7cf35aca46f5789a234d3913cc45429725",
@@ -14821,6 +14830,15 @@
       "source": {
         "filename_b64": "ZGVicy9jb20uc2JjcHUuZmxvYXRpbmdfNi40X2lwaG9uZW9zLWFybTY0LmRlYg==",
         "git_blob": "4d3726c5c68bc11936d6a7afbe3b964de083c352"
+      }
+    },
+    "e2fbd93c3d6a5c1178ce7e59b2964ce6692cd1c22a7e86d553275e9fad29cb2d": {
+      "record": "com.sbcpu.floating--6.6.9--iphoneos-arm64--551608a912668dc3--e2fbd93c3d6a5c11.json",
+      "sha256": "551608a912668dc3602881933ba6699266da497bf056954cd2d28333ac9bd8ef",
+      "size": 1145936,
+      "source": {
+        "filename_b64": "ZGVicy9jb20uc2JjcHUuZmxvYXRpbmdfNi42LjlfaXBob25lb3MtYXJtNjQuZGVi",
+        "git_blob": "5858e57cd11eba163145afed4c3deb29194ff2f7"
       }
     },
     "e311f4703e5deecf83bd30935ff4df19e4eddb4a45085d174edcda0ab1ab66a7": {
