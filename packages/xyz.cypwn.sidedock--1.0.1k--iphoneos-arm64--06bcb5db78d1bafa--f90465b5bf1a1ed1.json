@@ -1,0 +1,18 @@
+{
+  "id": "xyz.cypwn.sidedock--1.0.1k--iphoneos-arm64--06bcb5db78d1bafa--f90465b5bf1a1ed1",
+  "identity": {
+    "architecture": "iphoneos-arm64",
+    "package": "xyz.cypwn.sidedock",
+    "version": "1.0.1k"
+  },
+  "metadata_b64": "UGFja2FnZTogeHl6LmN5cHduLnNpZGVkb2NrClZlcnNpb246IDEuMC4xawpBcmNoaXRlY3R1cmU6IGlwaG9uZW9zLWFybTY0Ck1haW50YWluZXI6IEN5UHduCkRlcGVuZHM6IG1vYmlsZXN1YnN0cmF0ZSwgcHJlZmVyZW5jZWxvYWRlciwgZmlybXdhcmUgKD49IDE3LjApCkNvbmZsaWN0czogY29tLmtvaC5zaWRlZG9jawpGaWxlbmFtZTogZGVicy9TaWRlRG9ja18xLjAuMWtfaXBob25lb3MtYXJtNjQuZGViClNpemU6IDc0MjEyCk1ENXN1bTogZmY0M2EyYjA5MjU5OGJkNWI3MzM3OGFlZmM0NzA5MjIKU0hBMTogNzI5ZjAyYjMyNTY5NzhmZWM5ZTJkM2IyNmRhMjM0ZWI1YzI0NjI5OApTSEEyNTY6IDA2YmNiNWRiNzhkMWJhZmFjNzM3NDc0NzE4OWFiMDI3MjAzZTM2ZWI1MjllYjAxMzcxMzA4Y2VlN2UxN2EwODYKU2VjdGlvbjogVHdlYWtzCkRlc2NyaXB0aW9uOiDlj7PovrnnvJjnmoREb2Nr44CC5ZCR5Y+z5ruR5Yqo5Lul6ZqQ6JeP77yM5LuO5Y+z5L6n6L6557yY5ZCR5YaF5ruR5Yqo5Lul5bCG5YW25bim5Zue44CCVmVydGljYWwgRG9jayBvbiB0aGUgcmlnaHQgZWRnZS4gU3dpcGUgaXQgcmlnaHQgdG8gaGlkZSwgc3dpcGUgaW4gZnJvbSB0aGUgcmlnaHQgZWRnZSB0byBicmluZyBpdCBiYWNrLgpBdXRob3I6IGtvaApJY29uOiBodHRwczovL3JlcG8uY3lwd24ueHl6L3BhY2thZ2VzL1NpZGVEb2NrLVJvb3RsZXNzL2ljb24ucG5nCk5hbWU6IFNpZGVEb2Nr",
+  "metadata_sha256": "3eeb2fb129b33a59548306b9ac296fec8d813ca1dded91bf7cf103bbc10f3503",
+  "object_key": "debs/06bcb5db78d1bafac7374747189ab027203e36eb529eb01371308cee7e17a086.deb",
+  "schema": 1,
+  "sha256": "06bcb5db78d1bafac7374747189ab027203e36eb529eb01371308cee7e17a086",
+  "size": 74212,
+  "source": {
+    "filename_b64": "ZGVicy9TaWRlRG9ja18xLjAuMWtfaXBob25lb3MtYXJtNjQuZGVi",
+    "git_blob": "4ad7381e877c74f2d8514f1590e601bb4670e7bb"
+  }
+}
