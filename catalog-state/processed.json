@@ -2421,6 +2421,15 @@
         "git_blob": "47d8ddc3eb73e522771869bb40a2d32c9b3161fb"
       }
     },
+    "22a1dc7bba305abf150bbbb2e8833ca8604480aa7aa99cad1358d2b7959c3648": {
+      "record": "com.qq391160.cpucore--2.1.8--iphoneos-arm64e--8572f7bb5f971bfa--22a1dc7bba305abf.json",
+      "sha256": "8572f7bb5f971bfab2816e469986c157b3f1fad97d54dfa76a22a0722b7bf6f9",
+      "size": 798968,
+      "source": {
+        "filename_b64": "ZGVicy9DUFXmmbrog73muKnmjqcoaU9TMTZfMTcpXzIuMS44X2lwaG9uZW9zLWFybTY0ZS5kZWI=",
+        "git_blob": "f379e6542bc174de76444af21b04f175cef5372b"
+      }
+    },
     "22c2bbfe48f717a7e309ef672264942e0702e8287ae25235237f38fed5e7d308": {
       "record": "com.muzi.mutool--2.2.41--iphoneos-arm64e--dc129b52253ddafd--22c2bbfe48f717a7.json",
       "sha256": "dc129b52253ddafd512d6ef8862bc8fc8d9662023948e94b7f47de8e267929f4",
@@ -7171,6 +7180,15 @@
       "source": {
         "filename_b64": "ZGVicy9JcmlzaW5fNS4wLjJfaXBob25lb3MtYXJtNjQuZGVi",
         "git_blob": "f57f495ddb50fc0384b2f448725310fdb4170335"
+      }
+    },
+    "674a52ee16c53532cebe8130fe1dc047712e70a2a9ba5290a3f7275c31894061": {
+      "record": "com.qq391160.cpucore--2.1.8--iphoneos-arm64--2995bd4bf71065ec--674a52ee16c53532.json",
+      "sha256": "2995bd4bf71065ec9cf3d3eb7ff384e7e7b8b4feb94d2a957cdefd44f36790e3",
+      "size": 724288,
+      "source": {
+        "filename_b64": "ZGVicy9DUFXmmbrog73muKnmjqcoaU9TMTZfMTcpXzIuMS44X2lwaG9uZW9zLWFybTY0LmRlYg==",
+        "git_blob": "6f3f5778518bf7548429304041db2d2b2e108480"
       }
     },
     "679d0da0efb0b4a00f3fcbb767330727109105162c61946ebca4d724c8bf3e6b": {
