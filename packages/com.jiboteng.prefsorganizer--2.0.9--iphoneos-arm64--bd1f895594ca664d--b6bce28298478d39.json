@@ -1,0 +1,18 @@
+{
+  "id": "com.jiboteng.prefsorganizer--2.0.9--iphoneos-arm64--bd1f895594ca664d--b6bce28298478d39",
+  "identity": {
+    "architecture": "iphoneos-arm64",
+    "package": "com.jiboteng.prefsorganizer",
+    "version": "2.0.9"
+  },
+  "metadata_b64": "UGFja2FnZTogY29tLmppYm90ZW5nLnByZWZzb3JnYW5pemVyClZlcnNpb246IDIuMC45CkFyY2hpdGVjdHVyZTogaXBob25lb3MtYXJtNjQKTWFpbnRhaW5lcjog5a2j5Lyv6IW+Ckluc3RhbGxlZC1TaXplOiA4MjgKRGVwZW5kczogbW9iaWxlc3Vic3RyYXRlIHwgZWxsZWtpdCwgcHJlZmVyZW5jZWxvYWRlciwgZmlybXdhcmUgKD49IDE1LjApLCBmaXJtd2FyZSAoPDwgMTcuMy4yKQpDb25mbGljdHM6IG5ldC5hbmdlbHh3aW5kLnByZWZlcmVuY2Vvcmdhbml6ZXIyLCBjb20ua3VsaW5pY2h4LnByZWZlcmVuY2Vvcmdhbml6ZXIycmgsIGNvbS5zdWxsLnByZWZlcmVuY2Vvcmdhbml6ZXIyCkZpbGVuYW1lOiBkZWJzL+Wto+S8r+W9kuexu18yLjAuOV9pcGhvbmVvcy1hcm02NC5kZWIKU2l6ZTogMjMwMTg0Ck1ENXN1bTogYzY3ZjM5NTYxYzNiZDI2ZTllMTI2ZTYyZDY3YmY1YWEKU0hBMTogZTVmYjVkNTlhOGY5NmZiN2NkZDU3MTBmODkxNjYwZWM1NGMzNzQzZgpTSEEyNTY6IGJkMWY4OTU1OTRjYTY2NGQzMzQ4ZTM5ZWIyN2Q1Mzg2NmU4MTJhMGQ2NjBiM2FhNGU2NmJmYjUzZDdiY2FhMjQKU2VjdGlvbjogVHdlYWtzCkhvbWVwYWdlOiBodHRwczovL2dpdGh1Yi5jb20veGlhb2h1b2NoZTEvSkJQcmVmc09yZ2FuaXplcjIKRGVzY3JpcHRpb246IOiuvue9rummlumhteWPjOW9kuexu++8muaPkuS7tuW9kuexu+OAgeW6lOeUqOW9kuexu+S4jumjnuihjOaooeW8j+aLvOaOpeOAguS4pOWll+WIl+ihqOeLrOeri+aQnOe0ouOAgeaUtuiXj+OAgeaLluWKqOaOkuW6j+OAgeiHquWumuS5ieWQjeensOWPiuWbvuagh++8jOeCueWHu+aJk+W8gOWOn+eUn+iuvue9ruOAggpBdXRob3I6IOWto+S8r+iFvgpJY29uOiBodHRwczovL3Jhdy5naXRodWJ1c2VyY29udGVudC5jb20veGlhb2h1b2NoZTEvSkJQcmVmc09yZ2FuaXplcjIvdG1wL29yZ2FuaXplci0yMDYtY29udHJvbHMvT3JnYW5pemVyL2xheW91dC9MaWJyYXJ5L0FwcGxpY2F0aW9uJTIwU3VwcG9ydC9KQk9Pcmdhbml6ZXIvUGFja2FnZUljb24ucG5nCk5hbWU6IOWto+S8r+W9kuexuw==",
+  "metadata_sha256": "ef128112aed767a6ab62c96f2d0beb692dbe1f5f5b0861a1273137b54c3ddd7d",
+  "object_key": "debs/bd1f895594ca664d3348e39eb27d53866e812a0d660b3aa4e66bfb53d7bcaa24.deb",
+  "schema": 1,
+  "sha256": "bd1f895594ca664d3348e39eb27d53866e812a0d660b3aa4e66bfb53d7bcaa24",
+  "size": 230184,
+  "source": {
+    "filename_b64": "ZGVicy/lraPkvK/lvZLnsbtfMi4wLjlfaXBob25lb3MtYXJtNjQuZGVi",
+    "git_blob": "4036d3ae170ee55295f34d86db1bcbcc756b5054"
+  }
+}
