@@ -1,0 +1,18 @@
+{
+  "id": "com.brkr1.tweaks.betterccvpn--4.9.1.1--iphoneos-arm64e--6ba55322f2e95bf3--9d590b245800a9ee",
+  "identity": {
+    "architecture": "iphoneos-arm64e",
+    "package": "com.brkr1.tweaks.betterccvpn",
+    "version": "4.9.1.1"
+  },
+  "metadata_b64": "UGFja2FnZTogY29tLmJya3IxLnR3ZWFrcy5iZXR0ZXJjY3ZwbgpWZXJzaW9uOiA0LjkuMS4xCkFyY2hpdGVjdHVyZTogaXBob25lb3MtYXJtNjRlCk1haW50YWluZXI6IE50b25pYQpJbnN0YWxsZWQtU2l6ZTogODcyCkRlcGVuZHM6IG1vYmlsZXN1YnN0cmF0ZSwgY29tLm9wYTMzNC5jY3N1cHBvcnQsIGZpcm13YXJlICg+PSAxNS4wKQpGaWxlbmFtZTogZGVicy9WUE7liIfmjaJfNC45LjEuMV9pcGhvbmVvcy1hcm02NGUuZGViClNpemU6IDIzMTIxNgpNRDVzdW06IGM4Mjc4MmFjM2Y3ZjY4ODYyNTQ3MWFjN2QyMmI2NjNiClNIQTE6IGQyMDBlNGRkN2ZiMTg2OTU1NmY1ODAyMWRmYWFkMTQxMmZlMGQ0YzcKU0hBMjU2OiA2YmE1NTMyMmYyZTk1YmYzMDg1MjkwZjRlNTE1MzU0ZTYyMDg4MWEzZjdhNTViY2M5ZGQ1MTg0N2M2NmQ4YjNmClNlY3Rpb246IFR3ZWFrcwpEZXNjcmlwdGlvbjog5o6n5Yi25Lit5b+DIFZQTiDlvIDlhbPvvJrovbvngrnov57mjqUv5pat5byA77yM6ZW/5oyJ5YiH5o2i6YWN572u44CC6K6+572u4oaS5o6n5Yi25Lit5b+D4oaSVlBO5YiH5o2i5o+Q5L6b44CM5Zu+5qCH5Li75L2T44CN57uf5LiA6LCD5pW055+i6YeP5Zyw55CD5LiOIFBORyDnmoTlpKflsI/lkozlvIDlhbPpopzoibLvvIzlj6bmnInlvZfmmJ/vvIjlkKvovajpgZPnjq/vvInjgIHmtp/mvKrlvIDlhbPkuI4gRmlsemEg57Sg5p2Q5YWl5Y+j44CCCkF1dGhvcjogTnRvbmlhCkljb246IGh0dHBzOi8vcmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbS95dGoyOTExNDgyMDctZGVzaWduL1ZQTkNvbnRyb2xDZW50ZXIvdnBuLTMuMC1zaWxlby1pY29uL1ZQTkNvbnRyb2xDZW50ZXIvUmVzb3VyY2VzL0ljb25TcXVhcmUucG5nCk5hbWU6IFZQTuWIh+aNog==",
+  "metadata_sha256": "09d150051deb7bf38400541676a507c9185f2c7f57fa7aa17610ac4b02629b07",
+  "object_key": "debs/6ba55322f2e95bf3085290f4e515354e620881a3f7a55bcc9dd51847c66d8b3f.deb",
+  "schema": 1,
+  "sha256": "6ba55322f2e95bf3085290f4e515354e620881a3f7a55bcc9dd51847c66d8b3f",
+  "size": 231216,
+  "source": {
+    "filename_b64": "ZGVicy9WUE7liIfmjaJfNC45LjEuMV9pcGhvbmVvcy1hcm02NGUuZGVi",
+    "git_blob": "61bbd4acc8a7895fe24407ede3aed5422de89706"
+  }
+}
