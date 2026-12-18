@@ -1,0 +1,18 @@
+{
+  "id": "com.templelab.dtemplesu--1.0.3+7--iphoneos-arm--1bd46e07b1bbde63--8780b088fadde510",
+  "identity": {
+    "architecture": "iphoneos-arm",
+    "package": "com.templelab.dtemplesu",
+    "version": "1.0.3+7"
+  },
+  "metadata_b64": "UGFja2FnZTogY29tLnRlbXBsZWxhYi5kdGVtcGxlc3UKVmVyc2lvbjogMS4wLjMrNwpBcmNoaXRlY3R1cmU6IGlwaG9uZW9zLWFybQpNYWludGFpbmVyOiBUZW1wbGVMYWIKRGVwZW5kczogZmlybXdhcmUgKD49IDE0LjApCkZpbGVuYW1lOiBkZWJzL0RUZW1wbGVTdV8xLjAuMys3X2lwaG9uZW9zLWFybS5kZWIKU2l6ZTogMjkxNzYKTUQ1c3VtOiAyZGU1NjRhYjRmOWQyMjQ1MDQ5ZTJkYWQyNzUzZjRlNgpTSEExOiA0OTczZDhmODVmNjFhYTliY2U1NzZhMDVkZjdkYjdhMTBhZDA0MDM5ClNIQTI1NjogMWJkNDZlMDdiMWJiZGU2MzFkMWMwMGQ2ODY1NmY1NGFlOTMxOTZjNTc1NjAwMTVmNjliMzkxYmE3MThkNmY2NApTZWN0aW9uOiBUd2Vha3MKRGVzY3JpcHRpb246IERUZW1wbGVTde+8mui0puWPt+mAmuihjCAvIOWboui0remAmuihjCAvIOS7mOi0uemAmuihjCDkuInpobnpgJrooYzlh63or4HjgILmlK/mjIEgY29tLnNzLmlwaG9uZS51Z2MuQXdlbWUg5YmN57yA55qE5Lu75oSP5ZCO57yA5a6/5Li777yM6Zu2IEN5ZGlhU3Vic3RyYXRlIOS+nei1luOAggpBdXRob3I6IFRlbXBsZUxhYgpJY29uOiBodHRwczovL2h1YXl1YXJjLmdpdGh1Yi5pby9pY29uL2RvdXlpbi5qcGcKTmFtZTogRFRlbXBsZVN1",
+  "metadata_sha256": "fa86c1639d87a17a3f01003f34bb721e32121472926c8a3c801b818e7bcf1d27",
+  "object_key": "debs/1bd46e07b1bbde631d1c00d68656f54ae93196c57560015f69b391ba718d6f64.deb",
+  "schema": 1,
+  "sha256": "1bd46e07b1bbde631d1c00d68656f54ae93196c57560015f69b391ba718d6f64",
+  "size": 29176,
+  "source": {
+    "filename_b64": "ZGVicy9EVGVtcGxlU3VfMS4wLjMrN19pcGhvbmVvcy1hcm0uZGVi",
+    "git_blob": "5f2a5d56b6488265e22a104a16b213a9abac6f84"
+  }
+}

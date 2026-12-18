@@ -3402,6 +3402,15 @@
         "git_blob": "895b69e0e339e973c7c145fb834fc5de47cdcfc8"
       }
     },
+    "2d69ca80f2de54a2a911e50173b61547fdd904b37d15d937fb70fd5db860b567": {
+      "record": "com.minis.picsewcc--1.0.8--iphoneos-arm64--d84c47603d56765b--2d69ca80f2de54a2.json",
+      "sha256": "d84c47603d56765b56d3d09d989c6db5c48696f853bcab4207ed2922ef1e4a24",
+      "size": 49660,
+      "source": {
+        "filename_b64": "ZGVicy9jb20ubWluaXMucGljc2V3Y2NfMS4wLjhfaXBob25lb3MtYXJtNjQuZGVi",
+        "git_blob": "10926f486467b59541b51f2fc467a7b64c7e0477"
+      }
+    },
     "2dc88740b116ca3c11ca59c9e236a9f7b4b104c31549425865fdafea4eea379f": {
       "record": "com.netskao.batterycycletime--5.01--iphoneos-arm64--d83d30322f25d7ea--2dc88740b116ca3c.json",
       "sha256": "d83d30322f25d7ead6b78ba8d9fe1579da347cf740656f39f01aef72f04f6179",
@@ -9558,6 +9567,15 @@
         "git_blob": "8633971f413caf580c1cea7119cb8080ad2892e9"
       }
     },
+    "8780b088fadde5109de6a977e0c37fa1da5fd154f2e186db89f839d4cf646f5a": {
+      "record": "com.templelab.dtemplesu--1.0.3+7--iphoneos-arm--1bd46e07b1bbde63--8780b088fadde510.json",
+      "sha256": "1bd46e07b1bbde631d1c00d68656f54ae93196c57560015f69b391ba718d6f64",
+      "size": 29176,
+      "source": {
+        "filename_b64": "ZGVicy9EVGVtcGxlU3VfMS4wLjMrN19pcGhvbmVvcy1hcm0uZGVi",
+        "git_blob": "5f2a5d56b6488265e22a104a16b213a9abac6f84"
+      }
+    },
     "879133758f6c30997d711ad8b6285eb654c5667c1f9d88a89998c5d055233149": {
       "record": "com.zengniu.splitview--5.7.3--iphoneos-arm64e--71826bf929468ec9--879133758f6c3099.json",
       "sha256": "71826bf929468ec9cbde565e1cdc6ab8d3dc3d62ce355c9e4952816b773a241c",
@@ -12319,6 +12337,15 @@
       "source": {
         "filename_b64": "ZGVicy9jb20uc2lsZW93YWxscGFwZXIudHdlYWtfMC4xLjhfaXBob25lb3MtYXJtNjRlLmRlYg==",
         "git_blob": "fcfc4c3eeb75dc3fa64cafa44d0cafc52df91766"
+      }
+    },
+    "b34b5cbf42dc9a32001efb14aacef0f0ff7032071968b2201dfd7f81bf6b0d44": {
+      "record": "com.templelab.dtemplesu--1.0.3+7--iphoneos-arm64--e06eb8c2881a9020--b34b5cbf42dc9a32.json",
+      "sha256": "e06eb8c2881a9020b290034ea631e0112396fd18a6416eec165999cb277f828a",
+      "size": 29224,
+      "source": {
+        "filename_b64": "ZGVicy9EVGVtcGxlU3VfMS4wLjMrN19pcGhvbmVvcy1hcm02NC5kZWI=",
+        "git_blob": "4b52076b18456de821edc0a67c94f99fd8a372ab"
       }
     },
     "b36422bb75ef471b0c4a40f06bce505de15ff48eb277028c10c898858d447e71": {
@@ -15127,6 +15154,15 @@
       "source": {
         "filename_b64": "ZGVicy9GaWx6YSBQYXRjaF8xLjEuNV9pcGhvbmVvcy1hcm02NGUuZGVi",
         "git_blob": "0e691b227be89617dcacc549ec4b73375debd831"
+      }
+    },
+    "df137fc32510f959ba14a602cdbe3cb2ea81ed890806d8535a5329afd40ab5c8": {
+      "record": "com.axs.yincamera--5.2.0-21--iphoneos-arm64--4e768e883645f937--df137fc32510f959.json",
+      "sha256": "4e768e883645f93770d76d85009d35883f1fb15eacfef81a84736e91d2aa9f2a",
+      "size": 83086,
+      "source": {
+        "filename_b64": "ZGVicy9jb20uYXhzLnlpbmNhbWVyYV81LjIuMC0yMV9pcGhvbmVvcy1hcm02NC5kZWI=",
+        "git_blob": "39f28f0e777899335154dd3bcf29ecad8fe80bcc"
       }
     },
     "df13a3c6f452b4c22c232d2a7df86ebc6b753bb3018b284cc0457d728f34cff1": {
