@@ -6867,6 +6867,15 @@
         "git_blob": "4306a64e5ad8da563916442af14948dd7ea63646"
       }
     },
+    "61779980a1c21358f339adf234f6caef63e01bf08a6c77639f1347083ff6de43": {
+      "record": "com.crctdd.memtrim--0.1.10--iphoneos-arm64e--8a2a5355bbadded5--61779980a1c21358.json",
+      "sha256": "8a2a5355bbadded59c07c8755849594cd83f8ac1ce1c0f56216be1fc7a1d40fc",
+      "size": 97948,
+      "source": {
+        "filename_b64": "ZGVicy9jb20uY3JjdGRkLm1lbXRyaW1fMC4xLjEwX2lwaG9uZW9zLWFybTY0ZS5kZWI=",
+        "git_blob": "7bebf6e2ae91f60e436fc0e4e414cf1dbd114685"
+      }
+    },
     "6183261dc758d652c01cf0af9f8395abd34c2180a85602908f16603e9ddaeea5": {
       "record": "com.colorblack.bottomx.floatingball--6.66--iphoneos-arm64e--58f36c2b8132be59--6183261dc758d652.json",
       "sha256": "58f36c2b8132be5937fab1d7003076472f384ec126f36c6d21813319478e354d",
