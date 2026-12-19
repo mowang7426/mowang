@@ -1,0 +1,18 @@
+{
+  "id": "com.minis.rainbowkeyboard--1.0.26-lite67--iphoneos-arm64--b2ec12529dcbecd1--040dc059dfd5e99c",
+  "identity": {
+    "architecture": "iphoneos-arm64",
+    "package": "com.minis.rainbowkeyboard",
+    "version": "1.0.26~lite67"
+  },
+  "metadata_b64": "UGFja2FnZTogY29tLm1pbmlzLnJhaW5ib3drZXlib2FyZApWZXJzaW9uOiAxLjAuMjZ+bGl0ZTY3CkFyY2hpdGVjdHVyZTogaXBob25lb3MtYXJtNjQKTWFpbnRhaW5lcjogTW9XYW5nCkluc3RhbGxlZC1TaXplOiAxMTQzMgpEZXBlbmRzOiBtb2JpbGVzdWJzdHJhdGUsIHByZWZlcmVuY2Vsb2FkZXIKRmlsZW5hbWU6IGRlYnMv5b2p6Jm56ZSu55uYIMK3IOi9u+mHj+eJiC0xLjAuMjZ+bGl0ZTY3LWlwaG9uZW9zLWFybTY0LmRlYgpTaXplOiA1MTkxMTEyCk1ENXN1bTogYTAyZDE4NTY3NzVkMTVjODk5NDIxYmZiYTMxYzUyYWIKU0hBMTogYjc2MzdhMmIwMjMyYzY4MjdkZTJlNjZjZTBjNDZmNzVmYTZmYWE0MwpTSEEyNTY6IGIyZWMxMjUyOWRjYmVjZDEyZmNkMmFkZWM5ODIzZDExMDAxMzkyMjcxYWNlNDc0YjFiODVlOTZjMTg5NzMyNmYKU2VjdGlvbjogVHdlYWtzCkRlc2NyaXB0aW9uOiAxOSDmrL7kuLvpopjvvIzmlK/mjIHljp/nlJ/kuI7lvq7kv6HovpPlhaXms5XjgIHljYrpgI/mmI7no6jnoILplK7luL3lkozpnJPombnlhYnmlYjjgIIKIOWPjOaOkuW3peWFt+agj+aUr+aMgee8lui+keOAgeezu+e7n+S4jiBRdWlja0xhdW5jaCDmianlsZXlt6XlhbfvvIzovbvngrnnm7TmjqXmiafooYzjgIIKQXV0aG9yOiBNb1dhbmcKTmFtZTog5b2p6Jm56ZSu55uYIMK3IOi9u+mHj+eJiA==",
+  "metadata_sha256": "d39584a1844d78cc6a916a67c1c5f0d6c4db68741336ada518cbc0ca8ae6d0a6",
+  "object_key": "debs/b2ec12529dcbecd12fcd2adec9823d11001392271ace474b1b85e96c1897326f.deb",
+  "schema": 1,
+  "sha256": "b2ec12529dcbecd12fcd2adec9823d11001392271ace474b1b85e96c1897326f",
+  "size": 5191112,
+  "source": {
+    "filename_b64": "ZGVicy/lvanombnplK7nm5ggwrcg6L276YeP54mILTEuMC4yNn5saXRlNjctaXBob25lb3MtYXJtNjQuZGVi",
+    "git_blob": "3049e4efabc578c169b0914888d8e67d8c50d0b2"
+  }
+}

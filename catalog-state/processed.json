@@ -270,6 +270,15 @@
         "git_blob": "c21f7ba1152e0377fc75dc3409d0effa5ee429da"
       }
     },
+    "040dc059dfd5e99ccd7c927b510ce85009bb7785e754804d9387379dc0ac1b73": {
+      "record": "com.minis.rainbowkeyboard--1.0.26-lite67--iphoneos-arm64--b2ec12529dcbecd1--040dc059dfd5e99c.json",
+      "sha256": "b2ec12529dcbecd12fcd2adec9823d11001392271ace474b1b85e96c1897326f",
+      "size": 5191112,
+      "source": {
+        "filename_b64": "ZGVicy/lvanombnplK7nm5ggwrcg6L276YeP54mILTEuMC4yNn5saXRlNjctaXBob25lb3MtYXJtNjQuZGVi",
+        "git_blob": "3049e4efabc578c169b0914888d8e67d8c50d0b2"
+      }
+    },
     "0430c9ce408eb07ac4f098e76768fc10d12732c3c6bf0827866ef797b5439309": {
       "record": "com.axs.cpufree--5.2.0-5--iphoneos-arm64--11e7a3c9c0759cea--0430c9ce408eb07a.json",
       "sha256": "11e7a3c9c0759ceaf59eb3196dc0258168f6ce5ac1604b9c582d18065df245c9",
@@ -15640,6 +15649,15 @@
       "source": {
         "filename_b64": "ZGVicy9VVei/nOaOp+WIh+Wxj18xLjAuM19pcGhvbmVvcy1hcm02NC5kZWI=",
         "git_blob": "7536c43e1d5a9d2a48da6e4a7facec06076be788"
+      }
+    },
+    "e496b9b86052824c140ca3b523f0a08fd7830ed0d87e5ccbe459490a6e225fd9": {
+      "record": "com.minis.rainbowkeyboard--1.0.26-lite67--iphoneos-arm64e--fc21bb5497455dd7--e496b9b86052824c.json",
+      "sha256": "fc21bb5497455dd7ee957b7ae0196d79a5491e90088d86685e075a3c6d54acef",
+      "size": 4986170,
+      "source": {
+        "filename_b64": "ZGVicy/lvanombnplK7nm5ggwrcg6L276YeP54mILTEuMC4yNn5saXRlNjctaXBob25lb3MtYXJtNjRlLmRlYg==",
+        "git_blob": "ba29cc6bf25a5416c9020cf2adc62cd6c1850f43"
       }
     },
     "e4c4e6388b108b47c6b2332181a212d6144e4162fffe905ee40a4edccc4be25b": {
