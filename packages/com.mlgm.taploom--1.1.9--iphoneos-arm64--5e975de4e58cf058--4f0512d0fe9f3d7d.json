@@ -1,0 +1,18 @@
+{
+  "id": "com.mlgm.taploom--1.1.9--iphoneos-arm64--5e975de4e58cf058--4f0512d0fe9f3d7d",
+  "identity": {
+    "architecture": "iphoneos-arm64",
+    "package": "com.mlgm.taploom",
+    "version": "1.1.9"
+  },
+  "metadata_b64": "UGFja2FnZTogY29tLm1sZ20udGFwbG9vbQpWZXJzaW9uOiAxLjEuOQpBcmNoaXRlY3R1cmU6IGlwaG9uZW9zLWFybTY0Ck1haW50YWluZXI6IG1sZ20KSW5zdGFsbGVkLVNpemU6IDEwODgKRGVwZW5kczogZmlybXdhcmUgKD49IDE1LjApLCBtb2JpbGVzdWJzdHJhdGUgKD49IDAuOS41MDAwKSwgcHJlZmVyZW5jZWxvYWRlciwgY29tLm9wYTMzNC5jY3N1cHBvcnQKRmlsZW5hbWU6IGRlYnMvVGFwbG9vbV8xLjEuOV9pcGhvbmVvcy1hcm02NC5kZWIKU2l6ZTogMTg1NDMyCk1ENXN1bTogOGMwZDg2M2ZmMmU2YmRiMzhhMzc1NWQ4MDUwYmI1OTMKU0hBMTogNzY1OTkzMjFjZTYzOGNjNWZiY2E5MTU0ODNmYTU0NmI3MDdjMmJkNwpTSEEyNTY6IDVlOTc1ZGU0ZTU4Y2YwNTgyNzBjZDNiZjc1MDM2ZDlkODk0OGI2ZTNjNjE4NzU3ZGMxYTRkODQ5NGIyMWY4ZDIKU2VjdGlvbjogVHdlYWtzCkRlc2NyaXB0aW9uOiDop6bmkbjovajov7nlj6/op4bljJYKQXV0aG9yOiBtbGdtCkljb246IGh0dHBzOi8vbWxnbTY2LmdpdGh1Yi5pby9pY29uL3RhcGxvb20ucG5nCk5hbWU6IFRhcGxvb20=",
+  "metadata_sha256": "d5cc087d44f12f127f192d117261822249398f5e10588b58950770fc4b4cc36d",
+  "object_key": "debs/5e975de4e58cf058270cd3bf75036d9d8948b6e3c618757dc1a4d8494b21f8d2.deb",
+  "schema": 1,
+  "sha256": "5e975de4e58cf058270cd3bf75036d9d8948b6e3c618757dc1a4d8494b21f8d2",
+  "size": 185432,
+  "source": {
+    "filename_b64": "ZGVicy9UYXBsb29tXzEuMS45X2lwaG9uZW9zLWFybTY0LmRlYg==",
+    "git_blob": "5e7b8596a0c8fece81ca87ca9719455cd0019fcc"
+  }
+}
