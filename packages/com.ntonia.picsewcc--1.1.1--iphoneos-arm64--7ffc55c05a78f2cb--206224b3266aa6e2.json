@@ -1,0 +1,18 @@
+{
+  "id": "com.ntonia.picsewcc--1.1.1--iphoneos-arm64--7ffc55c05a78f2cb--206224b3266aa6e2",
+  "identity": {
+    "architecture": "iphoneos-arm64",
+    "package": "com.ntonia.picsewcc",
+    "version": "1.1.1"
+  },
+  "metadata_b64": "UGFja2FnZTogY29tLm50b25pYS5waWNzZXdjYwpWZXJzaW9uOiAxLjEuMQpBcmNoaXRlY3R1cmU6IGlwaG9uZW9zLWFybTY0Ck1haW50YWluZXI6IE50b25pYQpJbnN0YWxsZWQtU2l6ZTogMzkyCkRlcGVuZHM6IG1vYmlsZXN1YnN0cmF0ZSwgY29tLm9wYTMzNC5jY3N1cHBvcnQsIGZpcm13YXJlICg+PSAxNS4wKQpGaWxlbmFtZTogZGVicy9jb20ubnRvbmlhLnBpY3Nld2NjXzEuMS4xX2lwaG9uZW9zLWFybTY0LmRlYgpTaXplOiA1MDk4MApNRDVzdW06IGUyMTRiMzE1ZmViNDg5NmQ0N2YyMDM5ZjEyMDNmMWE1ClNIQTE6IGZjMTQ0NWUzOTBkYzk1YWNiYjAwNmI4ZTNmNzFlMzhkZGNiOWFkZWMKU0hBMjU2OiA3ZmZjNTVjMDVhNzhmMmNiYWI2NDU4MTVkMjcwNDE5ZTIwMzg3OGIxOGJmNmJhYzU4MTJhMzI5NTU2NjAyYTEyClNlY3Rpb246IEND5qih5Z2XCkRlc2NyaXB0aW9uOiBwaWNzZXfplb/miKrlm77lvZXlsY9jY+aooeWdl++8jOeCueWHu+aooeWdl+WNs+WPr+W8gOWni++8jOesrOS4gOasoemch+WKqOS7o+ihqOW8gOWni+W9leWItu+8jOesrOS6jOasoemch+WKqOS7o+ihqOWBnOatouW9leWItu+8jOetieW+hVBpY3Nld+i9r+S7tuW8ueeql+WNs+WPr++8iOWJjeaPkOimgeaciei9r+S7tu+8ieOAguKAlOKAlOKAlOKAlOKAlOKAlDAuNeenkuWQjueri+WNs+W9leWItu+8jOS4uuS6humBv+WFjeW9leWItuWIsOaOp+WItuS4reW/g++8jOW4ruS9oOeCueWHu+aooeWdl+eri+WNs+aUtuWbnuaOp+WItuS4reW/g++8jOWPr+iHquihjOWIh+aNouaooeWdl+Wkp+Wwj+S4jue0oOadkAog44CCCkF1dGhvcjogTnRvbmlhCkljb246IGh0dHBzOi8vaXMxLXNzbC5tenN0YXRpYy5jb20vaW1hZ2UvdGh1bWIvUHVycGxlMjExL3Y0L2E3Lzc5LzA1L2E3NzkwNTM1LWFmOGYtZTc4ZS0xYzBmLWM5ODM2YWY4NTJmMi9BcHBJY29uLTAtMC0xeF9VMDA3ZXBhZC0wLTEtMC04NS0yMjAuanBlZy81MTJ4NTEyYmIuanBnCk5hbWU6IFBpY3Nldy1jY+aooeWdlw==",
+  "metadata_sha256": "87143e5c0036378f9460c86c00d697c2f006b7ca6aee65f098cf7ba11b10c437",
+  "object_key": "debs/7ffc55c05a78f2cbab645815d270419e203878b18bf6bac5812a329556602a12.deb",
+  "schema": 1,
+  "sha256": "7ffc55c05a78f2cbab645815d270419e203878b18bf6bac5812a329556602a12",
+  "size": 50980,
+  "source": {
+    "filename_b64": "ZGVicy9jb20ubnRvbmlhLnBpY3Nld2NjXzEuMS4xX2lwaG9uZW9zLWFybTY0LmRlYg==",
+    "git_blob": "b8f2a77b62c40866bc0503828e9b3e31e608de84"
+  }
+}
