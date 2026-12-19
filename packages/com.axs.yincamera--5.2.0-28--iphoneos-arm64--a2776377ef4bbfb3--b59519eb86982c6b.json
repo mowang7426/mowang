@@ -1,0 +1,18 @@
+{
+  "id": "com.axs.yincamera--5.2.0-28--iphoneos-arm64--a2776377ef4bbfb3--b59519eb86982c6b",
+  "identity": {
+    "architecture": "iphoneos-arm64",
+    "package": "com.axs.yincamera",
+    "version": "5.2.0-28"
+  },
+  "metadata_b64": "UGFja2FnZTogY29tLmF4cy55aW5jYW1lcmEKVmVyc2lvbjogNS4yLjAtMjgKQXJjaGl0ZWN0dXJlOiBpcGhvbmVvcy1hcm02NApNYWludGFpbmVyOiBBeHMKSW5zdGFsbGVkLVNpemU6IDYyNApEZXBlbmRzOiBtb2JpbGVzdWJzdHJhdGUsIHByZWZlcmVuY2Vsb2FkZXIKRmlsZW5hbWU6IGRlYnMv6auY56uv5pGE6ZqQXzUuMi4wLTI4X2lwaG9uZW9zLWFybTY0LmRlYgpTaXplOiA4NTczNgpNRDVzdW06IGZjODkwZDBjYzMwZjY0NWMzMzBiYzkyZWFhODI4ZDcwClNIQTE6IDQyNmU3YTZkYmM4ZGYxODE1ZjJlNDQ4ZDU2OWFiMDY3NzBiMTEzMjcKU0hBMjU2OiBhMjc3NjM3N2VmNGJiZmIzNDM1ZDY3ZmI1Zjc0YzQwMzVlNjJhOTRhNWVjYjYwMGM3N2NiMjk1NWY2NGYzN2Q1ClNlY3Rpb246IFR3ZWFrcwpEZXNjcmlwdGlvbjog5pGE6ZqQIC0g6auY56uv5ZCO5Y+wL+mUgeWxj+mdmem7mOW9leWDj+aPkuS7tu+8jOaUr+aMgWlvczE1LjB+MTcuMy4x57O757uf44CCCiAqIOaUr+aMgemfs+mHj+mUruW8gOWniy/lgZzmraLlvZXlg4/vvIjop6blj5HmlrnlvI/jgIHml7bplb/lj6/oh6rlrprkuYnvvIkKICog5pSv5oyB5b2V5YOP5Lit5YiH5o2i5YmN5ZCO5pGE5YOP5aS0CiAqIOaUr+aMgeW9leWDj+aMh+ekuueCueiHquWumuS5iVjlkoxZ5Z2Q5qCHCiAqIOWGhee9ruWkmuWcuuaZr+aMr+WKqOWPjemmiO+8jOWPr+S/neWtmOWIsOezu+e7n+ebuOWGjOaIluaMh+WumuaWh+S7tuWkuQogKiDmlK/mjIHns7vnu591cmzmt7Hpk77mjqXvvJoKICogICAg5oC75byA5YWz77yacHJlZnM6cm9vdD1jYW1lcmFfdG9nZ2xlCiAqICAgIOaLjeeFp++8mnByZWZzOnJvb3Q9Y2FtZXJhX3Bob3RvCiAqICAgIOW9leWDj++8mnByZWZzOnJvb3Q9Y2FtZXJhX3ZpZGVvCiAqICAgIOWIh+aRhOWDj+WktO+8mnByZWZzOnJvb3Q9Y2FtZXJhX3N3aXRjaApBdXRob3I6IEF4cwpJY29uOiBodHRwczovL2F4czY2LmdpdGh1Yi5pby9wcm8vaWNvbi95aW5jYW1lcmEucG5nCk5hbWU6IOmrmOerr+aRhOmakA==",
+  "metadata_sha256": "e57e2057eff55f2a564609574d30d881f766c55f6480f521f97b1f41070b930b",
+  "object_key": "debs/a2776377ef4bbfb3435d67fb5f74c4035e62a94a5ecb600c77cb2955f64f37d5.deb",
+  "schema": 1,
+  "sha256": "a2776377ef4bbfb3435d67fb5f74c4035e62a94a5ecb600c77cb2955f64f37d5",
+  "size": 85736,
+  "source": {
+    "filename_b64": "ZGVicy/pq5jnq6/mkYTpmpBfNS4yLjAtMjhfaXBob25lb3MtYXJtNjQuZGVi",
+    "git_blob": "55b024f271d8f70dd4ebabc6925573e659eb91ee"
+  }
+}
