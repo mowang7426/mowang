@@ -1,0 +1,18 @@
+{
+  "id": "com.binglan.snapframe--1.0.0--iphoneos-arm64--6ce09a4da24943ff--9d60a087b6472f59",
+  "identity": {
+    "architecture": "iphoneos-arm64",
+    "package": "com.binglan.snapframe",
+    "version": "1.0.0"
+  },
+  "metadata_b64": "UGFja2FnZTogY29tLmJpbmdsYW4uc25hcGZyYW1lClZlcnNpb246IDEuMC4wCkFyY2hpdGVjdHVyZTogaXBob25lb3MtYXJtNjQKTWFpbnRhaW5lcjog5Yaw6JOdCkluc3RhbGxlZC1TaXplOiAyMzkyCkRlcGVuZHM6IG1vYmlsZXN1YnN0cmF0ZSwgcHJlZmVyZW5jZWxvYWRlciwgZmlybXdhcmUgKD49IDE1LjApClJlY29tbWVuZHM6IGNvbS5vcGEzMzQuY2NzdXBwb3J0CkZpbGVuYW1lOiBkZWJzL1NuYXBGcmFtZSBMaXRlXzEuMC4wX2lwaG9uZW9zLWFybTY0LmRlYgpTaXplOiA0NjQwODQKTUQ1c3VtOiA4OTU2YjlkZWE4NWE2MWE1NjNlYmZjYTQ3NzMxOGQ3YgpTSEExOiBhM2U1NDg4YzJhOTE3ZjU5ZmU5MGY1ZjVjYTRhYmVkNDQ3NmUyZjE4ClNIQTI1NjogNmNlMDlhNGRhMjQ5NDNmZjQ1ZWRlMjMzYmYzMTgyMGNjMDViZjI5ZmJkOWFhMmYyOGUwNjBjMjEyZWQyMmNmYwpTZWN0aW9uOiBUd2Vha3MKRGVzY3JpcHRpb246IOWFqOWxgOawtOWNsOe6r+WHgOaXoOaOiOadg+eJiOacrApBdXRob3I6IOWGsOiTnQpJY29uOiBodHRwczovL2h1YXl1YXJjLmdpdGh1Yi5pby9pY29uL3NuYXBmcmFtZS5wbmcKTmFtZTogU25hcEZyYW1lIExpdGU=",
+  "metadata_sha256": "829eac590a9cc7f90f3d20346281332595bc5538d575480fe45e4740f0a0f200",
+  "object_key": "debs/6ce09a4da24943ff45ede233bf31820cc05bf29fbd9aa2f28e060c212ed22cfc.deb",
+  "schema": 1,
+  "sha256": "6ce09a4da24943ff45ede233bf31820cc05bf29fbd9aa2f28e060c212ed22cfc",
+  "size": 464084,
+  "source": {
+    "filename_b64": "ZGVicy9TbmFwRnJhbWUgTGl0ZV8xLjAuMF9pcGhvbmVvcy1hcm02NC5kZWI=",
+    "git_blob": "7dfdd438e500cbd6ec1f8e4b8309f9e51aa58d85"
+  }
+}
