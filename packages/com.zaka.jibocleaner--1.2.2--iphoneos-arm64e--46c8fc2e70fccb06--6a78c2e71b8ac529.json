@@ -1,0 +1,18 @@
+{
+  "id": "com.zaka.jibocleaner--1.2.2--iphoneos-arm64e--46c8fc2e70fccb06--6a78c2e71b8ac529",
+  "identity": {
+    "architecture": "iphoneos-arm64e",
+    "package": "com.zaka.jibocleaner",
+    "version": "1.2.2"
+  },
+  "metadata_b64": "UGFja2FnZTogY29tLnpha2Euamlib2NsZWFuZXIKVmVyc2lvbjogMS4yLjIKQXJjaGl0ZWN0dXJlOiBpcGhvbmVvcy1hcm02NGUKTWFpbnRhaW5lcjog5a2j5Lyv6IW+Ckluc3RhbGxlZC1TaXplOiAxNTE2CkRlcGVuZHM6IGZpcm13YXJlICg+PSAxNS4wKQpGaWxlbmFtZTogZGVicy/lraPkvK/muIXpgZPlpKtfMS4yLjJfaXBob25lb3MtYXJtNjRlLmRlYgpTaXplOiA5NDQ5NzIKTUQ1c3VtOiBjMjFhYjkwNTM3N2Y5OWNhMmFjZjY1NmU3MGExYmIyYQpTSEExOiAxM2ZmNDIzNzY0YzIwYWUxMDg4ZDEyYWZmODY3M2RlMmM4NTg2NjZmClNIQTI1NjogNDZjOGZjMmU3MGZjY2IwNjYxY2U0YTY2ZGEyZjA1OTVhOWFjMTczNDI4NTkyMTU3Mjk3ZmFkOThiMWYzZWY3YQpTZWN0aW9uOiBVdGlsaXRpZXMKRGVzY3JpcHRpb246IOWFqOebmOaJq+aPj+a4heeQhuW3peWFt++8iElQQS9ERUIv57yT5a2YL+aXpeW/ly/lraTlhL/lrrnlmagv5q6L55WZ5o+S5Lu2L2Rwa2fnvJPlrZgv6YeN5aSN5paH5Lu277yJ77yM5pSv5oyB5ZCO5Y+w57ut5omrCkF1dGhvcjog5a2j5Lyv6IW+Ck5hbWU6IOWto+S8r+a4hemBk+Wkqw==",
+  "metadata_sha256": "871fad4f7ae5b69b9f7d38cca3efc17c022b6cbdc825e6bc89740bc8855a587d",
+  "object_key": "debs/46c8fc2e70fccb0661ce4a66da2f0595a9ac173428592157297fad98b1f3ef7a.deb",
+  "schema": 1,
+  "sha256": "46c8fc2e70fccb0661ce4a66da2f0595a9ac173428592157297fad98b1f3ef7a",
+  "size": 944972,
+  "source": {
+    "filename_b64": "ZGVicy/lraPkvK/muIXpgZPlpKtfMS4yLjJfaXBob25lb3MtYXJtNjRlLmRlYg==",
+    "git_blob": "4c2bacee0a17fa3fa26401f49c4fdd2c828ab098"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "com.simon.ccweathermodule--1.0.4--iphoneos-arm64--55e7a17a1a3a0909--52a64b8915e9cbc1",
+  "identity": {
+    "architecture": "iphoneos-arm64",
+    "package": "com.simon.ccweathermodule",
+    "version": "1.0.4"
+  },
+  "metadata_b64": "UGFja2FnZTogY29tLnNpbW9uLmNjd2VhdGhlcm1vZHVsZQpWZXJzaW9uOiAxLjAuNApBcmNoaXRlY3R1cmU6IGlwaG9uZW9zLWFybTY0Ck1haW50YWluZXI6IFNpbW9uCkluc3RhbGxlZC1TaXplOiAzNTYKRGVwZW5kczogbW9iaWxlc3Vic3RyYXRlLCBmaXJtd2FyZSAoPj0gMTQuMCkKRmlsZW5hbWU6IGRlYnMv5o6n5Yi25Lit5b+D5aSp5rCUXzEuMC40X2lwaG9uZW9zLWFybTY0LmRlYgpTaXplOiA5MjY3MgpNRDVzdW06IDA1OTBhMTJkY2JiNGQzMGIxNjFlODUyOGZiNjhhNjNiClNIQTE6IGQ0MDA5ZGJkYzBiMGE3NzhlY2M2Njc2ZWY1NDNiZTBjZjk5NTM4MDQKU0hBMjU2OiA1NWU3YTE3YTFhM2EwOTA5NmRjOTU0ZmFmZTQ4ZGY0MTcxZjNjNjA0MzcyOWJkZmE5YjFjZDY2NGJjNTJmNWMxClNlY3Rpb246IFR3ZWFrcwpEZXNjcmlwdGlvbjog5o6n5Yi25Lit5b+D55qE5aSp5rCU5qih5Z2X44CCIOaYvuekuuW9k+WJjeWkqeawlOOAgea4qeW6puWSjOavj+Wwj+aXtumihOaKpeOAggpBdXRob3I6IFNpbW9uCkljb246IGh0dHBzOi8vYXhzNjYuZ2l0aHViLmlvL3Byby9pY29uL2Njd2VhdGhlcm1vZHVsZS5wbmcKTmFtZTog5o6n5Yi25Lit5b+D5aSp5rCU",
+  "metadata_sha256": "6194c760527890cef09e324914bb758692a6c0c5559f7a8cd50a4beb6a9a5766",
+  "object_key": "debs/55e7a17a1a3a09096dc954fafe48df4171f3c6043729bdfa9b1cd664bc52f5c1.deb",
+  "schema": 1,
+  "sha256": "55e7a17a1a3a09096dc954fafe48df4171f3c6043729bdfa9b1cd664bc52f5c1",
+  "size": 92672,
+  "source": {
+    "filename_b64": "ZGVicy/mjqfliLbkuK3lv4PlpKnmsJRfMS4wLjRfaXBob25lb3MtYXJtNjQuZGVi",
+    "git_blob": "bc0186eb073c01a4eac6a1cfec69b50615ab6bbb"
+  }
+}
