@@ -1,0 +1,18 @@
+{
+  "id": "com.jibo.monitor--1.0.5--iphoneos-arm64--bb1b0d8a934db5a5--dab20e502511deaa",
+  "identity": {
+    "architecture": "iphoneos-arm64",
+    "package": "com.jibo.monitor",
+    "version": "1.0.5"
+  },
+  "metadata_b64": "UGFja2FnZTogY29tLmppYm8ubW9uaXRvcgpWZXJzaW9uOiAxLjAuNQpBcmNoaXRlY3R1cmU6IGlwaG9uZW9zLWFybTY0Ck1haW50YWluZXI6IOWto+S8rwpEZXBlbmRzOiBmaXJtd2FyZSAoPj0gMTUuMCkKRmlsZW5hbWU6IGRlYnMv5a2j5Lyv55uR5o6nXzEuMC41X2lwaG9uZW9zLWFybTY0LmRlYgpTaXplOiAyMTE4NTIKTUQ1c3VtOiAxZDA5OTBjYjc0ZDA5ZmI5NTBhNjMzZjUwMTkzMTA1YQpTSEExOiAyNTI4ZGU1NDEwMzRkYjgyMTZjMmMyYjI4MGM2YzY2ZjVjMDIwNzFjClNIQTI1NjogYmIxYjBkOGE5MzRkYjVhNWViZTBmYzRlOTVjNzVjZjM5MWU5MzgzMGY5ZDEzMjU0ZmE5ZjUwMGI3OTkzOWI5NQpTZWN0aW9uOiBBcHBsaWNhdGlvbnMKRGVzY3JpcHRpb246IOmAkOW6lOeUqCAvIOmAkOaPkuS7tuafpeeci+WPkeeDreOAgeWGheWtmOOAgeWtmOWCqOOAgeiAl+eUteOAgea1gemHj+S4jui/kOihjOeKtuaAgQog5qaC6KeI6aG157uZ5Ye65pW05py65YaF5a2Y44CB5a2Y5YKo44CB54Ot5bqm44CB55S15rGg5LiO5a6e5pe26LSf6L2977ybCiDlupTnlKjpobXmjInnnJ/lrp7lm77moIfliJflh7rmr4/kuKrov5vnqIvnmoQgQ1BV44CB5YaF5a2Y44CB5rWB6YeP44CB5a2Y5YKo44CB5Y+R54Ot5LiO6ICX55S15oyH5pWw77yMCiDlj6/liIfmjaLmjpLluo/nu7TluqbvvJvmj5Lku7bpobXliJflh7rlhajpg6jlt7Llronoo4Xmj5Lku7blj4rlhbbkvZPnp6/jgIHniYjmnKzkuI7lm77moIfvvJsKIOezu+e7n+mhtee7meWHuuWGheWtmOaYjue7huOAgeejgeebmOOAgeeUteaxoOWBpeW6t+S4jueDreWOi+WKm+etiee6p++8jOW5tuaUr+aMgeS4gOmUruaJq+aPj+OAgQog5byC5bi45qOA5rWL44CB57uT5p2f6L+b56iL5LiO6L+b56iL5L+d5oqk44CCCkF1dGhvcjog5a2j5LyvCk5hbWU6IOWto+S8r+ebkeaOpw==",
+  "metadata_sha256": "2f25e93db88ba993abd9349298f5ab607deed28c50a97cb68cd36c7b8c79a77e",
+  "object_key": "debs/bb1b0d8a934db5a5ebe0fc4e95c75cf391e93830f9d13254fa9f500b79939b95.deb",
+  "schema": 1,
+  "sha256": "bb1b0d8a934db5a5ebe0fc4e95c75cf391e93830f9d13254fa9f500b79939b95",
+  "size": 211852,
+  "source": {
+    "filename_b64": "ZGVicy/lraPkvK/nm5HmjqdfMS4wLjVfaXBob25lb3MtYXJtNjQuZGVi",
+    "git_blob": "e530a15676db2cfa1b3b18f56c26312b84dc89b9"
+  }
+}
