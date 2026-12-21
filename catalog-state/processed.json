@@ -13518,6 +13518,15 @@
         "git_blob": "87befa7afa5fc4adeba240c50f8d75771d77ae27"
       }
     },
+    "c09d53962792d9c44575aa753021deadfef584fb515cb8a6252fd578bf73779b": {
+      "record": "local.qqallinone.control--9.3.78-1.91--iphoneos-arm64--82c0dc9963d848a7--c09d53962792d9c4.json",
+      "sha256": "82c0dc9963d848a72f5bbbb461683ce9cad0255224beb2a3b8f3f8cbf4f2b86f",
+      "size": 1969658,
+      "source": {
+        "filename_b64": "ZGVicy9sb2NhbC5xcWFsbGlub25lLmNvbnRyb2xfOS4zLjc4LTEuOTFfaXBob25lb3MtYXJtNjQuZGVi",
+        "git_blob": "a15f6587c9accf8495339d9bdfd08a89fca5b7c0"
+      }
+    },
     "c0e2428587f1ff5615a05549a88b3d716b780d1eb0a5cbc2153299793def5041": {
       "record": "com.huayuarc.cputhermal--1.6.2-134--iphoneos-arm64e--bff21d599bfb9292--c0e2428587f1ff56.json",
       "sha256": "bff21d599bfb929266a40e237f8e93584b2462654664bf6f3abc166824f815c4",
