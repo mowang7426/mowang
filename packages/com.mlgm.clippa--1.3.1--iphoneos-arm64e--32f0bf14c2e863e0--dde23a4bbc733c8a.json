@@ -1,0 +1,18 @@
+{
+  "id": "com.mlgm.clippa--1.3.1--iphoneos-arm64e--32f0bf14c2e863e0--dde23a4bbc733c8a",
+  "identity": {
+    "architecture": "iphoneos-arm64e",
+    "package": "com.mlgm.clippa",
+    "version": "1.3.1"
+  },
+  "metadata_b64": "UGFja2FnZTogY29tLm1sZ20uY2xpcHBhClZlcnNpb246IDEuMy4xCkFyY2hpdGVjdHVyZTogaXBob25lb3MtYXJtNjRlCk1haW50YWluZXI6IG1sZ20KSW5zdGFsbGVkLVNpemU6IDUxMTYKRGVwZW5kczogZmlybXdhcmUgKD49IDE1LjApLCBtb2JpbGVzdWJzdHJhdGUsIHByZWZlcmVuY2Vsb2FkZXIsIGNvbS5vcGEzMzQuY2NzdXBwb3J0LCBjb20ubWxnbS5jbGlwcGEuc2hlbGxzICg+PSAxLjApCkZpbGVuYW1lOiBkZWJzL0NsaXBwYV8xLjMuMV9pcGhvbmVvcy1hcm02NGUuZGViClNpemU6IDgwNzY1MgpNRDVzdW06IGQyYTZjMTZkMjVmNDEzYmY4MDVmYjMxZGEwODNjZWEyClNIQTE6IDNiZDA2MTY5ZWQzNmI3ZDAyODFhZDcyYTQ4ZTc3YWQ5MDAxYzVjNTYKU0hBMjU2OiAzMmYwYmYxNGMyZTg2M2UwMTBlNzI2MGNhNzY2NTA5NGI5MWY5OWQ0MzVhOWE5ZTc3NDgwMTFiNDBiYjYxOGQ0ClNlY3Rpb246IFR3ZWFrcwpQcmlvcml0eTogb3B0aW9uYWwKRGVzY3JpcHRpb246IOaIquWbvuS4juaCrOa1rui0tOWbvuW3peWFt+OAggpBdXRob3I6IG1sZ20KSWNvbjogaHR0cHM6Ly9tbGdtNjYuZ2l0aHViLmlvL2ljb24vY2xpcHBhLnBuZwpOYW1lOiBDbGlwcGE=",
+  "metadata_sha256": "5280b1917b86ae4de04ed90e2a44d01dca3fbb69289358e8c385322278d49d19",
+  "object_key": "debs/32f0bf14c2e863e010e7260ca7665094b91f99d435a9a9e7748011b40bb618d4.deb",
+  "schema": 1,
+  "sha256": "32f0bf14c2e863e010e7260ca7665094b91f99d435a9a9e7748011b40bb618d4",
+  "size": 807652,
+  "source": {
+    "filename_b64": "ZGVicy9DbGlwcGFfMS4zLjFfaXBob25lb3MtYXJtNjRlLmRlYg==",
+    "git_blob": "ea589be05fc592b6a48125b8f160516df79e04e0"
+  }
+}
