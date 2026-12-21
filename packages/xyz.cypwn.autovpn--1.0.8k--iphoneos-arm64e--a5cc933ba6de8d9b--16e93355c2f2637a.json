@@ -1,0 +1,18 @@
+{
+  "id": "xyz.cypwn.autovpn--1.0.8k--iphoneos-arm64e--a5cc933ba6de8d9b--16e93355c2f2637a",
+  "identity": {
+    "architecture": "iphoneos-arm64e",
+    "package": "xyz.cypwn.autovpn",
+    "version": "1.0.8k"
+  },
+  "metadata_b64": "UGFja2FnZTogeHl6LmN5cHduLmF1dG92cG4KVmVyc2lvbjogMS4wLjhrCkFyY2hpdGVjdHVyZTogaXBob25lb3MtYXJtNjRlCk1haW50YWluZXI6IEN5UHduClByZS1EZXBlbmRzOiByb290bGVzcy1jb21wYXQgKD49IDIuMC4xKQpEZXBlbmRzOiBtb2JpbGVzdWJzdHJhdGUgKD49IDAuOS41MDAwKSwgcHJlZmVyZW5jZWxvYWRlciwgY29tLm9wYTMzNC5hbHRsaXN0CkNvbmZsaWN0czogY29tLnNuYWlsLmF1dG92cG4uZ2xvYmFsCkZpbGVuYW1lOiBkZWJzL0F1dG9WUE5fMS4wLjhrX2lwaG9uZW9zLWFybTY0ZS5kZWIKU2l6ZTogMjYyODcyCk1ENXN1bTogMjRjZDg0NWNlNzE5MWM4MThiZGE5ZWFiN2JjYzMxYzEKU0hBMTogNTlhOTM2YWQ4YWNhNDVmYzZjZGRlNDU4Y2RjNTgyMjAzOWI3MGViNQpTSEEyNTY6IGE1Y2M5MzNiYTZkZThkOWJiZGRmNzJhMmRlODNmMmVmNzA3YzZiNzg4ZWM0OGE2MDIxODhmNDNjMDMxNDdjOGIKU2VjdGlvbjogVHdlYWtzCkRlc2NyaXB0aW9uOiBBdXRvbWF0aWNhbGx5IGVuYWJsZSBvciBkaXNhYmxlIHRoZSB2cG4gYWNjb3JkaW5nIHRvIHRoZSBzaXR1YXRpb24sIGFuZCBlbmpveSBzbW9vdGggYnJvd3NpbmcgZXhwZXJpZW5jZSBpbiB0aGUgYXBwLgpBdXRob3I6IFNuYWlsCkljb246IGh0dHBzOi8vcmVwby5jeXB3bi54eXovcGFja2FnZXMvQXV0b1ZQTi1Sb290bGVzcy9pY29uLnBuZwpOYW1lOiBBdXRvVlBO",
+  "metadata_sha256": "bace2f80c903198b13a256c6c945ba8229d53d0a85039e84f6e5e23b60f641aa",
+  "object_key": "debs/a5cc933ba6de8d9bbddf72a2de83f2ef707c6b788ec48a602188f43c03147c8b.deb",
+  "schema": 1,
+  "sha256": "a5cc933ba6de8d9bbddf72a2de83f2ef707c6b788ec48a602188f43c03147c8b",
+  "size": 262872,
+  "source": {
+    "filename_b64": "ZGVicy9BdXRvVlBOXzEuMC44a19pcGhvbmVvcy1hcm02NGUuZGVi",
+    "git_blob": "c618c8ff4f03fa1112ebec36538085f2b47d7dfd"
+  }
+}

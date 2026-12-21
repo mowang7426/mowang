@@ -1,0 +1,18 @@
+{
+  "id": "com.iosdump.memorycontrol--1.3--iphoneos-arm64--a2b706e7a7fe364b--1ffd86e57dde7355",
+  "identity": {
+    "architecture": "iphoneos-arm64",
+    "package": "com.iosdump.memorycontrol",
+    "version": "1.3"
+  },
+  "metadata_b64": "UGFja2FnZTogY29tLmlvc2R1bXAubWVtb3J5Y29udHJvbApWZXJzaW9uOiAxLjMKQXJjaGl0ZWN0dXJlOiBpcGhvbmVvcy1hcm02NApNYWludGFpbmVyOiBpb3NkdW1wCkluc3RhbGxlZC1TaXplOiA3ODAKRGVwZW5kczogbW9iaWxlc3Vic3RyYXRlLCBwcmVmZXJlbmNlbG9hZGVyCkZpbGVuYW1lOiBkZWJzL01lbW9yeUNvbnRyb2xYXzEuM19pcGhvbmVvcy1hcm02NC5kZWIKU2l6ZTogOTE3NTIKTUQ1c3VtOiA1OTNiYjU2ZDM5Mzc1M2MwMzE4NjIzZTljYjU0YjZjNwpTSEExOiA0YjViNTUyN2Q3Y2NlNzc0OGI3OTk1MDYwNDUwZjgwOTFjYTc1M2Y3ClNIQTI1NjogYTJiNzA2ZTdhN2ZlMzY0YjE4NTJkNDY3Y2ExOTQyMTE3ZGI5ZmI2MmJlYTYzNTU0MGY0ODhjMDdiOGQyZmU2YwpTZWN0aW9uOiBUd2Vha3MKRGVzY3JpcHRpb246IGlPUyAxNC0xNyDov5vnqIvlhoXlrZjkuI7kvJjlhYjnuqfosIPmlbQKQXV0aG9yOiBpb3NkdW1wCkljb246IGh0dHBzOi8vaHVheXVhcmMuZ2l0aHViLmlvL2ljb24vbWVtb3J5Y29udHJvbC5wbmcKTmFtZTogTWVtb3J5Q29udHJvbFg=",
+  "metadata_sha256": "172b7089c4d1349b21a5cbbf6d193fed70df31d4668f1643d9cfd5e59ccc743e",
+  "object_key": "debs/a2b706e7a7fe364b1852d467ca1942117db9fb62bea635540f488c07b8d2fe6c.deb",
+  "schema": 1,
+  "sha256": "a2b706e7a7fe364b1852d467ca1942117db9fb62bea635540f488c07b8d2fe6c",
+  "size": 91752,
+  "source": {
+    "filename_b64": "ZGVicy9NZW1vcnlDb250cm9sWF8xLjNfaXBob25lb3MtYXJtNjQuZGVi",
+    "git_blob": "d78db59741069f3658655a60549defb3eae6c8fc"
+  }
+}
