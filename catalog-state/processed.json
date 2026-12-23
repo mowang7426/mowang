@@ -6282,6 +6282,15 @@
         "git_blob": "4d3f7b71b17ed2efaf0de97236b427d46e6dbb87"
       }
     },
+    "52be7f2b1121247d8132caaedf2b0925cd5f3faa11c8db480e0f2f9064e6dcfa": {
+      "record": "com.axs.appicondance--5.2.0-5--iphoneos-arm64--7ad185470530ff1d--52be7f2b1121247d.json",
+      "sha256": "7ad185470530ff1d13777ebf4c7d33d0ca69a0dd8696db186b4b662833057fd3",
+      "size": 99620,
+      "source": {
+        "filename_b64": "ZGVicy9jb20uYXhzLmFwcGljb25kYW5jZV81LjIuMC01X2lwaG9uZW9zLWFybTY0LmRlYg==",
+        "git_blob": "c62ecca1808edcf4fe604c813570e06b2ee46805"
+      }
+    },
     "52cfccc42d0ddffb9271238f0a54a460edee057e741f15f18124ddcbbd665eff": {
       "record": "com.user.autovpncontrol--0.0.7--iphoneos-arm64--2443a99e1c99fbcf--52cfccc42d0ddffb.json",
       "sha256": "2443a99e1c99fbcfeb6674106eeb743113f7b1ffa1d0a575939d21294fb01535",
