@@ -918,6 +918,15 @@
         "git_blob": "0ac6cff22ded7f609d9d8a23828406f54bf99784"
       }
     },
+    "0c7e4ba320cd0b977c3f2529207d5aa5200c3ead557a00d029df6e595d7bea79": {
+      "record": "local.qqallinone.control--9.3.78-1.93--iphoneos-arm64e--1072fc655229f7e8--0c7e4ba320cd0b97.json",
+      "sha256": "1072fc655229f7e85d2ee8c27363f3baa071d7bc56d6c39bc1a5a8adfed09108",
+      "size": 1438824,
+      "source": {
+        "filename_b64": "ZGVicy9sb2NhbC5xcWFsbGlub25lLmNvbnRyb2xfOS4zLjc4LTEuOTNfaXBob25lb3MtYXJtNjRlLmRlYg==",
+        "git_blob": "7a4834066f2173198eedc96cf5dff90e74223d41"
+      }
+    },
     "0c910991d480f123ccf76f948377e2bde4d738835adbb73831548787860578a2": {
       "record": "cn.zqbb.hello.gitfari--1.1.6--iphoneos-arm64--c590d15ca4add0f1--0c910991d480f123.json",
       "sha256": "c590d15ca4add0f150cabde90cc5ae1a99ea8cdeb475fb99d3359f9cacbde92f",
@@ -14967,6 +14976,15 @@
         "git_blob": "f1ec7f210b58a8ba6b71f2b84d008fd50ea50e9b"
       }
     },
+    "d2e8ca010310a9cfba40e44e4c4d38538ba4d07a88dd4e3c02b69d6ed3853feb": {
+      "record": "com.tsangbaby.merrychristmas--0.6.0--iphoneos-arm64e--abf06a8691418a67--d2e8ca010310a9cf.json",
+      "sha256": "abf06a8691418a67da3f2950ce48ee21f9347ef39dbf31734fb3ddd24250a758",
+      "size": 112168,
+      "source": {
+        "filename_b64": "ZGVicy9NZXJyeUNocmlzdG1hc18wLjYuMF9pcGhvbmVvcy1hcm02NGUuZGVi",
+        "git_blob": "24b5b6f20d914b92d59e16cf60e01f782468f3a4"
+      }
+    },
     "d2f720dfdd927621a969e10f5056cee9fa27dadf8127cafb3f7041f1bcdc6a93": {
       "record": "im.mjh.qqmusicadkiller--0.1.0--iphoneos-arm64e--0cac6e69346cc325--d2f720dfdd927621.json",
       "sha256": "0cac6e69346cc325953d69b319282fc1a68f000c562155d8f9e9defab051befc",
@@ -16477,6 +16495,15 @@
       "source": {
         "filename_b64": "ZGVicy/mm77niZvliIblsY8gMTUxNjE3IOWFvOWuueeJiF8wLjguMjVfaXBob25lb3MtYXJtNjRlLmRlYg==",
         "git_blob": "07f4548cad67a5c8a942ec0aad83b5fbbf8d3d85"
+      }
+    },
+    "e8a57c6117ce96dc213093f679c253cb9b82a9440d308a22dd649f169f50c5dc": {
+      "record": "com.tsangbaby.merrychristmas--0.6.0--iphoneos-arm64--4a65941e382ca437--e8a57c6117ce96dc.json",
+      "sha256": "4a65941e382ca437f04aca0d3cf75f92f5a41f37d1eddca9daf0385a8ffab490",
+      "size": 175096,
+      "source": {
+        "filename_b64": "ZGVicy9NZXJyeUNocmlzdG1hc18wLjYuMF9pcGhvbmVvcy1hcm02NC5kZWI=",
+        "git_blob": "4d7cbaa5ec50dd7668512e1a37f3c6ff7eb16da4"
       }
     },
     "e8b309ca926bf0d2be1cb14552bd3df86e1bfe9f03e14487fe3201c67719457e": {

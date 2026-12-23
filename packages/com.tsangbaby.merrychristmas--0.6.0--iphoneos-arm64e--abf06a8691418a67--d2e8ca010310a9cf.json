@@ -1,0 +1,18 @@
+{
+  "id": "com.tsangbaby.merrychristmas--0.6.0--iphoneos-arm64e--abf06a8691418a67--d2e8ca010310a9cf",
+  "identity": {
+    "architecture": "iphoneos-arm64e",
+    "package": "com.tsangbaby.merrychristmas",
+    "version": "0.6.0"
+  },
+  "metadata_b64": "UGFja2FnZTogY29tLnRzYW5nYmFieS5tZXJyeWNocmlzdG1hcwpWZXJzaW9uOiAwLjYuMApBcmNoaXRlY3R1cmU6IGlwaG9uZW9zLWFybTY0ZQpNYWludGFpbmVyOiBUc2FuZ2JhYnkKRGVwZW5kczogbW9iaWxlc3Vic3RyYXRlLCBmaXJtd2FyZSAoPj0gMTUuMCkKRmlsZW5hbWU6IGRlYnMvTWVycnlDaHJpc3RtYXNfMC42LjBfaXBob25lb3MtYXJtNjRlLmRlYgpTaXplOiAxMTIxNjgKTUQ1c3VtOiBiMTY3MWQ0NzY3OGNjZDViMTY2ZmQ0Njc2M2FjMzU2OApTSEExOiA2YTM0MDhkOTk5YjQ0NjE3NGVlNTQ2NDYzY2JkNjE0YTRkMjZlZGE5ClNIQTI1NjogYWJmMDZhODY5MTQxOGE2N2RhM2YyOTUwY2U0OGVlMjFmOTM0N2VmMzlkYmYzMTczNGZiM2RkZDI0MjUwYTc1OApTZWN0aW9uOiBUd2Vha3MKRGVzY3JpcHRpb246IOS4u+Wxj+Wco+ivnuagke+8muS4u+Wxj+Wbvuagh+aLvOaIkOS4gOajteS8muiHqui9rOeahCAzRCDlnKPor57moJHvvIzluKbmmJ/mmJ/jgIHlvannga/jgIHpl6rnsonjgIHpo5jpm6rlkozng5/oirHjgIIKIOS4u+Wxj+epuueZveWkhOWPjOaMh+mVv+aMieW8gOWni++8jOWNleWHu+WBnOatou+8jOmVv+aMieaJk+W8gOWco+ivnuS4u+mimOiuvue9rumdouadv+OAggpBdXRob3I6IFRzYW5nYmFieQpJY29uOiBodHRwczovL3RzYW5nYmFieS5naXRodWIuaW8vSWNvbi9NZXJyeUNocmlzdG1hcy5wbmcKTmFtZTogTWVycnlDaHJpc3RtYXMKU2lsZW9kZXBpY3Rpb246IGh0dHBzOi8vdHNhbmdiYWJ5LmdpdGh1Yi5pby9kZXBpY3Rpb25zL2NvbS50c2FuZ2JhYnkubWVycnljaHJpc3RtYXMvZGVwaWN0aW9uLmpzb24=",
+  "metadata_sha256": "bb4bd19a901168b81404d9447433f522691138b8d1c6b9a768b606967b0e7e62",
+  "object_key": "debs/abf06a8691418a67da3f2950ce48ee21f9347ef39dbf31734fb3ddd24250a758.deb",
+  "schema": 1,
+  "sha256": "abf06a8691418a67da3f2950ce48ee21f9347ef39dbf31734fb3ddd24250a758",
+  "size": 112168,
+  "source": {
+    "filename_b64": "ZGVicy9NZXJyeUNocmlzdG1hc18wLjYuMF9pcGhvbmVvcy1hcm02NGUuZGVi",
+    "git_blob": "24b5b6f20d914b92d59e16cf60e01f782468f3a4"
+  }
+}
