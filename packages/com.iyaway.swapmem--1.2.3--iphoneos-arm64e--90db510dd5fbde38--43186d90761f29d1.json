@@ -1,0 +1,18 @@
+{
+  "id": "com.iyaway.swapmem--1.2.3--iphoneos-arm64e--90db510dd5fbde38--43186d90761f29d1",
+  "identity": {
+    "architecture": "iphoneos-arm64e",
+    "package": "com.iyaway.swapmem",
+    "version": "1.2.3"
+  },
+  "metadata_b64": "UGFja2FnZTogY29tLml5YXdheS5zd2FwbWVtClZlcnNpb246IDEuMi4zCkFyY2hpdGVjdHVyZTogaXBob25lb3MtYXJtNjRlCk1haW50YWluZXI6IEJhbmFuYQpJbnN0YWxsZWQtU2l6ZTogMTI3MgpEZXBlbmRzOiBmaXJtd2FyZSAoPj0gMTUuMCksIGZpcm13YXJlICg8PCAxOS4wKSwgcHJlZmVyZW5jZWxvYWRlciwgbGlia3J3MCAoPj0gMS4xLjApLCBsaWJrcncwLWRvcGFtaW5lLCBsZGlkCkNvbmZsaWN0czogY29tLmdhdmluLnN3YXBmaXgsIGNvbS5peWF3YXkuc3dhcG1lbS50ZXN0ClJlcGxhY2VzOiBjb20uaXlhd2F5LnN3YXBtZW0udGVzdApGaWxlbmFtZTogZGVicy9Td2FwTWVtXzEuMi4zX2lwaG9uZW9zLWFybTY0ZS5kZWIKU2l6ZTogMjE1NTQ4Ck1ENXN1bTogNWNiMGE1ZDQzNWUyNTU4NThjYjAyNDhlYWNkNzdmOWIKU0hBMTogYTU4ODBjNmJhMDg4M2M4M2ZkZTUwNTc4NGYwZDIwZDM0MWE5MzI1ZQpTSEEyNTY6IDkwZGI1MTBkZDVmYmRlMzg0NjQyODNkZWI3ZWJmZDE4ZTBmYjI5MjEwY2U3NTA1MWNhMzM1ZGQ0ODY0MmUyYTYKU2VjdGlvbjogVHdlYWtzCkRlc2NyaXB0aW9uOiBTd2FwL2ZyZWV6ZXIgc2V0dGluZ3MgYW5kIEFwcCBwcm90ZWN0aW9uIGZvciBpT1MgMTUtMTgsIHdpdGggb3B0aW9uYWwgYXV0b21hdGljIHN0YXJ0dXAgYW5kIHBhbmljIHByb3RlY3Rpb24uCkF1dGhvcjogZ2F2aW4gJiBCYW5hbmEKTmFtZTogU3dhcE1lbQ==",
+  "metadata_sha256": "6f5fe2ac1a45bd7efd65f458033b6b5973fe0ce18080a134fc8cdc2748ff8a48",
+  "object_key": "debs/90db510dd5fbde38464283deb7ebfd18e0fb29210ce75051ca335dd48642e2a6.deb",
+  "schema": 1,
+  "sha256": "90db510dd5fbde38464283deb7ebfd18e0fb29210ce75051ca335dd48642e2a6",
+  "size": 215548,
+  "source": {
+    "filename_b64": "ZGVicy9Td2FwTWVtXzEuMi4zX2lwaG9uZW9zLWFybTY0ZS5kZWI=",
+    "git_blob": "bbca53e89d1a80c378f679a1bf5527c43dd01f28"
+  }
+}
