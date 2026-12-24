@@ -1,0 +1,18 @@
+{
+  "id": "com.qq391160.cpucore--2.1.12--iphoneos-arm64--71e8a691ed4bea9d--5565d8d6b45aa864",
+  "identity": {
+    "architecture": "iphoneos-arm64",
+    "package": "com.qq391160.cpucore",
+    "version": "2.1.12"
+  },
+  "metadata_b64": "UGFja2FnZTogY29tLnFxMzkxMTYwLmNwdWNvcmUKVmVyc2lvbjogMi4xLjEyCkFyY2hpdGVjdHVyZTogaXBob25lb3MtYXJtNjQKTWFpbnRhaW5lcjog5pyo5a2Q5riF6aOOCkluc3RhbGxlZC1TaXplOiA3NzU2CkRlcGVuZHM6IGZpcm13YXJlICg+PSAxNi4wKQpDb25mbGljdHM6IGNvbS5odWF5dWFyYy5jcHV0aGVybWFsLCBjb20uaHVheXVhcmMuY3B1dGhlcm1hbHBybywgY29tLnFxMzkxMTYwLmNwdXNlbnRyeSwgY29tLnhjLmNwdWNvcmUsIGNvbS54Yy5jcHVjb3JlLnJvb3RoaWRlClJlcGxhY2VzOiBjb20uaHVheXVhcmMuY3B1dGhlcm1hbCwgY29tLmh1YXl1YXJjLmNwdXRoZXJtYWxwcm8sIGNvbS5xcTM5MTE2MC5jcHVzZW50cnksIGNvbS54Yy5jcHVjb3JlLCBjb20ueGMuY3B1Y29yZS5yb290aGlkZQpGaWxlbmFtZTogZGVicy9DUFXmmbrog73muKnmjqcoaU9TMTZfMTcpXzIuMS4xMl9pcGhvbmVvcy1hcm02NC5kZWIKU2l6ZTogMTU0NTgxNApNRDVzdW06IDhmM2U5YzMzZjFiMTg1NDE1ZDY5NDZmNGU5NTdlYzgxClNIQTE6IDAyNmZkYmIxMjU4NWM1MjEzYzY5NWM1MmZjNWYyZTcxMzI0Y2MyMzQKU0hBMjU2OiA3MWU4YTY5MWVkNGJlYTlkZGQ1MTVkOTkyNTM0ZGU0NGZhNGI3NmFjZTU2YTA0NWRhMGU0YjNiM2U3NjE5ZDg4ClNlY3Rpb246IFR3ZWFrcwpQcmlvcml0eTogb3B0aW9uYWwKRGVzY3JpcHRpb246IOS4ieenjeaooeW8j+S4gOmUruWIh+aNoueahOaZuuiDvea4qeaOp+euoeeQhuOAgiDmmbrog73vvJrmuLjmiI/pq5jmgKfog73jgIHlupTnlKjkvY7popHnjofjgIHmoYzpnaLljp/nlJ/jgIHmu5Hliqjmj5DpgJ/jgIHnhoTlsY/nnIHnlLXvvJsg5L2O5Yqf6ICX77ya5YWo5bGA55yB55S177yM5Y+v5pS+6KGM5Liq5Yir5bqU55So77ybIOaAp+iDveaooeW8j++8muWFqOWxgOmrmOaAp+iDve+8jOWPr+WNleeLrOWOi+S9juaMh+WumuW6lOeUqO+8myDmr4/kuKrlupTnlKjlj6/ljZXni6zorr7nva7moaPkvY3jgIIKQXV0aG9yOiDmnKjlrZDmuIXpo44KSWNvbjogaHR0cHM6Ly9xcTM5MTE2MC5naXRodWIuaW8vcmVwby9pY29ucy90aGVybWFsLnBuZwpOYW1lOiBDUFXmmbrog73muKnmjqcoaU9TMTYvMTcp",
+  "metadata_sha256": "c44bb4b39306a335006285e356123d76074921f6ae67304891f98bea3db40156",
+  "object_key": "debs/71e8a691ed4bea9ddd515d992534de44fa4b76ace56a045da0e4b3b3e7619d88.deb",
+  "schema": 1,
+  "sha256": "71e8a691ed4bea9ddd515d992534de44fa4b76ace56a045da0e4b3b3e7619d88",
+  "size": 1545814,
+  "source": {
+    "filename_b64": "ZGVicy9DUFXmmbrog73muKnmjqcoaU9TMTZfMTcpXzIuMS4xMl9pcGhvbmVvcy1hcm02NC5kZWI=",
+    "git_blob": "fe4da2d06856f269ebebc7d0b2555ee1770233a5"
+  }
+}
