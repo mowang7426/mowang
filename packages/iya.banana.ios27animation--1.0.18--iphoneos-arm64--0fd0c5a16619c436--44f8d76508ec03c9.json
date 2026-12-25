@@ -1,0 +1,18 @@
+{
+  "id": "iya.banana.ios27animation--1.0.18--iphoneos-arm64--0fd0c5a16619c436--44f8d76508ec03c9",
+  "identity": {
+    "architecture": "iphoneos-arm64",
+    "package": "iya.banana.ios27animation",
+    "version": "1.0.18"
+  },
+  "metadata_b64": "UGFja2FnZTogaXlhLmJhbmFuYS5pb3MyN2FuaW1hdGlvbgpWZXJzaW9uOiAxLjAuMTgKQXJjaGl0ZWN0dXJlOiBpcGhvbmVvcy1hcm02NApNYWludGFpbmVyOiBCYW5hbmEKSW5zdGFsbGVkLVNpemU6IDQxNDgKRGVwZW5kczogZmlybXdhcmUgKD49IDE1LjApLCBmaXJtd2FyZSAoPDwgMTkuMCksIG1vYmlsZXN1YnN0cmF0ZSwgcHJlZmVyZW5jZWxvYWRlcgpGaWxlbmFtZTogZGVicy9pT1MyNyBBbmltYXRpb25fMS4wLjE4X2lwaG9uZW9zLWFybTY0LmRlYgpTaXplOiAxMjkyNjc2Ck1ENXN1bTogZWUzZjM1N2I2NjJiZGUxNGY1Y2IxNzkwMDkxZjE5NDUKU0hBMTogNTUzZjVjNmIwYmUzNzY4ZjU2NDhlZDlhZjllN2FiYTA3MWNmMjE0NwpTSEEyNTY6IDBmZDBjNWExNjYxOWM0MzZhMGQ2YjM0OWI1MDdiNTMwZDMzOTJjOTgzNjQ0NzI5MmVkNzI3NTJjMGM4ZGQ5YjUKU2VjdGlvbjogVHdlYWtzCkRlc2NyaXB0aW9uOiBpT1MyNy1pbnNwaXJlZCBzeXN0ZW0gYW5pbWF0aW9ucyBmb3IgaU9TMTUtMTguIFB1cmNoYXNlIGFuZCBkZXZpY2UgYWN0aXZhdGlvbiByZXF1aXJlZC4KQXV0aG9yOiBCYW5hbmEKTmFtZTogaU9TMjcgQW5pbWF0aW9u",
+  "metadata_sha256": "60a6c73cd07503bb153a36a3d679ada1fc28ed3794c104006c108d48379a158e",
+  "object_key": "debs/0fd0c5a16619c436a0d6b349b507b530d3392c9836447292ed72752c0c8dd9b5.deb",
+  "schema": 1,
+  "sha256": "0fd0c5a16619c436a0d6b349b507b530d3392c9836447292ed72752c0c8dd9b5",
+  "size": 1292676,
+  "source": {
+    "filename_b64": "ZGVicy9pT1MyNyBBbmltYXRpb25fMS4wLjE4X2lwaG9uZW9zLWFybTY0LmRlYg==",
+    "git_blob": "a55c92bffb9f50f99f8c19e4b2c53014f77e11dd"
+  }
+}
