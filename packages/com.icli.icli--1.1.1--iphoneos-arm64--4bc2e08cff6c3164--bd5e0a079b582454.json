@@ -1,0 +1,18 @@
+{
+  "id": "com.icli.icli--1.1.1--iphoneos-arm64--4bc2e08cff6c3164--bd5e0a079b582454",
+  "identity": {
+    "architecture": "iphoneos-arm64",
+    "package": "com.icli.icli",
+    "version": "1.1.1"
+  },
+  "metadata_b64": "UGFja2FnZTogY29tLmljbGkuaWNsaQpWZXJzaW9uOiAxLjEuMQpBcmNoaXRlY3R1cmU6IGlwaG9uZW9zLWFybTY0Ck1haW50YWluZXI6IGljbGkKRGVwZW5kczogZmlybXdhcmUgKD49IDE1LjApCkZpbGVuYW1lOiBkZWJzL2ljbGlfMS4xLjFfaXBob25lb3MtYXJtNjQuZGViClNpemU6IDExNTUyMTYKTUQ1c3VtOiAwZjJkODczN2Q3N2JkYjVmYTUyMzc1YWMzM2I1Y2U0ZQpTSEExOiAzZmRhNDk4NzUxNjM3NDE0NmFlZTNjYjFhNmY1ZmE3ZjU2YzMyMzY2ClNIQTI1NjogNGJjMmUwOGNmZjZjMzE2NDMyZTY4YjNiMTYyMGQ0MjQ5YmE1YjNjYjM0OTMyYmRmYjhhYmY4MmE4ZjE3MjFmMApTZWN0aW9uOiBEZXZlbG9wbWVudApEZXNjcmlwdGlvbjogT24tZGV2aWNlIGlPUyBjb250cm9sIENMSQpOYW1lOiBpY2xp",
+  "metadata_sha256": "9f789cd7c782b1fa46c2e7cc919490457e63097dc3a4786d8c1ffeaedf9b0687",
+  "object_key": "debs/4bc2e08cff6c316432e68b3b1620d4249ba5b3cb34932bdfb8abf82a8f1721f0.deb",
+  "schema": 1,
+  "sha256": "4bc2e08cff6c316432e68b3b1620d4249ba5b3cb34932bdfb8abf82a8f1721f0",
+  "size": 1155216,
+  "source": {
+    "filename_b64": "ZGVicy9pY2xpXzEuMS4xX2lwaG9uZW9zLWFybTY0LmRlYg==",
+    "git_blob": "012243e0ff0cec197b45c3a8ef989a6b13a8fe24"
+  }
+}
