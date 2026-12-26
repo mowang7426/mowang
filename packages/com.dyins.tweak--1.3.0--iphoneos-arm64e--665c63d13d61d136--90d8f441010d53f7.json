@@ -1,0 +1,18 @@
+{
+  "id": "com.dyins.tweak--1.3.0--iphoneos-arm64e--665c63d13d61d136--90d8f441010d53f7",
+  "identity": {
+    "architecture": "iphoneos-arm64e",
+    "package": "com.dyins.tweak",
+    "version": "1.3.0"
+  },
+  "metadata_b64": "UGFja2FnZTogY29tLmR5aW5zLnR3ZWFrClZlcnNpb246IDEuMy4wCkFyY2hpdGVjdHVyZTogaXBob25lb3MtYXJtNjRlCk1haW50YWluZXI6IER5S2l0Ckluc3RhbGxlZC1TaXplOiAyMTc3NQpEZXBlbmRzOiBtb2JpbGVzdWJzdHJhdGUKRmlsZW5hbWU6IGRlYnMvY29tLmR5aW5zLnR3ZWFrXzEuMy4wX2lwaG9uZW9zLWFybTY0ZS5kZWIKU2l6ZTogNzI5NDM3MgpNRDVzdW06IDBmOTI3ZmZiNTFjYjU5YjcyN2M5YTMzNjgxOTM5Y2JmClNIQTE6IDMzOTQ0OGMzNDg0YmQ5NTU0Njg5OTFmZTA5YzZmNDI0NTcxMTFhNTEKU0hBMjU2OiA2NjVjNjNkMTNkNjFkMTM2YTU2ZGI1YjBjY2UyOTZlMmRkYjNkMzhkZmZlNDBkNTBlN2I0MjlhYzZmNDViMjQ1ClNlY3Rpb246IFR3ZWFrcwpEZXNjcmlwdGlvbjogRG91eWluIElucy9YIFN0eWxlICYgRW5oYW5jZW1lbnQgVHdlYWsgKFJvb3RIaWRlKQpBdXRob3I6IER5S2l0Ck5hbWU6IER5S2l0",
+  "metadata_sha256": "a4a875b0f924c77010f35cd6f28caabe11a0de622b3a467c75c5be92a3e8caef",
+  "object_key": "debs/665c63d13d61d136a56db5b0cce296e2ddb3d38dffe40d50e7b429ac6f45b245.deb",
+  "schema": 1,
+  "sha256": "665c63d13d61d136a56db5b0cce296e2ddb3d38dffe40d50e7b429ac6f45b245",
+  "size": 7294372,
+  "source": {
+    "filename_b64": "ZGVicy9jb20uZHlpbnMudHdlYWtfMS4zLjBfaXBob25lb3MtYXJtNjRlLmRlYg==",
+    "git_blob": "a8b13510735feb6aa19926864324d068a4bed0ea"
+  }
+}
