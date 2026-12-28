@@ -1,0 +1,18 @@
+{
+  "id": "com.crctdd.siripromax--1.0.0--iphoneos-arm64--306e36b9d3642428--ea2414818bff22e8",
+  "identity": {
+    "architecture": "iphoneos-arm64",
+    "package": "com.crctdd.siripromax",
+    "version": "1.0.0"
+  },
+  "metadata_b64": "UGFja2FnZTogY29tLmNyY3RkZC5zaXJpcHJvbWF4ClZlcnNpb246IDEuMC4wCkFyY2hpdGVjdHVyZTogaXBob25lb3MtYXJtNjQKTWFpbnRhaW5lcjogY3JjdGRkCkluc3RhbGxlZC1TaXplOiA1OTU2CkRlcGVuZHM6IGZpcm13YXJlICg+PSAxNS4wKSwgbW9iaWxlc3Vic3RyYXRlLCBwcmVmZXJlbmNlbG9hZGVyCkZpbGVuYW1lOiBkZWJzL1NpcmlQcm9NYXgtMS4wLjAtaXBob25lb3MtYXJtNjQuZGViClNpemU6IDEyMTkwMDQKTUQ1c3VtOiBmODU1YjYxNDVkMzYxMTgyZjY2NjE3N2Q4YzYxYWI1YQpTSEExOiBkYzE0MWMxOGNlM2RiZjIwMjNlOTQ0YzA1YTFkODcwMjdiYjI3Y2YzClNIQTI1NjogMzA2ZTM2YjlkMzY0MjQyOGQzZDQzMDQ2N2EzYjEzZGNkNjFmMzFiNDE3YzFjZjNlZDJjMWVkNTczMjRiNjhhZgpTZWN0aW9uOiBUd2Vha3MKRGVzY3JpcHRpb246IOiuqVNpcmnmjqXlhaVBSSAo5pSv5oyBaU9TIDE1LTE3KQpBdXRob3I6IGNyY3RkZApJY29uOiBodHRwczovL3Jhdy5naXRodWJ1c2VyY29udGVudC5jb20vY3JjdGRkL2ljb254L3JlZnMvaGVhZHMvbWFpbi90d2Vhay1pY29uL3Npcmlwcm9tYXgucG5nCk5hbWU6IFNpcmlQcm9NYXg=",
+  "metadata_sha256": "f87d18be7db59684c743df816d8ef341d0cfc437a88214e3084e56a5d74f2241",
+  "object_key": "debs/306e36b9d3642428d3d430467a3b13dcd61f31b417c1cf3ed2c1ed57324b68af.deb",
+  "schema": 1,
+  "sha256": "306e36b9d3642428d3d430467a3b13dcd61f31b417c1cf3ed2c1ed57324b68af",
+  "size": 1219004,
+  "source": {
+    "filename_b64": "ZGVicy9TaXJpUHJvTWF4LTEuMC4wLWlwaG9uZW9zLWFybTY0LmRlYg==",
+    "git_blob": "c5d3282b564242dfe6a01b24487053c38364b59b"
+  }
+}

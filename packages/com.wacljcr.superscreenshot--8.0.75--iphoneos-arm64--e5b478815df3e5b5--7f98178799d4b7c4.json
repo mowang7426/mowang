@@ -1,0 +1,18 @@
+{
+  "id": "com.wacljcr.superscreenshot--8.0.75--iphoneos-arm64--e5b478815df3e5b5--7f98178799d4b7c4",
+  "identity": {
+    "architecture": "iphoneos-arm64",
+    "package": "com.wacljcr.superscreenshot",
+    "version": "8.0.75"
+  },
+  "metadata_b64": "UGFja2FnZTogY29tLndhY2xqY3Iuc3VwZXJzY3JlZW5zaG90ClZlcnNpb246IDguMC43NQpBcmNoaXRlY3R1cmU6IGlwaG9uZW9zLWFybTY0Ck1haW50YWluZXI6IHl6ZG1tMjAyNApJbnN0YWxsZWQtU2l6ZTogMjUwNApEZXBlbmRzOiBtb2JpbGVzdWJzdHJhdGUsIGZpcm13YXJlKD49MTQuMCksIHByZWZlcmVuY2Vsb2FkZXIKRmlsZW5hbWU6IGRlYnMv6LaF57qn5oiq5Zu+LTguMC43NS1pcGhvbmVvcy1hcm02NC5kZWIKU2l6ZTogNDkwMDkwCk1ENXN1bTogN2ZkNjlhYmNjOTMzNDQ5YWE4MjY0MWI0NDE3ZDZjZmEKU0hBMTogZTVlODQ2NGRiOTI1NTU4MTVmNzNmZjM1MDE0MzI3MTE1MTBmZTEwMQpTSEEyNTY6IGU1YjQ3ODgxNWRmM2U1YjVmYjIwMmIzZTkxM2VmOTJjOWM0N2RkNjQzYjhjNTlhOTZkZTRhOWQyM2E5MTM5MTMKU2VjdGlvbjogVHdlYWtzCkRlc2NyaXB0aW9uOiDln7rkuo4gOC4wLjQ1IOWPkeW4g+a6kOeggeabtOaWsOOAguS/neeVmeWOn+eJiOS6kSBPQ1Ig5LiO5aSn5qih5Z6L57+76K+R6YCa6YGT77yM54us56uL5qih5Z6L6YCJ5oup5LiO5LiA6ZSu5rWL6K+V77yM5pSv5oyB5YW85a655Lit6L2s56uZ44CC5LqU5qy+5bel5YW35qCP55qu6IKk44CB6YCP5piO5bqm6LCD6IqC44CB57Sn5YeR5o6S54mI5LiO5a6e5pe26aKE6KeI44CC56e76Zmk5omL5py65aWX5aOz44CC5LuF5ZyoIFJlbGF4aW7jgIFpT1MgMTYuNi4xIOeOr+Wig+mAgumFje+8jOWFtuS7lueOr+Wig+acque7j+ecn+acuua1i+ivleOAggpBdXRob3I6IHl6ZG1tMjAyNApOYW1lOiDotoXnuqfmiKrlm74=",
+  "metadata_sha256": "aa01f0b630e9ac0aa5e591cc4ab39a16f56871a0c92acb0701cf93b96028ffe2",
+  "object_key": "debs/e5b478815df3e5b5fb202b3e913ef92c9c47dd643b8c59a96de4a9d23a913913.deb",
+  "schema": 1,
+  "sha256": "e5b478815df3e5b5fb202b3e913ef92c9c47dd643b8c59a96de4a9d23a913913",
+  "size": 490090,
+  "source": {
+    "filename_b64": "ZGVicy/otoXnuqfmiKrlm74tOC4wLjc1LWlwaG9uZW9zLWFybTY0LmRlYg==",
+    "git_blob": "051341ae4cb5993c00e7be0243c9df7f3d6f5b16"
+  }
+}

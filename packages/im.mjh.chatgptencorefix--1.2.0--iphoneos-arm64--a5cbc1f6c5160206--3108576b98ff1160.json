@@ -1,0 +1,18 @@
+{
+  "id": "im.mjh.chatgptencorefix--1.2.0--iphoneos-arm64--a5cbc1f6c5160206--3108576b98ff1160",
+  "identity": {
+    "architecture": "iphoneos-arm64",
+    "package": "im.mjh.chatgptencorefix",
+    "version": "1.2.0"
+  },
+  "metadata_b64": "UGFja2FnZTogaW0ubWpoLmNoYXRncHRlbmNvcmVmaXgKVmVyc2lvbjogMS4yLjAKQXJjaGl0ZWN0dXJlOiBpcGhvbmVvcy1hcm02NApNYWludGFpbmVyOiBKdW5ob25nCkluc3RhbGxlZC1TaXplOiAyMDQKRmlsZW5hbWU6IGRlYnMvQ2hhdEdQVCBFbmNvcmUg5L+u5aSNXzEuMi4wX2lwaG9uZW9zLWFybTY0LmRlYgpTaXplOiAxNTg4OApNRDVzdW06IGQ5NDkxNDMzZTU0ODJiYjM0NmYyZTgwYjJmZDBjYjM2ClNIQTE6IDkzMzg1YjY2MmM4NTk5ZjEzY2U2MDk1OGViMWI3NWNjMDhhMjc5MWEKU0hBMjU2OiBhNWNiYzFmNmM1MTYwMjA2NDg1ZDVhY2M4ZGRmYTI4ZjZjZjI0ZDE1Mjk3MWU1YmM1MzE1ZjUwNTNlZTBkODU4ClNlY3Rpb246IFR3ZWFrcwpEZXNjcmlwdGlvbjog5L+u5aSNIEVuY29yZSDnjq/looPkuIsgQ2hhdEdQVCDnmoTovpPlhaXmoYbluIPlsYDjgIFDb2RleCDliJfooajlhbzlrrnlj4rnlYzpnaLplJnkvY3pl67popjjgIIKQXV0aG9yOiBKdW5ob25nCk5hbWU6IENoYXRHUFQgRW5jb3JlIOS/ruWkjQ==",
+  "metadata_sha256": "419ea3ed103cf4c938c1ef8b8b2c0c4968c9c992212e31d32e0f88ca1256e0bb",
+  "object_key": "debs/a5cbc1f6c5160206485d5acc8ddfa28f6cf24d152971e5bc5315f5053ee0d858.deb",
+  "schema": 1,
+  "sha256": "a5cbc1f6c5160206485d5acc8ddfa28f6cf24d152971e5bc5315f5053ee0d858",
+  "size": 15888,
+  "source": {
+    "filename_b64": "ZGVicy9DaGF0R1BUIEVuY29yZSDkv67lpI1fMS4yLjBfaXBob25lb3MtYXJtNjQuZGVi",
+    "git_blob": "87b4cb937b52d8cc228728921934feab62ec22de"
+  }
+}
