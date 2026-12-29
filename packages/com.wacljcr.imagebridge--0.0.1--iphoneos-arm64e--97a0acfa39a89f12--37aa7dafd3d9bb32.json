@@ -1,0 +1,18 @@
+{
+  "id": "com.wacljcr.imagebridge--0.0.1--iphoneos-arm64e--97a0acfa39a89f12--37aa7dafd3d9bb32",
+  "identity": {
+    "architecture": "iphoneos-arm64e",
+    "package": "com.wacljcr.imagebridge",
+    "version": "0.0.1"
+  },
+  "metadata_b64": "UGFja2FnZTogY29tLndhY2xqY3IuaW1hZ2VicmlkZ2UKVmVyc2lvbjogMC4wLjEKQXJjaGl0ZWN0dXJlOiBpcGhvbmVvcy1hcm02NGUKTWFpbnRhaW5lcjogd2FjbGpjcgpEZXBlbmRzOiBmaXJtd2FyZSAoPj0gMTYuMCkKQ29uZmxpY3RzOiBsb2NhbC5pbWFnZWJyaWRnZQpSZXBsYWNlczogbG9jYWwuaW1hZ2VicmlkZ2UKUHJvdmlkZXM6IGxvY2FsLmltYWdlYnJpZGdlCkZpbGVuYW1lOiBkZWJzL+maj+aJi+WPkeWbvl8wLjAuMV9pcGhvbmVvcy1hcm02NGUuZGViClNpemU6IDU1MzA0Ck1ENXN1bTogMjFlMjVkOWVmODljNzFhYWJiMWVmMjEwNzRhYjFiZDIKU0hBMTogNTY0NmM0MmU2Y2QwOTMxZjljZDE1MmZiNjc0YTVkMzgzNTY5NWNiMApTSEEyNTY6IDk3YTBhY2ZhMzlhODlmMTJhZWU3NWUyNDNjNDc2ZWYxNWQzNmQ4NjFjYjNiMzYzYTkzMzg5ZWU5YjExNzdkYmMKU2VjdGlvbjogVHdlYWtzCkRlc2NyaXB0aW9uOiDlnKjplK7nm5jml4Hlv6vpgJ/pgInlm77vvIzmlK/mjIHpl7LpsbzogYrlpKnlj5HpgIHmiKrlm77lkozliarotLTmnb/lm77niYfjgIIKIOmXsumxvOebtOaOpeWPkemAgemAgumFjSA3LjI4LjUw77yINTg4ODI4NDbvvInvvIzlhbbku5YgQXBwIOaPkOS+m+mAmueUqOeymOi0tOS4juWIhuS6q+WFpeWPo+OAggog6YCC55So5LqOIGlPUyAxNiDnmoQgUm9vdEhpZGUg6LaK54ux546v5aKD77yM5bey6aqM6K+BIGlPUyAxNi42IFJlbGF4aW4g55qE6Zey6bG85Y+R6YCB44CCClRhZzogcHVycG9zZTo6ZXh0ZW5zaW9uCkF1dGhvcjogd2FjbGpjcgpGaXJtd2FyZTogPj0gMTYuMApOYW1lOiDpmo/miYvlj5Hlm74=",
+  "metadata_sha256": "41333cf3705b63aac2e1d18c1e32ff3d2d93e57ebd5ac9796434477d3d7ce61b",
+  "object_key": "debs/97a0acfa39a89f12aee75e243c476ef15d36d861cb3b363a93389ee9b1177dbc.deb",
+  "schema": 1,
+  "sha256": "97a0acfa39a89f12aee75e243c476ef15d36d861cb3b363a93389ee9b1177dbc",
+  "size": 55304,
+  "source": {
+    "filename_b64": "ZGVicy/pmo/miYvlj5Hlm75fMC4wLjFfaXBob25lb3MtYXJtNjRlLmRlYg==",
+    "git_blob": "6362898077c1c5d14f03269e12845d7c863ff792"
+  }
+}

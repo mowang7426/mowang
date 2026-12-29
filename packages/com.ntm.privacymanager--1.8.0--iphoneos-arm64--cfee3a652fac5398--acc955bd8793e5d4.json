@@ -1,0 +1,18 @@
+{
+  "id": "com.ntm.privacymanager--1.8.0--iphoneos-arm64--cfee3a652fac5398--acc955bd8793e5d4",
+  "identity": {
+    "architecture": "iphoneos-arm64",
+    "package": "com.ntm.privacymanager",
+    "version": "1.8.0"
+  },
+  "metadata_b64": "UGFja2FnZTogY29tLm50bS5wcml2YWN5bWFuYWdlcgpWZXJzaW9uOiAxLjguMApBcmNoaXRlY3R1cmU6IGlwaG9uZW9zLWFybTY0Ck1haW50YWluZXI6IHl6ZG1tMjAyNApEZXBlbmRzOiBwcmVmZXJlbmNlbG9hZGVyLCBlbGxla2l0CkZpbGVuYW1lOiBkZWJzL+makOengeaAu+W8gOWFs18xLjguMF9pcGhvbmVvcy1hcm02NC5kZWIKU2l6ZTogMTgyMjQ4Ck1ENXN1bTogZDYzNDk1YjM1Nzk5YThjMzNmZjk1MTU3Yzc0MzE0NGUKU0hBMTogZjE1MGZjMDcyNDc1NzA2YTgzYWM4NTU3OTU5YjEwOTNiNjJlOTY5ZApTSEEyNTY6IGNmZWUzYTY1MmZhYzUzOTg1ZmViMmJiZTE2Y2Q3MTMwZjhiNTJjOWVhNGZkNzUxYzMzODgxZTFlNTA0NTIyNjkKU2VjdGlvbjogVHdlYWtzCkRlc2NyaXB0aW9uOiDns7vnu5/mlofmnKzmoYbmkJzntKLvvIzmj5Lku7blhoXlrprkvY3lpJrpgInpobnvvIznrKzkuInmlrnlupTnlKjnm7jmnLrkuI7nhafniYfov5DooYzml7bmi6bmiKrjgILph43mlrDlvIDlkK/kv53nlZnljp/nlJ/ns7vnu5/mjojmnYPpmZDliLbvvIzpnIDopoHnm67moIfotorni7HnnJ/mnLrpqozor4HjgIIKQXV0aG9yOiB5emRtbTIwMjQKTmFtZTog6ZqQ56eB5oC75byA5YWz",
+  "metadata_sha256": "86fef656369659de1a89c1eb5398ad4fc5e0aab3091497091e596a147b3c96a0",
+  "object_key": "debs/cfee3a652fac53985feb2bbe16cd7130f8b52c9ea4fd751c33881e1e50452269.deb",
+  "schema": 1,
+  "sha256": "cfee3a652fac53985feb2bbe16cd7130f8b52c9ea4fd751c33881e1e50452269",
+  "size": 182248,
+  "source": {
+    "filename_b64": "ZGVicy/pmpDnp4HmgLvlvIDlhbNfMS44LjBfaXBob25lb3MtYXJtNjQuZGVi",
+    "git_blob": "ba1a427c58718fa3612a1d07e886ce70880d32de"
+  }
+}

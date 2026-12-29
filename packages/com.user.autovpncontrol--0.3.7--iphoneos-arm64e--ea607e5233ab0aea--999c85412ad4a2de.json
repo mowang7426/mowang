@@ -1,0 +1,18 @@
+{
+  "id": "com.user.autovpncontrol--0.3.7--iphoneos-arm64e--ea607e5233ab0aea--999c85412ad4a2de",
+  "identity": {
+    "architecture": "iphoneos-arm64e",
+    "package": "com.user.autovpncontrol",
+    "version": "0.3.7"
+  },
+  "metadata_b64": "UGFja2FnZTogY29tLnVzZXIuYXV0b3ZwbmNvbnRyb2wKVmVyc2lvbjogMC4zLjcKQXJjaGl0ZWN0dXJlOiBpcGhvbmVvcy1hcm02NGUKTWFpbnRhaW5lcjogTGl2Ckluc3RhbGxlZC1TaXplOiAyMTIKRGVwZW5kczogZmlybXdhcmUgKD49IDE1LjApLCBtb2JpbGVzdWJzdHJhdGUsIHByZWZlcmVuY2Vsb2FkZXIKRmlsZW5hbWU6IGRlYnMvQXV0byBWUE4gQ29udHJvbF8wLjMuN19pcGhvbmVvcy1hcm02NGUuZGViClNpemU6IDM0MTY0Ck1ENXN1bTogZjI2ZmNlZWZhZTZlNzdlMmVmM2E2MjYzZDZjNTg4MTYKU0hBMTogMzI2YzUyNmNhNmIzNzcwNjEwZmM1MjdhMzM0OTFmMThhZDYzYWIzMApTSEEyNTY6IGVhNjA3ZTUyMzNhYjBhZWEyYWYyMmMwYjBkYWMwYzFmYmQ4ZDQ3YjYxMmIxNGI4NDlhNGMxYzIzMTgxZmRlMzMKU2VjdGlvbjogVHdlYWtzCkRlc2NyaXB0aW9uOiDmoLnmja7lupTnlKjop4TliJnoh6rliqjov57mjqXmiJbmlq3lvIDns7vnu58gVlBOIOiuvue9ruS4remAieS4reeahOmFjee9ruOAggpBdXRob3I6IExpdgpJY29uOiBodHRwczovL3Jhdy5naXRodWJ1c2VyY29udGVudC5jb20vbGl2eXU5MTkvYXV0by12cG4taWNvbnMvbWFpbi9pY29uLnBuZwpOYW1lOiBBdXRvIFZQTiBDb250cm9s",
+  "metadata_sha256": "91666fdbc2cc2c7e959c2d98f12f823e5c2f22fbf382da1eebcbcf594d250ead",
+  "object_key": "debs/ea607e5233ab0aea2af22c0b0dac0c1fbd8d47b612b14b849a4c1c23181fde33.deb",
+  "schema": 1,
+  "sha256": "ea607e5233ab0aea2af22c0b0dac0c1fbd8d47b612b14b849a4c1c23181fde33",
+  "size": 34164,
+  "source": {
+    "filename_b64": "ZGVicy9BdXRvIFZQTiBDb250cm9sXzAuMy43X2lwaG9uZW9zLWFybTY0ZS5kZWI=",
+    "git_blob": "e1aa1be5f40aa014e52e42771389686306fe9626"
+  }
+}
