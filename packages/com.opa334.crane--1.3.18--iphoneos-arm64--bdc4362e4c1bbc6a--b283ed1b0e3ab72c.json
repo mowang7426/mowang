@@ -1,0 +1,18 @@
+{
+  "id": "com.opa334.crane--1.3.18--iphoneos-arm64--bdc4362e4c1bbc6a--b283ed1b0e3ab72c",
+  "identity": {
+    "architecture": "iphoneos-arm64",
+    "package": "com.opa334.crane",
+    "version": "1.3.18"
+  },
+  "metadata_b64": "UGFja2FnZTogY29tLm9wYTMzNC5jcmFuZQpWZXJzaW9uOiAxLjMuMTgKQXJjaGl0ZWN0dXJlOiBpcGhvbmVvcy1hcm02NApNYWludGFpbmVyOiBvcGEzMzQKSW5zdGFsbGVkLVNpemU6IDMyNjgKRGVwZW5kczogZmlybXdhcmUgKD49IDExLjApLCBtb2JpbGVzdWJzdHJhdGUsIHByZWZlcmVuY2Vsb2FkZXIsIGNvbS5vcGEzMzQuYWx0bGlzdCAoPj0gMS4wLjUpLCBjb20ub3BhMzM0LmxpYnNhbmR5ICg+PSAxLjEuNiksIGNvbS5vcGEzMzQubGlidW5kaXJlY3QgKD49IDEuMS40KSB8IGZpcm13YXJlICg8PCAxNC4wKQpDb25mbGljdHM6IGNvbS5vcGEzMzQuY3JhbmVsaXRlLCBjb20ub3BhMzM0LmNyYW5lMTNsaXRlLCBjb20ub3BhMzM0LmNyYW5lMTMsIGNvbS5ycGdmYXJtLnNsaWNlczMsIGNvbS5zdWJkaW94LnNsaWNlczIsIGNvbS5leHBldGVsZWsuc2xpY2VzCkZpbGVuYW1lOiBkZWJzL0NyYW5lXzEuMy4xOF9pcGhvbmVvcy1hcm02NC5kZWIKU2l6ZTogNjA2OTEyCk1ENXN1bTogZDEwNmNiNDM4YzgwMzNlM2RjYTZkZjhmZjgxY2U5ZDUKU0hBMTogN2RmYmIwOThlMDhjMzQxNTZlY2QzMzc0YzQ0YjkxMmY4MDE0NGM1ZApTSEEyNTY6IGJkYzQzNjJlNGMxYmJjNmE5ZjAxM2VlNjI3NzYyNWY4Yjc2NzE2ZDVhN2E5MjE3NjkyZWM5NzFkMmUzM2YwOWEKU2VjdGlvbjog5bel5YW3CkRlc2NyaXB0aW9uOiBNdWx0aXBsZSBjb250YWluZXJzIGZvciB5b3VyIGFwcGxpY2F0aW9ucyEKQXV0aG9yOiBvcGEzMzQKTmFtZTogQ3JhbmU=",
+  "metadata_sha256": "704aa5f2e9e6c11137058cf239891dffea476c4039039e5947e23c9ac2fb15ca",
+  "object_key": "debs/bdc4362e4c1bbc6a9f013ee6277625f8b76716d5a7a9217692ec971d2e33f09a.deb",
+  "schema": 1,
+  "sha256": "bdc4362e4c1bbc6a9f013ee6277625f8b76716d5a7a9217692ec971d2e33f09a",
+  "size": 606912,
+  "source": {
+    "filename_b64": "ZGVicy9DcmFuZV8xLjMuMThfaXBob25lb3MtYXJtNjQuZGVi",
+    "git_blob": "a1b72a95464096b2a0918f6194a4c1ec97863a56"
+  }
+}
