@@ -1,0 +1,18 @@
+{
+  "id": "com.ntonia.batterycycletime--5.02--iphoneos-arm64--b06193b156b314f2--15c070f4bb9cdc75",
+  "identity": {
+    "architecture": "iphoneos-arm64",
+    "package": "com.ntonia.batterycycletime",
+    "version": "5.02"
+  },
+  "metadata_b64": "UGFja2FnZTogY29tLm50b25pYS5iYXR0ZXJ5Y3ljbGV0aW1lClZlcnNpb246IDUuMDIKQXJjaGl0ZWN0dXJlOiBpcGhvbmVvcy1hcm02NApNYWludGFpbmVyOiBOdG9uaWEKSW5zdGFsbGVkLVNpemU6IDE0NjAKRGVwZW5kczogbW9iaWxlc3Vic3RyYXRlLCBwcmVmZXJlbmNlbG9hZGVyLCBmaXJtd2FyZSAoPj0gMTUuMCksIGNvbS5vcGEzMzQuY2NzdXBwb3J0CkZpbGVuYW1lOiBkZWJzL+eUteaxoOWRqOacn181LjAyX2lwaG9uZW9zLWFybTY0LmRlYgpTaXplOiAzMDMzNzYKTUQ1c3VtOiBmZjgwOWJhOWY2YzVkZTc4OGMzYWMxZTlmNDM1ZWViYwpTSEExOiA2MGNiMzhmODlmNzk1MGI2Y2I2NWMwOGU1NDkwODNiZDA5OTNkYzM2ClNIQTI1NjogYjA2MTkzYjE1NmIzMTRmMjgwNjNmMDVhZWY3MjQzODgyNTFjZWUwNzJhNDc2ZWRkOWU2MTJlMTdhOGRlM2YwNwpTZWN0aW9uOiDlt6XlhbcKRGVzY3JpcHRpb246IOatpOaPkuS7tuS4u+imgeeahOS9nOeUqOaYr+WBnOatouWFheeUteWQjuiusOW9leS6ruWxj+S4juaBr+Wxj+eahOaXtumXtO+8jOS+v+S6juafpeeci+e7reiIquS4jmFwcOiAl+eUteaYr+WQpuacieato+W4uO+8m+aWsOWinuWFheeUteiusOW9leivpuaDhe+8jOiwg+WPlk1pbmlXYXR0c+eahOajgOa1i+aWueazle+8jOWPlue6s+WunueUqOWKn+iDveeugOWMluWGheWuueOAggogLgog5paw5aKe5o6n5Yi25Lit5b+DY2PmqKHlnZfvvIzngrnlh7vkuI7plb/mjInljbPlj6/lsZXnpLrljaHniYfmmL7npLrkuq7lsY8v54aE5bGPL+WQiOiuoeivpuaDhe+8m+e0oOadkOWkqumYs+i9rOWciOWciOWPr+WcqOiuvue9ri3mjqfliLbkuK3lv4Mt55S15rGg5ZGo5pyf5qih5Z2X54K55Ye76L+b5YWl6LCD6IqC6L2s6YCf44CCCiAuCiDntKDmnZDkuI3llpzmrKLlj6/oh6rooYxmaWx6Yei3s+i9rOWIsOaPkuS7tui3r+W+hOabtOaNouiHquW3seeahOe0oOadkOOAggpBdXRob3I6IE50b25pYQpJY29uOiBodHRwczovL2Nkbi5qc2RlbGl2ci5uZXQvZ2gveXRqMjkxMTQ4MjA3LWRlc2lnbi9OdG9uaWEtR2FtZUNhcmRAZTRhOWMyN2ZiZmJiYWNmNmRmYTI0ODMzYjY0YTFiOWUwNDM3NDFjNy9CYXR0ZXJ5Q3ljbGVUaW1lL2ljb24vaWNvbi1zaWxlby5wbmcKTmFtZTog55S15rGg5ZGo5pyf",
+  "metadata_sha256": "f8536e24b7f6583fb9c9e1263fd1280b1cb4b82f4a1ceeeece755ddc43b59616",
+  "object_key": "debs/b06193b156b314f28063f05aef724388251cee072a476edd9e612e17a8de3f07.deb",
+  "schema": 1,
+  "sha256": "b06193b156b314f28063f05aef724388251cee072a476edd9e612e17a8de3f07",
+  "size": 303376,
+  "source": {
+    "filename_b64": "ZGVicy/nlLXmsaDlkajmnJ9fNS4wMl9pcGhvbmVvcy1hcm02NC5kZWI=",
+    "git_blob": "20578629d7bd0eee6b73717b73c6ba0fcc495c76"
+  }
+}

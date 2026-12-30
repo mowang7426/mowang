@@ -1,0 +1,18 @@
+{
+  "id": "com.ntonia.perfectgrabber--3.0--iphoneos-arm64--366d03e7e270b4c4--88f23fd22c35e795",
+  "identity": {
+    "architecture": "iphoneos-arm64",
+    "package": "com.ntonia.perfectgrabber",
+    "version": "3.0"
+  },
+  "metadata_b64": "UGFja2FnZTogY29tLm50b25pYS5wZXJmZWN0Z3JhYmJlcgpWZXJzaW9uOiAzLjAKQXJjaGl0ZWN0dXJlOiBpcGhvbmVvcy1hcm02NApNYWludGFpbmVyOiBOdG9uaWEKSW5zdGFsbGVkLVNpemU6IDEwMzIKRGVwZW5kczogbW9iaWxlc3Vic3RyYXRlLCBwcmVmZXJlbmNlbG9hZGVyLCBmaXJtd2FyZSAoPj0gMTUuMCkKRmlsZW5hbWU6IGRlYnMv5ri45oiP5L6/5o235Y2h54mHXzMuMF9pcGhvbmVvcy1hcm02NC5kZWIKU2l6ZTogMjI4MzU2Ck1ENXN1bTogOGRhZTI1ZTM4YzM2YzJkZWJhM2VlY2JjYjc5Njg2N2MKU0hBMTogODlhYTYwODAyN2I3MDM3MTQ1ZWJlNzEyMzVkZGUwYTVmMTEwYWRhNApTSEEyNTY6IDM2NmQwM2U3ZTI3MGI0YzQzZWJjZmM3NDA4NDU4Njk5ZjAwZDQzZGNhMjQ3ZmZkYmNiZGU3ZmJkYjVlNTUyN2YKU2VjdGlvbjog5bel5YW3CkRlc2NyaXB0aW9uOiDmuLjmiI/nlYzpnaLkuIvmi4npgJrnn6XmoI/mhJ/lj5fpnIfliqjlkbzlh7rljaHniYfvvIzlho3mrKHkuIvmi4nlsZXlvIDmkq3mlL7mjqfliLYKQXV0aG9yOiBOdG9uaWEKSWNvbjogaHR0cHM6Ly9yYXcuZ2l0aHVidXNlcmNvbnRlbnQuY29tL3l0ajI5MTE0ODIwNy1kZXNpZ24vTnRvbmlhLUdhbWVDYXJkL21haW4vaWNvbi9OdG9uaWFHYW1lQ2FyZC5wbmcKTmFtZTog5ri45oiP5L6/5o235Y2h54mH",
+  "metadata_sha256": "8d34525e808e38d9ca9169241ab88e854100f1ae920cdcba5a5805e92adc2589",
+  "object_key": "debs/366d03e7e270b4c43ebcfc7408458699f00d43dca247ffdbcbde7fbdb5e5527f.deb",
+  "schema": 1,
+  "sha256": "366d03e7e270b4c43ebcfc7408458699f00d43dca247ffdbcbde7fbdb5e5527f",
+  "size": 228356,
+  "source": {
+    "filename_b64": "ZGVicy/muLjmiI/kvr/mjbfljaHniYdfMy4wX2lwaG9uZW9zLWFybTY0LmRlYg==",
+    "git_blob": "60538a1f4fb4e8561d4c1e9582f8f8b726044445"
+  }
+}
