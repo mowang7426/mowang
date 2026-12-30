@@ -1,0 +1,18 @@
+{
+  "id": "com.iosdump.shellx--12.0--iphoneos-arm64--43267a0e4c3faba5--6a63bcbb02630ae6",
+  "identity": {
+    "architecture": "iphoneos-arm64",
+    "package": "com.iosdump.shellx",
+    "version": "12.0"
+  },
+  "metadata_b64": "UGFja2FnZTogY29tLmlvc2R1bXAuc2hlbGx4ClZlcnNpb246IDEyLjAKQXJjaGl0ZWN0dXJlOiBpcGhvbmVvcy1hcm02NApNYWludGFpbmVyOiBpb3NkdW1wCkluc3RhbGxlZC1TaXplOiAxMTc4OApEZXBlbmRzOiBtb2JpbGVzdWJzdHJhdGUsIHByZWZlcmVuY2Vsb2FkZXIsIGNvbS5vcGEzMzQuY2NzdXBwb3J0CkNvbmZsaWN0czogY29tLmpvbnRlbGFuZy5zbmFwcGVyMywgYnlnLmlvc2lvcy5uZXQuc25hcHBlcjMsIGNvbS5qb250ZWxhbmcuc25hcHBlciwgY29tLmpvbnRlbGFuZy5zbmFwcGVyMi5wYWNraXgsIHh5ei5jeXB3bi5zbmFwcGVyZnIzMywgY29tLmNyY3RkZC5zYnRyaW0KRmlsZW5hbWU6IGRlYnMvU0hFTExYXzEyLjBfaXBob25lb3MtYXJtNjQuZGViClNpemU6IDMwNTcxNjgKTUQ1c3VtOiA5MzNmYjE4YTY5MjdlNGJiYTMzZTZjNzBhYWUwM2Q3ZApTSEExOiBhNzY1YjJjMDJmYTZkYWQwN2M2NzMxOWNkOGY4ZjY0MjRlYmNlM2RiClNIQTI1NjogNDMyNjdhMGU0YzNmYWJhNWZmYTZkMDYxZDMyMGVjOTZhNTk0YjQwMDc4NjRlZWU4ZWNiMjNhYmMxMGVlZjA3NgpTZWN0aW9uOiBUd2Vha3MKRGVzY3JpcHRpb246IOaUr+aMgeW9leWxjy/miKrlm77lpZflo7PvvIzmsLTljbDku6Xlj4rljLrln5/miKrlm77jgIHplb/miKrlm77jgIFBaemXruetlOOAgeW/q+aNt+aJi+WKv+etie+8jOWFvOWuuWlPUzE0LTE35omA5pyJ6LaK54uxCkF1dGhvcjogaW9zZHVtcApOYW1lOiBTSEVMTFg=",
+  "metadata_sha256": "b829273fb7a7d0e1e3504432fe30e0ff38ce6ef789ac2517808adcac8e75caa0",
+  "object_key": "debs/43267a0e4c3faba5ffa6d061d320ec96a594b4007864eee8ecb23abc10eef076.deb",
+  "schema": 1,
+  "sha256": "43267a0e4c3faba5ffa6d061d320ec96a594b4007864eee8ecb23abc10eef076",
+  "size": 3057168,
+  "source": {
+    "filename_b64": "ZGVicy9TSEVMTFhfMTIuMF9pcGhvbmVvcy1hcm02NC5kZWI=",
+    "git_blob": "c474e5882dae65232537c75dd88bdf0ba4a3617d"
+  }
+}
