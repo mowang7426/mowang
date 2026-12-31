@@ -1,0 +1,18 @@
+{
+  "id": "com.ntonia.airdropdeb2sileo--1.0.0--iphoneos-arm64e--84dadd005bd387a5--5d0a6940876ae60f",
+  "identity": {
+    "architecture": "iphoneos-arm64e",
+    "package": "com.ntonia.airdropdeb2sileo",
+    "version": "1.0.0"
+  },
+  "metadata_b64": "UGFja2FnZTogY29tLm50b25pYS5haXJkcm9wZGViMnNpbGVvClZlcnNpb246IDEuMC4wCkFyY2hpdGVjdHVyZTogaXBob25lb3MtYXJtNjRlCk1haW50YWluZXI6IE50b25pYQpEZXBlbmRzOiBtb2JpbGVzdWJzdHJhdGUsIGZpcm13YXJlICg+PSAxNS4wKSwgZmlybXdhcmUgKDw8IDE3LjQpCkZpbGVuYW1lOiBkZWJzL+malOepuuaKlemAgeWFvOWuuVNpbGVvXzEuMC4wX2lwaG9uZW9zLWFybTY0ZS5kZWIKU2l6ZTogMjQ3MjMwCk1ENXN1bTogMWMxYzM3ZjBkNzkwYTFjMTU2YTAxMjNiZDMyY2QyOTYKU0hBMTogZGM3Y2RhZmQ5NTdlNGE2YTAxN2Y3YTJiMmEzOGYyOGJmZmY5OThlNQpTSEEyNTY6IDg0ZGFkZDAwNWJkMzg3YTViNTc2Y2ZlM2QyYmE1NTE1MGRlODdhZWY1NDFhYWVhMzcwZmRhN2FlNWUzNjc4NGEKU2VjdGlvbjog5bel5YW3CkRlc2NyaXB0aW9uOiDpmpTnqbrmipXpgIFkZWLmlofku7blj6/pgInmi6lzaWxlb+aJk+W8gApBdXRob3I6IE50b25pYQpJY29uOiBodHRwczovL3Jhdy5naXRodWJ1c2VyY29udGVudC5jb20veXRqMjkxMTQ4MjA3LWRlc2lnbi9BaXJEcm9wRGViMlNpbGVvLUphaWxicmVhay9tYWluL2ljb24ucG5nCk5hbWU6IOmalOepuuaKlemAgeWFvOWuuVNpbGVv",
+  "metadata_sha256": "801aa76b49b4d90a06967986ae7160ce58a2b3e6597791e3ffec0d11562eff2b",
+  "object_key": "debs/84dadd005bd387a5b576cfe3d2ba55150de87aef541aaea370fda7ae5e36784a.deb",
+  "schema": 1,
+  "sha256": "84dadd005bd387a5b576cfe3d2ba55150de87aef541aaea370fda7ae5e36784a",
+  "size": 247230,
+  "source": {
+    "filename_b64": "ZGVicy/pmpTnqbrmipXpgIHlhbzlrrlTaWxlb18xLjAuMF9pcGhvbmVvcy1hcm02NGUuZGVi",
+    "git_blob": "3a90154ed4ad4479b29db4aec5e83795941c9e87"
+  }
+}

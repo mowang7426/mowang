@@ -1,0 +1,18 @@
+{
+  "id": "com.ylr.flowvpn--1.0.25--iphoneos-arm64--8d4979f41a781cc2--3ffb497e64bd0021",
+  "identity": {
+    "architecture": "iphoneos-arm64",
+    "package": "com.ylr.flowvpn",
+    "version": "1.0.25"
+  },
+  "metadata_b64": "UGFja2FnZTogY29tLnlsci5mbG93dnBuClZlcnNpb246IDEuMC4yNQpBcmNoaXRlY3R1cmU6IGlwaG9uZW9zLWFybTY0Ck1haW50YWluZXI6IEZsb3dWUE4KSW5zdGFsbGVkLVNpemU6IDYxMgpEZXBlbmRzOiBmaXJtd2FyZSAoPj0gMTUuMCksIGZpcm13YXJlICg8PCAxOC4wKSwgbW9iaWxlc3Vic3RyYXRlLCBwcmVmZXJlbmNlbG9hZGVyLCBjb20ub3BhMzM0LmFsdGxpc3QKQ29uZmxpY3RzOiBjb20ueWxyLmRsb3d2cG4sIGxvY2FsLmZsb3d2cG4ucm9vdGhpZGUsIGNvbS5zbmFpbC5hdXRvdnBuLmdsb2JhbCwgY29tLnNuYWlsLmF1dG92cG4ucm9vdGxlc3MsIGNvbS5zbmFpbC5hdXRvdnBuLnJvb3RoaWRlClJlcGxhY2VzOiBjb20ueWxyLmRsb3d2cG4sIGxvY2FsLmZsb3d2cG4ucm9vdGhpZGUKRmlsZW5hbWU6IGRlYnMvRmxvd1ZQTl8xLjAuMjVfaXBob25lb3MtYXJtNjQuZGViClNpemU6IDc2NTU0Ck1ENXN1bTogMDFhNjJlZDE2ZDRmMTA5MjJjMDU0ZDJkYzkyMGQ0YjgKU0hBMTogMmRjMzc0YWQwOTA3YTRhOGVlNGE0Njg1YjBmMmQ4MTFmNDJkMjc2ZQpTSEEyNTY6IDhkNDk3OWY0MWE3ODFjYzIyYWM5NTgyNDU2NzQzNzFkNTdiMmUyYzM1MTM5MGM3ZjVlMmQ0YjQ0NjJhYjliOWYKU2VjdGlvbjogVHdlYWtzCkRlc2NyaXB0aW9uOiBWUE7oh6rlt7HpgInmi6nlvIDkuI7lhbPvvIzov5nkuKrmiJHmmK/nnJ/niLHkuoYKQXV0aG9yOiB5bHIKTmFtZTogRmxvd1ZQTg==",
+  "metadata_sha256": "0c14bbbd0c46fd45a9226b67cb15138fa08ae856da46cf681c775eda373d3161",
+  "object_key": "debs/8d4979f41a781cc22ac958245674371d57b2e2c351390c7f5e2d4b4462ab9b9f.deb",
+  "schema": 1,
+  "sha256": "8d4979f41a781cc22ac958245674371d57b2e2c351390c7f5e2d4b4462ab9b9f",
+  "size": 76554,
+  "source": {
+    "filename_b64": "ZGVicy9GbG93VlBOXzEuMC4yNV9pcGhvbmVvcy1hcm02NC5kZWI=",
+    "git_blob": "7c57faba0a2d095dd1f92f0f90f154a199fa4c79"
+  }
+}
