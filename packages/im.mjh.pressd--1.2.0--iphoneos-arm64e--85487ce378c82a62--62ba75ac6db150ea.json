@@ -1,0 +1,18 @@
+{
+  "id": "im.mjh.pressd--1.2.0--iphoneos-arm64e--85487ce378c82a62--62ba75ac6db150ea",
+  "identity": {
+    "architecture": "iphoneos-arm64e",
+    "package": "im.mjh.pressd",
+    "version": "1.2.0"
+  },
+  "metadata_b64": "UGFja2FnZTogaW0ubWpoLnByZXNzZApWZXJzaW9uOiAxLjIuMApBcmNoaXRlY3R1cmU6IGlwaG9uZW9zLWFybTY0ZQpNYWludGFpbmVyOiBwcmVzc2QKSW5zdGFsbGVkLVNpemU6IDUzMgpEZXBlbmRzOiBmaXJtd2FyZSAoPj0gMTUuMCksIHByZWZlcmVuY2Vsb2FkZXIsIGVsbGVraXQKRmlsZW5hbWU6IGRlYnMvcHJlc3NkXzEuMi4wX2lwaG9uZW9zLWFybTY0ZS5kZWIKU2l6ZTogMTE5NDcyCk1ENXN1bTogZGUwYzBlNjUyNzQyNTNjNTczZDE3YjdkZjg4MzhlMmUKU0hBMTogZmM5M2ZhOWNiYTRiMzhmODZjNmZlM2I1YzUxYzQzYzQ1ZThmN2ZkYQpTSEEyNTY6IDg1NDg3Y2UzNzhjODJhNjI1Yzk2OGUyNWQyOWY4YmEwN2UzZjE0ZGJlZmRlZDZjYTdmZWQ5MTVkN2JmYTY4MzMKU2VjdGlvbjogVHdlYWtzCkRlc2NyaXB0aW9uOiDlnKjnm7jlhozkuK3miYvliqjljovnvKnop4bpopHkuI7lm77niYfvvIjmlK/mjIHlrp7lhrXnhafniYflkozliqjlm77vvInvvIzmj5DkvpvlpJrmoaPkvZPnp6/pooTkvLDkuI7oh6rlrprkuYnlj4LmlbDjgIIgLyBNYW51YWxseSBjb21wcmVzcyB2aWRlb3MsIHBob3RvcywgTGl2ZSBQaG90b3MsIGFuZCBhbmltYXRlZCBHSUZzIGluIFBob3RvcyB3aXRoIHNpemUgZXN0aW1hdGVzIGFuZCBjdXN0b20gc2V0dGluZ3MuCk5hbWU6IHByZXNzZA==",
+  "metadata_sha256": "871b83c6473c72ca135ea2936b0b3ec128ab6d90951c1adf49c806737d4c9170",
+  "object_key": "debs/85487ce378c82a625c968e25d29f8ba07e3f14dbefded6ca7fed915d7bfa6833.deb",
+  "schema": 1,
+  "sha256": "85487ce378c82a625c968e25d29f8ba07e3f14dbefded6ca7fed915d7bfa6833",
+  "size": 119472,
+  "source": {
+    "filename_b64": "ZGVicy9wcmVzc2RfMS4yLjBfaXBob25lb3MtYXJtNjRlLmRlYg==",
+    "git_blob": "d6ad7f4374e9896fc79068735a2412441c215a09"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "com.sini921.cylinderreborn--1.2.1-1--iphoneos-arm64e--2da08c090fe1ec78--420920db7eb21a65",
+  "identity": {
+    "architecture": "iphoneos-arm64e",
+    "package": "com.sini921.cylinderreborn",
+    "version": "1.2.1-1"
+  },
+  "metadata_b64": "UGFja2FnZTogY29tLnNpbmk5MjEuY3lsaW5kZXJyZWJvcm4KVmVyc2lvbjogMS4yLjEtMQpBcmNoaXRlY3R1cmU6IGlwaG9uZW9zLWFybTY0ZQpNYWludGFpbmVyOiBSeWFuIE5haXIgJiBTSU5JCkluc3RhbGxlZC1TaXplOiAxNzkyCkRlcGVuZHM6IGZpcm13YXJlICg+PSAxNS4wKSwgbW9iaWxlc3Vic3RyYXRlICg+PSAwLjkuNjAxMSksIHByZWZlcmVuY2Vsb2FkZXIKRmlsZW5hbWU6IGRlYnMvQ3lsaW5kZXJSZWJvcm4ocm9vdGhpZGUpLTEuMi4xLTEtaXBob25lb3MtYXJtNjRlLmRlYgpTaXplOiAzMjk0MDQKTUQ1c3VtOiAyYjEzNGI3MmRmMGU3NGVkMmIyZTJkNDM1NjMwYWRkYgpTSEExOiAxNDcyOWY4MWMyMzkxNDM3NWU2NDNkMDEwYTYwMzM5YWMxYjIxNzBmClNIQTI1NjogMmRhMDhjMDkwZmUxZWM3OGExY2MwYzc0YWNjNDYxNTk3ODg3MjBjNmE4NzdjMmIzZjU0ZGYyZjNkYzgzYTE4YgpTZWN0aW9uOiDotorni7Hmj5Lku7YKRGVzY3JpcHRpb246IOacieeCueaEj+aAneeahOahjOmdouWbvuagh+WKqOeUu++8jOWfuuS6juW8gOa6kOS8mOWMlue8luivke+8jOS/ruato+axieWMlu+8jOmAgumFjeaUr+aMgXJvb3RoaWRl44CCCkF1dGhvcjogUnlhbiBOYWlyICYgU0lOSQpJY29uOiBodHRwczovL3Npbmk5MjEuZ2l0aHViLmlvL3JlcG8vc2lsZW9kZXBpY3Rpb24vaWNvbi9jeWxpbmRlcnJlYm9ybi5wbmcKTmFtZTogQ3lsaW5kZXJSZWJvcm4ocm9vdGhpZGUpClNpbGVvZGVwaWN0aW9uOiBodHRwczovL3Npbmk5MjEuZ2l0aHViLmlvL3JlcG8vc2lsZW9kZXBpY3Rpb24vY3lsaW5kZXJyZWJvcm4vanMuanNvbg==",
+  "metadata_sha256": "5e1518ac3b68dd26f9d1badbbb45e3721ed692eb1882a18ff2b4cb3608fd54a1",
+  "object_key": "debs/2da08c090fe1ec78a1cc0c74acc46159788720c6a877c2b3f54df2f3dc83a18b.deb",
+  "schema": 1,
+  "sha256": "2da08c090fe1ec78a1cc0c74acc46159788720c6a877c2b3f54df2f3dc83a18b",
+  "size": 329404,
+  "source": {
+    "filename_b64": "ZGVicy9DeWxpbmRlclJlYm9ybihyb290aGlkZSktMS4yLjEtMS1pcGhvbmVvcy1hcm02NGUuZGVi",
+    "git_blob": "e573defadd9e98e9f27b5ffb42f720c8245c9f6e"
+  }
+}
