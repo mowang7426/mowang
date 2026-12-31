@@ -1,0 +1,18 @@
+{
+  "id": "com.crctdd.hideisland--0.0.3--iphoneos-arm64e--80ba3f50e98d2a60--3cd6bfe72d63b2c9",
+  "identity": {
+    "architecture": "iphoneos-arm64e",
+    "package": "com.crctdd.hideisland",
+    "version": "0.0.3"
+  },
+  "metadata_b64": "UGFja2FnZTogY29tLmNyY3RkZC5oaWRlaXNsYW5kClZlcnNpb246IDAuMC4zCkFyY2hpdGVjdHVyZTogaXBob25lb3MtYXJtNjRlCk1haW50YWluZXI6IGNyY3RkZApJbnN0YWxsZWQtU2l6ZTogODc2CkRlcGVuZHM6IGZpcm13YXJlICg+PSAxNi4wKSwgbW9iaWxlc3Vic3RyYXRlLCBwcmVmZXJlbmNlbG9hZGVyLCBjb20ub3BhMzM0LmFsdGxpc3QgKD49IDEuMC4xMSksIGZpcm13YXJlICg8PSAxNy40LjApCkZpbGVuYW1lOiBkZWJzL0hpZGVJc2xhbmRfMC4wLjNfaXBob25lb3MtYXJtNjRlLmRlYgpTaXplOiAxNDg1ODgKTUQ1c3VtOiBlMTgxY2U2NDcwNDc1ZmFlMWY0OTYwZTJiNzcyZjY1NApTSEExOiBlNmE4ZDhmODNkNTNhZmMzOWE3OTk2MGEwMzBmOWE5M2E0MDVkNTA1ClNIQTI1NjogODBiYTNmNTBlOThkMmE2MDM2MTJkYmU4YzI4YWRhZWMzMjY5M2UzZDRlNmY2MTg3MWIxNmQxNTZmYTU3MThhMApTZWN0aW9uOiBUd2Vha3MKRGVzY3JpcHRpb246IOemgeatouS4iuWym+OAgijmlK/mjIFpT1MgMTYtMTcpClRhZzogc3VwcG9ydHM6OnJvb3RoaWRlCkF1dGhvcjogY3JjdGRkCkljb246IGh0dHBzOi8vcmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbS9jcmN0ZGQvaWNvbngvcmVmcy9oZWFkcy9tYWluL3R3ZWFrLWljb24vaGlkZWlzbGFuZC5wbmcKTmFtZTogSGlkZUlzbGFuZA==",
+  "metadata_sha256": "55fe42ef6202b0298c2b9c79b71002d70a4853bf4e6ac6dcc3775bcac0800ae4",
+  "object_key": "debs/80ba3f50e98d2a603612dbe8c28adaec32693e3d4e6f61871b16d156fa5718a0.deb",
+  "schema": 1,
+  "sha256": "80ba3f50e98d2a603612dbe8c28adaec32693e3d4e6f61871b16d156fa5718a0",
+  "size": 148588,
+  "source": {
+    "filename_b64": "ZGVicy9IaWRlSXNsYW5kXzAuMC4zX2lwaG9uZW9zLWFybTY0ZS5kZWI=",
+    "git_blob": "f69a9c5ce704787064ed9b472a9aa3ce8e2a05c1"
+  }
+}
