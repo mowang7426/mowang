@@ -8145,6 +8145,15 @@
         "git_blob": "35a4c7e892fa4aa381bf708dc5a6caf576e23311"
       }
     },
+    "685f273b2e6000edd1ab49898c253c7395e791f783a436efce3461008b9c74eb": {
+      "record": "dev.px86.encore-lite--0.6.12--iphoneos-arm64e--852f62665a6a1f8f--685f273b2e6000ed.json",
+      "sha256": "852f62665a6a1f8f345d1735f10773f17edc360c3231dbcfdcb293b5f87afd8d",
+      "size": 10982208,
+      "source": {
+        "filename_b64": "ZGVicy9FbmNvcmUgTGl0ZV8wLjYuMTJfaXBob25lb3MtYXJtNjRlLmRlYg==",
+        "git_blob": "20caa338f12aa86b2af230364d94f3d73c1ca8af"
+      }
+    },
     "687d00e744375eeaa0bde719d54afc1de8a3c29717951ef13b7b39f7ac65c35e": {
       "record": "com.quicklaunch.tweak--0.1.44--iphoneos-arm64e--f99fb5ccfb2ce243--687d00e744375eea.json",
       "sha256": "f99fb5ccfb2ce243c42e678abfab42f7c546164a4bdc9c98f1063badc1167163",
@@ -17332,6 +17341,15 @@
       "source": {
         "filename_b64": "ZGVicy9UYXBsb29tLTEuMi1pcGhvbmVvcy1hcm02NC5kZWI=",
         "git_blob": "35f9e5b74c2632d2bda64f3881c59d9ab9727cfd"
+      }
+    },
+    "e5ffa89c630ebf12ed3123dae663e35469c4effd216c574603f92914cf381a60": {
+      "record": "dev.px86.encore-lite--0.6.12--iphoneos-arm64--cdc58cfb6a85360e--e5ffa89c630ebf12.json",
+      "sha256": "cdc58cfb6a85360e5222405ed895deaa1094994d00fadd22404475c8f390961f",
+      "size": 10978316,
+      "source": {
+        "filename_b64": "ZGVicy9FbmNvcmUgTGl0ZV8wLjYuMTJfaXBob25lb3MtYXJtNjQuZGVi",
+        "git_blob": "5ac7d1b0c1407fdf5bf83e09b86828d18983f9d0"
       }
     },
     "e608993c0dcaa6cea84a50eab555221e2612ce98b6659a80a0ab4bdfba4591fe": {
