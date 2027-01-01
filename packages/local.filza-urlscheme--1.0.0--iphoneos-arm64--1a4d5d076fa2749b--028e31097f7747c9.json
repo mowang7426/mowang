@@ -1,0 +1,18 @@
+{
+  "id": "local.filza-urlscheme--1.0.0--iphoneos-arm64--1a4d5d076fa2749b--028e31097f7747c9",
+  "identity": {
+    "architecture": "iphoneos-arm64",
+    "package": "local.filza-urlscheme",
+    "version": "1.0.0"
+  },
+  "metadata_b64": "UGFja2FnZTogbG9jYWwuZmlsemEtdXJsc2NoZW1lClZlcnNpb246IDEuMC4wCkFyY2hpdGVjdHVyZTogaXBob25lb3MtYXJtNjQKTWFpbnRhaW5lcjogTG9jYWwgQnVpbGQgPGxvY2FsQGxvY2FsaG9zdD4KRGVwZW5kczogZmlybXdhcmUgKD49IDE1LjApLCB1aWtpdHRvb2xzIHwgdWljYWNoZQpGaWxlbmFtZTogZGVicy9sb2NhbC5maWx6YS11cmxzY2hlbWVfMS4wLjBfaXBob25lb3MtYXJtNjQuZGViClNpemU6IDc5MzAKTUQ1c3VtOiA5ZjM5MzA0M2I1YWY1ZWZhOTViMjllNTYxYmM0M2Y5NQpTSEExOiAyMzgyZjQ5Njg0ZTc2Y2E0ZDU5OTE3ZGVlMjZlZjc1NjAzODhkNzk2ClNIQTI1NjogMWE0ZDVkMDc2ZmEyNzQ5YmY5YTdlNTI2NWZhYmI3OTc5NjQ1YzEyMDRlM2I3MDgwNDY5NGVkZTAyNTYyNzQzOApTZWN0aW9uOiBVdGlsaXRpZXMKRGVzY3JpcHRpb246IFJlZ2lzdGVyIGZpbHphOi8vIGZvciB0aGUgaW5zdGFsbGVkIEZpbHphIEZpbGUgTWFuYWdlci4KIFJlcXVpcmVzIEZpbHphIGluIHRoZSBzdGFuZGFyZCBBcHBsaWNhdGlvbnMgZGlyZWN0b3J5LgpOYW1lOiBGaWx6YSBVUkwgU2NoZW1l",
+  "metadata_sha256": "e32bd5d4d2a3c1b5629e9a31efd9ab29c2d535e0d846c4c2c3c313d85a9986ae",
+  "object_key": "debs/1a4d5d076fa2749bf9a7e5265fabb7979645c1204e3b70804694ede025627438.deb",
+  "schema": 1,
+  "sha256": "1a4d5d076fa2749bf9a7e5265fabb7979645c1204e3b70804694ede025627438",
+  "size": 7930,
+  "source": {
+    "filename_b64": "ZGVicy9sb2NhbC5maWx6YS11cmxzY2hlbWVfMS4wLjBfaXBob25lb3MtYXJtNjQuZGVi",
+    "git_blob": "8f63f8a574a514d3aee4168cefa98893717010b3"
+  }
+}
