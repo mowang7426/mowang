@@ -1,0 +1,18 @@
+{
+  "id": "com.ntonia.scrollshotcc--2.1--iphoneos-arm64--b8cd84f9e6809b89--8c379fa20ea0fc20",
+  "identity": {
+    "architecture": "iphoneos-arm64",
+    "package": "com.ntonia.scrollshotcc",
+    "version": "2.1"
+  },
+  "metadata_b64": "UGFja2FnZTogY29tLm50b25pYS5zY3JvbGxzaG90Y2MKVmVyc2lvbjogMi4xCkFyY2hpdGVjdHVyZTogaXBob25lb3MtYXJtNjQKTWFpbnRhaW5lcjogTnRvbmlhCkluc3RhbGxlZC1TaXplOiAyODkyCkRlcGVuZHM6IG1vYmlsZXN1YnN0cmF0ZSwgY29tLm9wYTMzNC5jY3N1cHBvcnQsIGZpcm13YXJlICg+PSAxNS4wKQpGaWxlbmFtZTogZGVicy/mu5rliqjplb/miKrlm75fMi4xX2lwaG9uZW9zLWFybTY0LmRlYgpTaXplOiA3NzU4NTgKTUQ1c3VtOiAzNGU5NWE0YWEzNGM4OGRiYTI4ZWQzNDAzOGM0MDUzNApTSEExOiA4ZWZlY2FmOTY4ZTFlYzlmZGI3NGUzOTZhNmI3YzRjM2E1MTIwZDdkClNIQTI1NjogYjhjZDg0ZjllNjgwOWI4OWZiNmIxMWExMGE0ODNhMjIyMGNhMjY3ZGU3ZWI2ZDI2YTliMmE5ZDM3NTM1NDBiOQpTZWN0aW9uOiDlt6XlhbcKRGVzY3JpcHRpb246IOWQr+WKqOaWueW8j++8mlVSTOmTvuaOpeOAgeaOp+WItuS4reW/g+aooeWdl+OAgeWunuS9k+aMiemUru+8jOeCueWHu+mihOiniOi/m+WFpee8lui+keeVjOmdou+8jOaUr+aMgeiHquWumuS5ieiwg+iKgumVv+aIquWbvuWMuuWfn+OAggpBdXRob3I6IE50b25pYQpJY29uOiBodHRwczovL3Jhdy5naXRodWJ1c2VyY29udGVudC5jb20veXRqMjkxMTQ4MjA3LWRlc2lnbi9jaGFuZ2ppZXR1LUNDL21haW4vaWNvbnMvU2Nyb2xsc2hvdENDLUYucG5nCk5hbWU6IOa7muWKqOmVv+aIquWbvg==",
+  "metadata_sha256": "523cc16b9700d395f5f72f0e0d7400e9f6e6ba1c6ad519a1a89713945db817c2",
+  "object_key": "debs/b8cd84f9e6809b89fb6b11a10a483a2220ca267de7eb6d26a9b2a9d3753540b9.deb",
+  "schema": 1,
+  "sha256": "b8cd84f9e6809b89fb6b11a10a483a2220ca267de7eb6d26a9b2a9d3753540b9",
+  "size": 775858,
+  "source": {
+    "filename_b64": "ZGVicy/mu5rliqjplb/miKrlm75fMi4xX2lwaG9uZW9zLWFybTY0LmRlYg==",
+    "git_blob": "2deb6bbdc12ec20d993992ca1ac4b7260e619602"
+  }
+}
