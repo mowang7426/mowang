@@ -1,0 +1,18 @@
+{
+  "id": "com.crctdd.springflow--0.0.1--iphoneos-arm64--6c7dca13b2756b75--5f8b2f2195fd70a1",
+  "identity": {
+    "architecture": "iphoneos-arm64",
+    "package": "com.crctdd.springflow",
+    "version": "0.0.1"
+  },
+  "metadata_b64": "UGFja2FnZTogY29tLmNyY3RkZC5zcHJpbmdmbG93ClZlcnNpb246IDAuMC4xCkFyY2hpdGVjdHVyZTogaXBob25lb3MtYXJtNjQKTWFpbnRhaW5lcjogY3JjdGRkCkluc3RhbGxlZC1TaXplOiAxNzIKRGVwZW5kczogZmlybXdhcmUgKD49IDE1LjApLCBmaXJtd2FyZSAoPDwgMTguMCksIG1vYmlsZXN1YnN0cmF0ZQpGaWxlbmFtZTogZGVicy9TcHJpbmdGbG93XzAuMC4xX2lwaG9uZW9zLWFybTY0LmRlYgpTaXplOiA3ODk4Ck1ENXN1bTogMmUzYzZjNjQzODgxNjQwMmMyNGUwZTAzOGJkM2I4ZTkKU0hBMTogOTk0MjU4NThlYjVkOWRmMWFkYjE1YmM2MmIzMGNhZmUwZDU1NWVmZQpTSEEyNTY6IDZjN2RjYTEzYjI3NTZiNzU1YjFlZGVkNWM5ZjQ2YTliNGFjMmE1ZjhhYTJiY2VhYzQ2Y2Y4MzliMmY3Nzg1OWQKU2VjdGlvbjogVHdlYWtzCkRlc2NyaXB0aW9uOiDkvJjljJbmiZPlvIDlupTnlKggLyDov5Tlm57moYzpnaLnmoTov4fmuKHliqjnlLvvvJvml6Dorr7nva7pobnjgIIo5pSv5oyBaU9TIDE1LTE3KQpBdXRob3I6IGNyY3RkZApOYW1lOiBTcHJpbmdGbG93",
+  "metadata_sha256": "7e84103667d3d1bba737b65597afa05f6e9674466426c8dc306692550f309d05",
+  "object_key": "debs/6c7dca13b2756b755b1eded5c9f46a9b4ac2a5f8aa2bceac46cf839b2f77859d.deb",
+  "schema": 1,
+  "sha256": "6c7dca13b2756b755b1eded5c9f46a9b4ac2a5f8aa2bceac46cf839b2f77859d",
+  "size": 7898,
+  "source": {
+    "filename_b64": "ZGVicy9TcHJpbmdGbG93XzAuMC4xX2lwaG9uZW9zLWFybTY0LmRlYg==",
+    "git_blob": "179444165d04dc557ee4b38e8c1077e26f454600"
+  }
+}

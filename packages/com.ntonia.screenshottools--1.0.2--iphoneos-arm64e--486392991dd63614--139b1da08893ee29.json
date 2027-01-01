@@ -1,0 +1,18 @@
+{
+  "id": "com.ntonia.screenshottools--1.0.2--iphoneos-arm64e--486392991dd63614--139b1da08893ee29",
+  "identity": {
+    "architecture": "iphoneos-arm64e",
+    "package": "com.ntonia.screenshottools",
+    "version": "1.0.2"
+  },
+  "metadata_b64": "UGFja2FnZTogY29tLm50b25pYS5zY3JlZW5zaG90dG9vbHMKVmVyc2lvbjogMS4wLjIKQXJjaGl0ZWN0dXJlOiBpcGhvbmVvcy1hcm02NGUKTWFpbnRhaW5lcjogTnRvbmlhCkluc3RhbGxlZC1TaXplOiA4OTUyCkRlcGVuZHM6IG1vYmlsZXN1YnN0cmF0ZSwgcHJlZmVyZW5jZWxvYWRlciwgZmlybXdhcmUgKD49IDE1LjApLCBmaXJtd2FyZSAoPDwgMTcuNCkKQ29uZmxpY3RzOiBjb20ubmV0c2thby5zY3JlZW5zaG90dG9vbHMKUmVwbGFjZXM6IGNvbS5uZXRza2FvLnNjcmVlbnNob3R0b29scwpGaWxlbmFtZTogZGVicy9TY3JlZW5zaG90VG9vbHNfMS4wLjJfaXBob25lb3MtYXJtNjRlLmRlYgpTaXplOiA0OTI3MTI2Ck1ENXN1bTogMTgwNmE2ZWUzNzRhMWJjODg0NWJlMTJiMGZkYTljYWQKU0hBMTogMjE1NmExODc2NmI5YzY4ZmJmZWYxYjc2ZGI1YzlkZTAyOTUwZjQ1YQpTSEEyNTY6IDQ4NjM5Mjk5MWRkNjM2MTRmNDRlYmNiN2RlM2Y1YzYzOWIwMmI2ZDc3Y2QxNzUzY2U2NjM3NTU5NGFlMjE5MjcKU2VjdGlvbjog5bel5YW3CkRlc2NyaXB0aW9uOiDmiKrlm77lt6XlhbfmtYvor5XniYgKQXV0aG9yOiBOdG9uaWEKSWNvbjogaHR0cHM6Ly9yYXcuZ2l0aHVidXNlcmNvbnRlbnQuY29tL3l0ajI5MTE0ODIwNy1kZXNpZ24vU2NyZWVuc2hvdFRvb2xzL3N0LTEuMC9TY3JlZW5zaG90VG9vbHMvaWNvbi5wbmcKTmFtZTogU2NyZWVuc2hvdFRvb2xzClNpbGVvZGVwaWN0aW9uOiBodHRwczovL3Jhdy5naXRodWJ1c2VyY29udGVudC5jb20veXRqMjkxMTQ4MjA3LWRlc2lnbi9TY3JlZW5zaG90VG9vbHMvc3QtMS4wL1NjcmVlbnNob3RUb29scy9kZXBpY3Rpb24uanNvbg==",
+  "metadata_sha256": "c430afb0e16107440b2829236c54d30c59c1b5458349d7a78cc74f4e36fedb65",
+  "object_key": "debs/486392991dd63614f44ebcb7de3f5c639b02b6d77cd1753ce66375594ae21927.deb",
+  "schema": 1,
+  "sha256": "486392991dd63614f44ebcb7de3f5c639b02b6d77cd1753ce66375594ae21927",
+  "size": 4927126,
+  "source": {
+    "filename_b64": "ZGVicy9TY3JlZW5zaG90VG9vbHNfMS4wLjJfaXBob25lb3MtYXJtNjRlLmRlYg==",
+    "git_blob": "dde838fac0247462294f49b893d401b7b3cea031"
+  }
+}

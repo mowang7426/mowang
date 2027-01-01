@@ -1,0 +1,18 @@
+{
+  "id": "com.crctdd.hideisland--1.0.0--iphoneos-arm64e--c5bf0204e68c5778--4a4f6d1a5eaf39ad",
+  "identity": {
+    "architecture": "iphoneos-arm64e",
+    "package": "com.crctdd.hideisland",
+    "version": "1.0.0"
+  },
+  "metadata_b64": "UGFja2FnZTogY29tLmNyY3RkZC5oaWRlaXNsYW5kClZlcnNpb246IDEuMC4wCkFyY2hpdGVjdHVyZTogaXBob25lb3MtYXJtNjRlCk1haW50YWluZXI6IGNyY3RkZApJbnN0YWxsZWQtU2l6ZTogMTAwOApEZXBlbmRzOiBmaXJtd2FyZSAoPj0gMTYuMCksIG1vYmlsZXN1YnN0cmF0ZSwgcHJlZmVyZW5jZWxvYWRlciwgY29tLm9wYTMzNC5hbHRsaXN0ICg+PSAxLjAuMTEpLCBmaXJtd2FyZSAoPD0gMTcuNC4wKQpDb25mbGljdHM6IGNvbS5jcmN0ZGQuZGlzYWJsZWR5bmFtaWNpc2xhbmQsIGNvbS5uYXRoYW4uZHluYW1pY25vdGxhbmQsIGNvbS5uYXRoYW4uZHluYW1pY2hpZGVyZWNvcmRsYW5kLCBjb20ucm9vdC5ub2ljaXNsYW5kCkZpbGVuYW1lOiBkZWJzL0hpZGVJc2xhbmRfMS4wLjBfaXBob25lb3MtYXJtNjRlLmRlYgpTaXplOiAxODc3OTQKTUQ1c3VtOiBjYjE2YzNkOTFkNDllM2Y2NTkzMzNiMTRlNTRhMWZiMQpTSEExOiA1YzE0OTRkYmUwZDk3ZTAyOGYzOGIxMTkyODMwODM3Zjg2OTlmYzAyClNIQTI1NjogYzViZjAyMDRlNjhjNTc3ODE5NWZlMTNjNGNkYTQyNjcxYWUyMDQ5MDUwODNiNmNjNDMxOGU0ODk5YWRlMGEwZQpTZWN0aW9uOiBUd2Vha3MKRGVzY3JpcHRpb246IOemgeatouS4iuWymyAvIOS8mOWMlueBteWKqOWym+WKqOeUu+OAgijmlK/mjIFpT1MgMTYtMTcpClRhZzogc3VwcG9ydHM6OnJvb3RoaWRlCkF1dGhvcjogY3JjdGRkCkljb246IGh0dHBzOi8vcmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbS9jcmN0ZGQvaWNvbngvcmVmcy9oZWFkcy9tYWluL3R3ZWFrLWljb24vaGlkZWlzbGFuZC5wbmcKTmFtZTogSGlkZUlzbGFuZA==",
+  "metadata_sha256": "7b92bf6b86bcd9d956466b5d2d06b0d5142b6dd7d031245428a6beb19f6ac5c8",
+  "object_key": "debs/c5bf0204e68c5778195fe13c4cda42671ae204905083b6cc4318e4899ade0a0e.deb",
+  "schema": 1,
+  "sha256": "c5bf0204e68c5778195fe13c4cda42671ae204905083b6cc4318e4899ade0a0e",
+  "size": 187794,
+  "source": {
+    "filename_b64": "ZGVicy9IaWRlSXNsYW5kXzEuMC4wX2lwaG9uZW9zLWFybTY0ZS5kZWI=",
+    "git_blob": "f55b9ac541a5236beadbe58c056ef8ce48fe5f68"
+  }
+}
