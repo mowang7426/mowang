@@ -1,0 +1,18 @@
+{
+  "id": "com.simon.musiclizi--1.1.8--iphoneos-arm64e--afde49cbdfd302be--4be54c633d0b439c",
+  "identity": {
+    "architecture": "iphoneos-arm64e",
+    "package": "com.simon.musiclizi",
+    "version": "1.1.8"
+  },
+  "metadata_b64": "UGFja2FnZTogY29tLnNpbW9uLm11c2ljbGl6aQpWZXJzaW9uOiAxLjEuOApBcmNoaXRlY3R1cmU6IGlwaG9uZW9zLWFybTY0ZQpNYWludGFpbmVyOiBTaW1vbgpJbnN0YWxsZWQtU2l6ZTogMzk2ClByZS1EZXBlbmRzOiByb290bGVzcy1jb21wYXQoPj0gMC45KQpEZXBlbmRzOiBtb2JpbGVzdWJzdHJhdGUKRmlsZW5hbWU6IGRlYnMv57KS5a2Q5Yqo55S7LTEuMS44LWlwaG9uZW9zLWFybTY0ZS5kZWIKU2l6ZTogMjM0MzYKTUQ1c3VtOiBjMTM2YmExMTVhNDAwZmY5OGEyOTU3NDk0ZjBkYjk1YQpTSEExOiAzNjY4YTAwNDY4MjU1OTYzNWI0Yjk4NmQ0NzFlNjc0OTA5M2M4MTg1ClNIQTI1NjogYWZkZTQ5Y2JkZmQzMDJiZWMzMGZhZTI4NDQ4OTY2Y2UxMzgwYTNjZGY3M2Q5M2I2ZDk5NGJhODQzMWVhYTJkMApTZWN0aW9uOiBUd2Vha3MKRGVzY3JpcHRpb246IOeUqOS6jueBteWKqOWym+eykuWtkOWKqOeUuwpBdXRob3I6IFNpbW9uCkljb246IGh0dHBzOi8vYXhzNjYuZ2l0aHViLmlvL3Byby9pY29uL211c2ljbGl6aS5wbmcKTmFtZTog57KS5a2Q5Yqo55S7",
+  "metadata_sha256": "9d0a3a494709103bae1f11a2e1990018ea7c290e327bedda01bc1dcf1156ccb7",
+  "object_key": "debs/afde49cbdfd302bec30fae28448966ce1380a3cdf73d93b6d994ba8431eaa2d0.deb",
+  "schema": 1,
+  "sha256": "afde49cbdfd302bec30fae28448966ce1380a3cdf73d93b6d994ba8431eaa2d0",
+  "size": 23436,
+  "source": {
+    "filename_b64": "ZGVicy/nspLlrZDliqjnlLstMS4xLjgtaXBob25lb3MtYXJtNjRlLmRlYg==",
+    "git_blob": "45369d7504f1d6e610638cd8490203a4dd15932d"
+  }
+}

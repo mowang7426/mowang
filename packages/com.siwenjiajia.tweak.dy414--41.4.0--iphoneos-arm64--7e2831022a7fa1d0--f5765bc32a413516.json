@@ -1,0 +1,18 @@
+{
+  "id": "com.siwenjiajia.tweak.dy414--41.4.0--iphoneos-arm64--7e2831022a7fa1d0--f5765bc32a413516",
+  "identity": {
+    "architecture": "iphoneos-arm64",
+    "package": "com.siwenjiajia.tweak.dy414",
+    "version": "41.4.0"
+  },
+  "metadata_b64": "UGFja2FnZTogY29tLnNpd2VuamlhamlhLnR3ZWFrLmR5NDE0ClZlcnNpb246IDQxLjQuMApBcmNoaXRlY3R1cmU6IGlwaG9uZW9zLWFybTY0Ck1haW50YWluZXI6IHNpd2VuamlhamlhCkluc3RhbGxlZC1TaXplOiAxOTUzMgpEZXBlbmRzOiBmaXJtd2FyZSAoPj0gMTQuMCksIG1vYmlsZXN1YnN0cmF0ZSB8IG9yZy5jb29sc3Rhci5saWJob29rZXIgfCBlbGxla2l0CkZpbGVuYW1lOiBkZWJzL+aKlumfs+S8mOWMll80MS40LjBfaXBob25lb3MtYXJtNjQuZGViClNpemU6IDY3Mjg5MjAKTUQ1c3VtOiA3YjNjMzhiMjA0NDcwNTAxYjhjYjgxNTZhZTgwYTkwMwpTSEExOiAwY2Q5MWE2MjJlNzI1MTQ2OGIxOTY4MDc1MGQ0MTMxYWVjZDJjN2M0ClNIQTI1NjogN2UyODMxMDIyYTdmYTFkMDA3ZGMyNWZiZTFlMTU2ZWUyN2QwNjk1NGJjMzNjOGM4OGY2ODA2Yzg1Yjk1NDc1ZApTZWN0aW9uOiBUd2Vha3MKRGVzY3JpcHRpb246IOaKlumfs+S8mOWMluaPkuS7tgpBdXRob3I6IHNpd2VuamlhamlhCkljb246IGh0dHBzOi8vaHVheXVhcmMuZ2l0aHViLmlvL2ljb24vZG91eWluLmpwZwpOYW1lOiDmipbpn7PkvJjljJY=",
+  "metadata_sha256": "e60c2989fefbb2d5cf2b7132685e64d63dfce7c9f0a470355610957ec5dbcb5a",
+  "object_key": "debs/7e2831022a7fa1d007dc25fbe1e156ee27d06954bc33c8c88f6806c85b95475d.deb",
+  "schema": 1,
+  "sha256": "7e2831022a7fa1d007dc25fbe1e156ee27d06954bc33c8c88f6806c85b95475d",
+  "size": 6728920,
+  "source": {
+    "filename_b64": "ZGVicy/mipbpn7PkvJjljJZfNDEuNC4wX2lwaG9uZW9zLWFybTY0LmRlYg==",
+    "git_blob": "028e5d04ac3762a8c63316eaabdcf762dc0686b8"
+  }
+}

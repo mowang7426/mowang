@@ -1,0 +1,18 @@
+{
+  "id": "com.simon.dynamicislandanimation--2.4--iphoneos-arm64e--d5fd6bcbb6fd7377--9d9a132e4381364d",
+  "identity": {
+    "architecture": "iphoneos-arm64e",
+    "package": "com.simon.dynamicislandanimation",
+    "version": "2.4"
+  },
+  "metadata_b64": "UGFja2FnZTogY29tLnNpbW9uLmR5bmFtaWNpc2xhbmRhbmltYXRpb24KVmVyc2lvbjogMi40CkFyY2hpdGVjdHVyZTogaXBob25lb3MtYXJtNjRlCk1haW50YWluZXI6IFNpbW9uCkluc3RhbGxlZC1TaXplOiA1NjAKUHJlLURlcGVuZHM6IHJvb3RsZXNzLWNvbXBhdCg+PSAwLjkpCkRlcGVuZHM6IG1vYmlsZXN1YnN0cmF0ZQpGaWxlbmFtZTogZGVicy/ngbXliqjlspvot7PoiJ7liqjnlLtQTFVTLTIuNC1pcGhvbmVvcy1hcm02NGUuZGViClNpemU6IDc4OTc2Ck1ENXN1bTogOTU0MTJjNjRiYzA2NmQyZWY5YjZhMTJlZTc4NWQ1NzkKU0hBMTogMmM1ZjhmYTAyMjBlMzZiNWFlZDIwMDQ3MzMyNDkxOWQ3ZGI4MjQzMwpTSEEyNTY6IGQ1ZmQ2YmNiYjZmZDczNzdkODc0OTFjYmViNjk3NDYzNjg1NDEzNTdiNjlmMDc4MmMxODM0MDEyZjAyNWU1ZWIKU2VjdGlvbjogVHdlYWtzCkRlc2NyaXB0aW9uOiDnlKjkuo7ngbXliqjlspvkuJPovpHlj4rlsY/luZXlvZXliLbliqjmgIHot7PoiJ7liqjnlLvmlbTlkIgg5peg6ZyA5oyC6L295LiN5YaN5Y2R5b6u77yBCkF1dGhvcjogU2ltb24KSWNvbjogaHR0cHM6Ly9heHM2Ni5naXRodWIuaW8vcHJvL2ljb24vZHluYW1pY2lzbGFuZGFuaW1hdGlvbi5wbmcKTmFtZTog54G15Yqo5bKb6Lez6Iie5Yqo55S7UExVUw==",
+  "metadata_sha256": "1cb890b98ab0b3d06f5d48bee448b26b9a217adf80faa6760e8d21723dd4565f",
+  "object_key": "debs/d5fd6bcbb6fd7377d87491cbeb69746368541357b69f0782c1834012f025e5eb.deb",
+  "schema": 1,
+  "sha256": "d5fd6bcbb6fd7377d87491cbeb69746368541357b69f0782c1834012f025e5eb",
+  "size": 78976,
+  "source": {
+    "filename_b64": "ZGVicy/ngbXliqjlspvot7PoiJ7liqjnlLtQTFVTLTIuNC1pcGhvbmVvcy1hcm02NGUuZGVi",
+    "git_blob": "ead610b3a434cd023fcba46e09db2d15647fcd0d"
+  }
+}

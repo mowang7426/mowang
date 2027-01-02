@@ -1,0 +1,18 @@
+{
+  "id": "com.sunshinesong.recorder-bubble--0.0.1--iphoneos-arm64--eed513c1ac4079bd--ab7f8e901371e605",
+  "identity": {
+    "architecture": "iphoneos-arm64",
+    "package": "com.sunshinesong.recorder-bubble",
+    "version": "0.0.1"
+  },
+  "metadata_b64": "UGFja2FnZTogY29tLnN1bnNoaW5lc29uZy5yZWNvcmRlci1idWJibGUKVmVyc2lvbjogMC4wLjEKQXJjaGl0ZWN0dXJlOiBpcGhvbmVvcy1hcm02NApNYWludGFpbmVyOiBzdW5zaGluZXNvbmcKSW5zdGFsbGVkLVNpemU6IDMwNApEZXBlbmRzOiBkZXYudGhlb3Mub3Jpb24gKD49IDEuMC4wKSwgZmlybXdhcmUgKD49IDEyLjIpCkZpbGVuYW1lOiBkZWJzL+W9leWxj+iKseeToy0wLjAuMS1pcGhvbmVvcy1hcm02NC5kZWIKU2l6ZTogNDE3OTIKTUQ1c3VtOiBmM2JlNTE0MGRiYzBmYzcxMWZjZTBlODUwMGQ3YTE2MwpTSEExOiA3ZjU2NGNlMTIyM2NjNDBmNjM2YWM3MTlkZGM4ZmQ5M2NhNzRhOWU3ClNIQTI1NjogZWVkNTEzYzFhYzQwNzliZDBiYzAxZTY1NmRlNjlhOGVjNjJiOGQzYmNmMzMwZDIxZjEwODc0NzA2ZGRmYTU5MApTZWN0aW9uOiBUd2Vha3MKRGVzY3JpcHRpb246IOaXoOiuvue9rumhue+8jOW9k+W9leWItuWxj+W5leaXtu+8jOaYvuekuuS4gOS4quiKseeTo+aCrOa1rueQg+aMh+ekuuWZqOOAggpBdXRob3I6IHN1bnNoaW5lc29uZwpJY29uOiBodHRwczovL2F4czY2LmdpdGh1Yi5pby9wcm8vaWNvbi9odWFiYW4ucG5nCk5hbWU6IOW9leWxj+iKseeTow==",
+  "metadata_sha256": "c163349e408dabbe31a2a5caced2e58e3a3cf9a7e325f0e0f806282f75ad4b1a",
+  "object_key": "debs/eed513c1ac4079bd0bc01e656de69a8ec62b8d3bcf330d21f10874706ddfa590.deb",
+  "schema": 1,
+  "sha256": "eed513c1ac4079bd0bc01e656de69a8ec62b8d3bcf330d21f10874706ddfa590",
+  "size": 41792,
+  "source": {
+    "filename_b64": "ZGVicy/lvZXlsY/oirHnk6MtMC4wLjEtaXBob25lb3MtYXJtNjQuZGVi",
+    "git_blob": "9292ea96b0a624b1373e4d1a83e08af80f972cde"
+  }
+}

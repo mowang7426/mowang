@@ -1,0 +1,18 @@
+{
+  "id": "com.huayuarc.insulation--1.3.4--iphoneos-arm64e--e8c40451399500ff--7486fb73a0b12b59",
+  "identity": {
+    "architecture": "iphoneos-arm64e",
+    "package": "com.huayuarc.insulation",
+    "version": "1.3.4"
+  },
+  "metadata_b64": "UGFja2FnZTogY29tLmh1YXl1YXJjLmluc3VsYXRpb24KVmVyc2lvbjogMS4zLjQKQXJjaGl0ZWN0dXJlOiBpcGhvbmVvcy1hcm02NGUKTWFpbnRhaW5lcjogZG9pbXR5Ckluc3RhbGxlZC1TaXplOiAyODE2CkRlcGVuZHM6IG1vYmlsZXN1YnN0cmF0ZSwgcHJlZmVyZW5jZWxvYWRlciwgZmlybXdhcmUgKD49IDE1LjApClJlcGxhY2VzOiBjb20uaHVheXVhcmMuaW5zdWxhdGlvbgpGaWxlbmFtZTogZGVicy9pbnN1bGF0aW9uXzEuMy40X2lwaG9uZW9zLWFybTY0ZS5kZWIKU2l6ZTogMzI3NDgwCk1ENXN1bTogYjljNGQ3OTlmZTc5YTE0ZjhmZGYwNzFlYjcxYmEzMmIKU0hBMTogMjU3Y2Y5NThmMGFkNGNmNDZkOGQ0NDRhY2IxYWY4YzcwNTQ3YzJkOQpTSEEyNTY6IGU4YzQwNDUxMzk5NTAwZmY4N2Q4YjBjZmYzZTViMjZlYzNjZGE5OTFjODk4ZWRhZGIwY2Y4NTkyODJlZmY1MWYKU2VjdGlvbjogVHdlYWtzCkRlc2NyaXB0aW9uOiDop6PpmaTmuKnmjqfvvIzkuIDliIfku47nroDljbPlj6/jgILmlK/mjIHlkb3ku6TooYzliIfmjaLmqKHlvI/vvJppbnMgb2Zm77yI5Y6f55Sf5rip5o6n77yJLyBpbnMgbG9377yI5L2O5Yqf6ICX77yJLyBpbnMgbWF477yI5YWo5oCn6IO977yJLyBpbnMgc3RhdHVz77yI5p+l55yL5b2T5YmN5qih5byP77yJ44CC5YyF5ZCr6K6+5aSH5pyd5LiL6Ieq5Yqo6ZSB5bGP44CB6ZqQ6JeP55S15rGg57u05L+u5o+Q56S644CBU21hcnRCYXR0ZXJ5QVBJIOaZuuiDveWBnOWFheOAgemYsuatoua4qeaOp+mZjemike+8iOWuiOaKpOaMgee7reW6lOeUqCBDTFBDIOS4jemZkOmikemihOeul++8jOS4tOeVjOmrmOa4qeiHquWKqOiuqei3r++8ie+8jOS7peWPiiBCYXR0bWFuIOehrOS7tuS/oeaBr+mhteWSjCBIZWxsbyAxMjBIeiDluKfnjofopobnm5bjgIIKQXV0aG9yOiBiZS1odWdlICYgZG9pbXR5Ckljb246IGh0dHBzOi8vaHVheXVhcmMuZ2l0aHViLmlvL2ljb24vSW5zdWxhdGlvbi5wbmcKTmFtZTogaW5zdWxhdGlvbg==",
+  "metadata_sha256": "48d68c3d88de0bb1db08717e7163cab2e36bc131aad36befea083ee6da6cf3f3",
+  "object_key": "debs/e8c40451399500ff87d8b0cff3e5b26ec3cda991c898edadb0cf859282eff51f.deb",
+  "schema": 1,
+  "sha256": "e8c40451399500ff87d8b0cff3e5b26ec3cda991c898edadb0cf859282eff51f",
+  "size": 327480,
+  "source": {
+    "filename_b64": "ZGVicy9pbnN1bGF0aW9uXzEuMy40X2lwaG9uZW9zLWFybTY0ZS5kZWI=",
+    "git_blob": "acd2fe691737f86ed11fe7d164f3857c539af769"
+  }
+}

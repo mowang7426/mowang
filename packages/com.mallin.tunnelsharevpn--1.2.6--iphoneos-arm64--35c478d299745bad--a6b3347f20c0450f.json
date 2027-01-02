@@ -1,0 +1,18 @@
+{
+  "id": "com.mallin.tunnelsharevpn--1.2.6--iphoneos-arm64--35c478d299745bad--a6b3347f20c0450f",
+  "identity": {
+    "architecture": "iphoneos-arm64",
+    "package": "com.mallin.tunnelsharevpn",
+    "version": "1.2.6"
+  },
+  "metadata_b64": "UGFja2FnZTogY29tLm1hbGxpbi50dW5uZWxzaGFyZXZwbgpWZXJzaW9uOiAxLjIuNgpBcmNoaXRlY3R1cmU6IGlwaG9uZW9zLWFybTY0Ck1haW50YWluZXI6IE1hbGxpbgpEZXBlbmRzOiBmaXJtd2FyZSAoPj0gMTUuMCksIG1vYmlsZXN1YnN0cmF0ZSB8IHN1YnN0aXR1dGUgfCBsaWJob29rZXIgfCBlbGxla2l0LCBjb20ub3BhMzM0LmNjc3VwcG9ydCwgcHJlZmVyZW5jZWxvYWRlcgpGaWxlbmFtZTogZGVicy9WUE4g5YWx5LqrLTEuMi42LWlwaG9uZW9zLWFybTY0LmRlYgpTaXplOiAxNzAwNjQKTUQ1c3VtOiBlMzJhNDEyYWM0M2MxMTY2MmJlYzA2ZDc5Yzc0YjdiOQpTSEExOiAzMDEwNTM1MmIxMjM5MWU4M2M5MTdlYzU1MDRiNzM2NmQ4ZjhlNjQ4ClNIQTI1NjogMzVjNDc4ZDI5OTc0NWJhZGYwYzFkYjY2ZmQ1MzBjMjkzNzQxZDc4MzQwYjhmMTFlODE5NzgyNjE2NDdiN2EzNQpTZWN0aW9uOiBUd2Vha3MKRGVzY3JpcHRpb246IOivpeaPkuS7tuiDveWkn+WunueOsOivpeaJi+acuueahOenkeWtpuS4iue9keWKn+iDveebtOaOpemAmui/h+eDreeCueW9ouW8j+WIhuS6q+e7meWFtuS7luiuvuWkh++8jOWcqOKAnOiuvue9ri3mjqfliLbkuK3lv4PigJ3mt7vliqDlv6vmjbfplK7vvIzljbPlj6/lrp7njrDkuIDplK7mk43kvZzvvIznm67liY3mtYvor5Xkvb/nlKhTaGFkb3dyb2NrZXTnp5HlrabkuIrnvZHvvIzlj6rnlKjkuo7np5HnoJTkuI7mn6XpmIXlpJbnvZHotYTmlpnvvIEKQXV0aG9yOiBNYWxsaW4KSWNvbjogaHR0cHM6Ly9tYWxsaW5yZXBvLnBhZ2VzLmRldi9kZXBpY3Rpb25zL3R1bm5lbHNoYXJldnBuL2ljb24ucG5nCk5hbWU6IFZQTiDlhbHkuqs=",
+  "metadata_sha256": "9f939f8273525abc0f3a6a90adb67d07b8186b4682166ef08a3ebf4529be23d0",
+  "object_key": "debs/35c478d299745badf0c1db66fd530c293741d78340b8f11e81978261647b7a35.deb",
+  "schema": 1,
+  "sha256": "35c478d299745badf0c1db66fd530c293741d78340b8f11e81978261647b7a35",
+  "size": 170064,
+  "source": {
+    "filename_b64": "ZGVicy9WUE4g5YWx5LqrLTEuMi42LWlwaG9uZW9zLWFybTY0LmRlYg==",
+    "git_blob": "090fce9a28e6efd7c65f23f9bee58aa58924ed15"
+  }
+}
